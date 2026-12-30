@@ -4,7 +4,6 @@
   "build": "1.4.8",
   "as_of": "2026-12-30T02:41+01:00",
   "functions": 13280,
-  "readable": 714,
   "in_game_years": 5,
   "code_ranges": 671888,
   "history": [
@@ -197,11 +196,12 @@
     "Maximum tax rate"
   ],
   "next_jobs": [
-    "Turn script-generated translations that pass into readable, named C++",
+    "Rewrite drafts and script-generated translations that pass into finished C++ with real names and types, then test them again",
     "Rebuild functions that don't pass yet. AI and interface are nearly untouched",
     "Rebuild shared classes and structures so one small system uses the same headers",
     "Complete the tax functions so a whole system can be replaced",
-    "Review readable code and confirm or mark guessed names",
+    "Review finished code and confirm or mark guessed names",
     "Get the test tools running on a fresh machine with your own copy of the game"
-  ]
+  ],
+  "draft": 714
 }
