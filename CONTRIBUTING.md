@@ -4,9 +4,10 @@ The first rebuilt C++ is in `src/`, but the test script is not here yet. Open no
 
 ## Claim a job
 
-1. Open an issue with the **Claim a job** form. If someone already has that job, pick another.
-2. The job is yours for 7 days. A comment with an update keeps it yours for longer.
-3. If you get stuck, say so in the issue and write down what you tried. Then someone else can take over.
+1. Check open issues for the job you want. If someone already has that job, pick another.
+2. On GitHub, go to **Issues → New issue → Claim a job**. Name the function, file or tool you want to work on. Submit the form and save the issue link.
+3. The job is yours for 7 days. A comment with an update keeps it yours for longer.
+4. If you get stuck, say so in the issue and write down what you tried. Then someone else can take over.
 
 ## Do the work
 
@@ -16,7 +17,11 @@ The first rebuilt C++ is in `src/`, but the test script is not here yet. Open no
 
 ## Send it in
 
-Open a pull request with the template. Several related functions in one pull request are fine. Name the AI model if one helped.
+From the repository root, run `python3 tools/check_content.py`. Fix any problems it reports.
+
+Open a pull request with the template. Link your claim issue under **Claim**. Several related functions in one pull request are fine. Name the AI model if one helped.
+
+For documentation-only changes, put the content check result under **Test result** and say that function tests do not apply.
 
 The automatic check looks for files and text that must not be published. It cannot judge everything, so read your own changes first. A maintainer reviews every pull request.
 
