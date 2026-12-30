@@ -67,6 +67,7 @@ footer{color:var(--mut);font-size:14px;padding-block:32px 40px}
 <h2>The rules, briefly</h2><ul><li>No game files, art, text, executables, machine code, disassembly or raw decompiler output</li><li>No leaked source code, and nothing covered by an NDA</li><li>The test script decides what passes. A person or an AI saying it looks right does not count</li><li>Never change a test to make a function pass</li></ul><div id="talk"></div></section>
 
 <section id="v-how" hidden><h1>How it works</h1>
+<h2>What we are aiming for</h2><p>The project has two goals. First, every gameplay function passes the behaviour tests. In the long run, the game's functions should also be byte-exact, as in the Fallout 4 and New Vegas decompilations.</p>
 <h2>What "passing tests" means</h2><p>The original function and the rebuilt one get the same inputs. If any result differs, the rebuilt one fails. Inputs nobody tried could still behave differently.</p>
 <h2>What "in the game" means</h2><p>The rebuilt function ran inside a separate copy of the game, either next to the original to compare results or in its place. This is the hardest test we do so far.</p>
 <h2>How to read the total</h2><p>The number of gameplay functions is an estimate. The whole program splits into <span id="ranges"></span> pieces of code, but most of them are libraries, wrappers and cleanup that do not need rewriting by hand.</p>

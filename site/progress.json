@@ -137,7 +137,7 @@
  ],
  "milestones": {
   "done": 5,
-  "of": 8,
+  "of": 9,
   "list": [
    {
     "name": "Our DLL loads in EU5",
@@ -169,6 +169,10 @@
    },
    {
     "name": "Five systems replaced together",
+    "done": false
+   },
+   {
+    "name": "1,000 individually written functions are byte-exact",
     "done": false
    }
   ]
