@@ -2,7 +2,7 @@
 
 Rebuilding the gameplay code of Europa Universalis V (PC, version 1.4.8) as readable C++ that behaves like the original.
 
-A function counts as **passing** when the test script gets the same results from it as from the original on every input tried. That is strong evidence, not proof. **Byte-exact** means the compiled code is identical to the game's. A trial on 20 functions made 6 byte-exact, one of them not fully proven, and was not continued. Progress counts behaviour tests.
+A function counts as **passing** when the test script gets the same results from it as from the original on every input tried. That is strong evidence, not proof. **Byte-exact** means the compiled code is identical to the game's. The two are counted separately. The website shows both. The byte-exact source is not published here.
 
 **Status:** the first rebuilt functions are in [src](src/README.md), and more are being prepared. You can [test most of them](tests/README.md) with your own copy of the game, improve them, or work on the tools, the website and the instructions. You can also [rebuild a new function](CONTRIBUTING.md#rebuild-a-new-function): [open_functions.csv](open_functions.csv) lists the ones waiting for someone.
 

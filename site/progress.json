@@ -2,7 +2,7 @@
  "repo": "SINANJJ-tech/eu5-decomp",
  "chat": "",
  "build": "1.4.8",
- "as_of": "2026-12-30T17:41+01:00",
+ "as_of": "2026-12-30T18:50+01:00",
  "functions": 13280,
  "code_ranges": 671888,
  "history": [
@@ -1727,5 +1727,15 @@
   "The four estate tax functions ran together for 2 in-game years without a crash. In the first year, every result was also checked against the original, with no differences. After saving and reloading, the second year ran on the rebuilt code only.",
   "The four are part of the tax calculation, the first whole system we are trying to replace. It has 9 core functions, so 5 are still to do."
  ],
- "sized": 4888
+ "sized": 4888,
+ "verified": 5430,
+ "split_note": "The passing count is from about 18:50 on 30 December (Berlin time). The coloured split, the share by size, the map and the tables by size and part of the game are from 17:41, when 5,400 passed.",
+ "byte_exact": {
+  "individual": 154,
+  "individual_bytes": 31261,
+  "repeats": 15362,
+  "bytes": 1389858,
+  "code_share": "0.74%",
+  "as_of": "30 December 2026"
+ }
 }

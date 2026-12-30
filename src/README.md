@@ -4,7 +4,7 @@ Functions of Europa Universalis V 1.4.8 as readable C++. [FUNCTIONS.csv](../FUNC
 
 - **passing**: gave the same results as the original in every test case tried. The functions they call were replaced by stand-ins, so this is strong evidence for each function alone, not proof.
 - `independently_confirmed`: "yes" means a second, independent check reached the same result. "no" means that check has not confirmed it yet.
-- `run_in_game` and byte-exact: none of these files has run inside the game, and none is byte-exact.
+- `run_in_game` and byte-exact: none of these files has run inside the game, and none is claimed to be byte-exact.
 - `readable`: "reviewed" means the code was read and judged readable. So far only AI reviewers have done this.
 - `behaviour_test`: "yes" means you can test it yourself with your own copy of the game. "no" means that test cannot judge it. After the final tidy-up, it was compared with the version that had already passed. `recheck_after_cleaning` says how.
 - `// GUESS:` marks a guessed name. Class names come from the game's own type information. Names of save tokens, such as "country", come from the game's own token table where a comment says so. Method names are guesses.
