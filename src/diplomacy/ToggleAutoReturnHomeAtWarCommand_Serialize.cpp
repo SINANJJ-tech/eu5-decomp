@@ -1,22 +1,21 @@
 #include "ToggleAutoReturnHomeAtWarCommand_Serialize.h"
 
-// Writes the target identifier entry to the writer when targetId is not -1.
-// Returns immediately without writing anything if targetId is -1.
-extern "C" EU5_ABI void ToggleAutoReturnHomeAtWarCommand_Serialize(CToggleAutoReturnHomeAtWarCommand* command, CommandWriter* writer) // GUESS: serializes toggle auto return home command
+// Saves the unit identifier unless it is -1.
+extern "C" EU5_ABI void ToggleAutoReturnHomeAtWarCommand_Serialize(CToggleAutoReturnHomeAtWarCommand* command, CommandWriter* writer) // GUESS: saves the object
 {
-    constexpr int kInvalidId = -1;
-    constexpr unsigned int kUnknownToken27F7 = 0x27F7u; // GUESS: serializer token
+    constexpr int kInvalidId = -1; // GUESS: marks an unset identifier
+    constexpr unsigned int kUnitToken = 0x27F7u; // "unit" in the game's token table
     constexpr unsigned int kAssignToken = 1u; // GUESS: stands between a key and its value
     constexpr unsigned int kEndEntryToken = 0x10u; // GUESS: ends an entry
 
-    if (command->targetId == kInvalidId)
+    if (command->unitId == kInvalidId)
     {
         return;
     }
 
     Serializer_BeginField(writer);
-    Serializer_WriteToken(writer, kUnknownToken27F7);
+    Serializer_WriteToken(writer, kUnitToken);
     Serializer_WriteToken(writer, kAssignToken);
-    Serializer_WriteUInt32(writer, command->targetId);
+    Serializer_WriteUInt32(writer, command->unitId);
     return Serializer_WriteToken(writer, kEndEntryToken);
 }

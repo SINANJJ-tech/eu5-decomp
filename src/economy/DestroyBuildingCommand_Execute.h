@@ -15,11 +15,11 @@ struct BuildingTargetVtable { // GUESS: virtual function table for building targ
 struct CDestroyBuildingCommand {
     char pad0[0x20]; // +0x00
     int targetHandle; // +0x20 GUESS: handle for building target
-    int contextHandle; // +0x24 GUESS: handle for execution context
+    int countryId; // +0x24 GUESS: country identifier
 };
 
 extern "C" EU5_ABI BuildingTarget* ResolveBuildingTarget(const void* targetRef); // GUESS: resolves building target from handle
-extern "C" EU5_ABI void* Country_ResolveById(const void* contextRef); // GUESS: resolves execution context from handle
-extern "C" EU5_ABI unsigned int ExecuteDestroyBuilding(void* context, BuildingTarget* target, void* userData); // GUESS: executes building destruction
+extern "C" EU5_ABI void* Country_ResolveById(const void* countryRef); // GUESS: resolves the country from its identifier
+extern "C" EU5_ABI unsigned int ExecuteDestroyBuilding(void* country, BuildingTarget* target, void* userData); // GUESS: executes building destruction
 
 extern "C" EU5_ABI unsigned int DestroyBuildingCommand_Execute(CDestroyBuildingCommand* self, void* userData); // GUESS: validates target and executes destroy building command

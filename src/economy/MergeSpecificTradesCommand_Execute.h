@@ -11,7 +11,7 @@ struct TradeObjectVtable { // GUESS: virtual function table for trade object
 struct TradeObject { // GUESS: trade object resolved from command handle
     TradeObjectVtable* vtable; // +0x00 GUESS: virtual function table pointer
     char pad0[8]; // +0x08
-    int contextHandle; // +0x10 GUESS: handle used to resolve execution context
+    int countryId; // +0x10 GUESS: identifier of the country that has the trade
 };
 
 struct CMergeSpecificTradesCommand {
@@ -23,7 +23,7 @@ struct CMergeSpecificTradesCommand {
 struct CommandParam; // GUESS: additional command parameter
 
 extern "C" EU5_ABI TradeObject* ResolveTradeObject(void* tradeHandle); // GUESS: resolves trade object from handle
-extern "C" EU5_ABI void* Country_ResolveById(void* contextHandle); // GUESS: resolves execution context from handle
-extern "C" EU5_ABI unsigned int ExecuteMergeTrades(void* context, TradeObject* targetTrade, CommandParam* param); // GUESS: executes merge of specific trades
+extern "C" EU5_ABI void* Country_ResolveById(void* countryId); // GUESS: resolves the country from its identifier
+extern "C" EU5_ABI unsigned int ExecuteMergeTrades(void* country, TradeObject* targetTrade, CommandParam* param); // GUESS: executes merge of specific trades
 
 extern "C" EU5_ABI unsigned int MergeSpecificTradesCommand_Execute(CMergeSpecificTradesCommand* self, CommandParam* param); // GUESS: validates both trades and executes merge command

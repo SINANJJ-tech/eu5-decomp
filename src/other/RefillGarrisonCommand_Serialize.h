@@ -5,15 +5,15 @@ struct RefillGarrisonContext; // GUESS: serialization writer context
 
 struct CRefillGarrisonCommand {
     char unknown_00[0x20];
-    int refillState; // +0x20 GUESS: pending refill state, -1 when none
+    int unitId; // +0x20 // GUESS: unit identifier, -1 when unset
 };
 
-static_assert(__builtin_offsetof(CRefillGarrisonCommand, refillState) == 0x20);
+static_assert(__builtin_offsetof(CRefillGarrisonCommand, unitId) == 0x20);
 
 extern "C" EU5_ABI void Serializer_BeginField(RefillGarrisonContext* context); // GUESS: starts a serialized record
-extern "C" EU5_ABI void Serializer_WriteToken(RefillGarrisonContext* context, int token); // GUESS: writes a token id to the context
-extern "C" EU5_ABI void Serializer_WriteUInt32(RefillGarrisonContext* context, int value); // GUESS: writes an integer field value
+extern "C" EU5_ABI void Serializer_WriteToken(RefillGarrisonContext* context, int token); // GUESS: writes a token
+extern "C" EU5_ABI void Serializer_WriteUInt32(RefillGarrisonContext* context, int value); // GUESS: writes a 32-bit value
 
 extern "C" EU5_ABI void RefillGarrisonCommand_Serialize(
     CRefillGarrisonCommand* self,
-    RefillGarrisonContext* context); // GUESS: serializes refill-garrison command state
+    RefillGarrisonContext* context); // GUESS: saves the object

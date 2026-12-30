@@ -1,18 +1,17 @@
 #include "RepayAllPossibleLoansCommand_Serialize.h"
 
-// Serializes the command's repay mode when it is not -1, then serializes the loan ID array
-// if the loan count is positive. Opens and closes a serializer block around the loan IDs
-// according to the context's nesting depth counter.
+// Saves the country identifier unless it is -1, then the list of repayable loans if there are any.
+// Opens and closes a block around the loan identifiers according to the context's nesting depth.
 extern "C" EU5_ABI void RepayAllPossibleLoansCommand_Serialize(
     CRepayAllPossibleLoansCommand* self,
     SerializerContext* context)
 {
-    if (self->repayMode != kRepayModeNone) {
+    if (self->countryId != kInvalidId) {
         Serializer_BeginField(context);
-        Serializer_WriteToken(context, kUnknownToken2CD7);
+        Serializer_WriteToken(context, kCountryToken);
         Serializer_WriteToken(context, kAssignToken);
-        int mode = self->repayMode;
-        Serializer_WriteUInt32(context, mode);
+        int countryId = self->countryId;
+        Serializer_WriteUInt32(context, countryId);
         Serializer_WriteToken(context, kEndEntryToken);
     }
 
@@ -23,7 +22,7 @@ extern "C" EU5_ABI void RepayAllPossibleLoansCommand_Serialize(
 
     int* loanIds = self->loanIds;
     Serializer_BeginField(context);
-    Serializer_WriteToken(context, kUnknownFieldKeyLoans);
+    Serializer_WriteToken(context, kRepayableLoansToken);
     Serializer_WriteToken(context, kAssignToken);
 
     int depth = context->nestingDepth;

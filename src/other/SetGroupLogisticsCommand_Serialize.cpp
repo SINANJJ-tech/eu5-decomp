@@ -1,24 +1,24 @@
 #include "SetGroupLogisticsCommand_Serialize.h"
 
-// Serializes the command flags entry followed by a nested block containing the payload at offset +0x28.
-// Tracks and updates the writer's nesting depth before and after delegating payload serialization.
-extern "C" EU5_ABI unsigned long long SetGroupLogisticsCommand_Serialize(CSetGroupLogisticsCommand* command, SerializerState* writer) // GUESS: serializes group logistics command
+// Saves the group identifier and a block with the logistics data at offset 0x28.
+// Tracks the writer's nesting depth before and after the block.
+extern "C" EU5_ABI unsigned long long SetGroupLogisticsCommand_Serialize(CSetGroupLogisticsCommand* command, SerializerState* writer) // GUESS: saves the object
 {
-    constexpr unsigned int kFlagsKey = 0x3Fu; // GUESS: serializer token
-    constexpr unsigned int kPayloadKey = 0x363Fu; // GUESS: serializer token
+    constexpr unsigned int kGroupToken = 0x3Fu; // "group" in the game's token table
+    constexpr unsigned int kLogisticsToken = 0x363Fu; // "logistics" in the game's token table
     constexpr unsigned int kAssignToken = 1u; // GUESS: stands between a key and its value
     constexpr unsigned int kOpenBlockToken = 3u; // GUESS: opens a block
     constexpr unsigned int kCloseBlockToken = 4u; // GUESS: closes a block
     constexpr unsigned int kEndEntryToken = 0x10u; // GUESS: ends an entry
 
     Serializer_BeginField(writer);
-    Serializer_WriteToken(writer, kFlagsKey);
+    Serializer_WriteToken(writer, kGroupToken);
     Serializer_WriteToken(writer, kAssignToken);
-    Serializer_WriteUInt32(writer, command->flags);
+    Serializer_WriteUInt32(writer, command->groupId);
     Serializer_WriteToken(writer, kEndEntryToken);
 
     Serializer_BeginField(writer);
-    Serializer_WriteToken(writer, kPayloadKey);
+    Serializer_WriteToken(writer, kLogisticsToken);
     Serializer_WriteToken(writer, kAssignToken);
 
     int depth = writer->depth;

@@ -2,7 +2,7 @@
 
 constexpr unsigned int kTagHeapFlag = 0x80u; // GUESS: high bit indicating heap-backed storage
 constexpr unsigned int kTagInlineLengthMask = 0x0Fu; // GUESS: low nibble mask for inline length
-constexpr unsigned int kUnknownTokenTarget = 0x2D64u; // GUESS: target field token
+constexpr unsigned int kWhichToken = 0x2D64u; // "which" in the game's token table
 constexpr unsigned int kAssignToken = 0x1u; // GUESS: stands between a key and its value
 constexpr unsigned int kEndEntryToken = 0x10u; // GUESS: ends an entry
 
@@ -29,7 +29,7 @@ extern "C" EU5_ABI unsigned long long PerformCharacterInteractionCommand_Seriali
     passed.flag = 0;
 
     Serializer_BeginField(context);
-    Serializer_WriteToken(context, kUnknownTokenTarget);
+    Serializer_WriteToken(context, kWhichToken);
     Serializer_WriteToken(context, kAssignToken);
     Writer_WriteString(context, &passed, 0u);
 

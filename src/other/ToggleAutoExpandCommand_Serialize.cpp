@@ -1,25 +1,25 @@
 #include "ToggleAutoExpandCommand_Serialize.h"
 
-// Returns immediately when entryCount is non-positive.
-// Otherwise writes the list key, opens a nested block when nestingDepth is non-negative, writes each entry identifier followed by a separator, and closes the block when the prior nestingDepth was positive.
-extern "C" EU5_ABI void ToggleAutoExpandCommand_Serialize(CToggleAutoExpandCommand* self, SerializationContext* context) // GUESS: serializes non-empty entry list as a block
+// Saves the list of buildings if there are any.
+// Opens a block when nestingDepth is non-negative, writes each building identifier followed by a separator, and closes the block when nestingDepth was positive before.
+extern "C" EU5_ABI void ToggleAutoExpandCommand_Serialize(CToggleAutoExpandCommand* self, SerializationContext* context) // GUESS: saves the object
 {
-    constexpr int kEntriesKey = 0x2759; // GUESS: key identifier for entryIds list
+    constexpr int kBuildingsToken = 0x2759; // "buildings" in the game's token table
     constexpr int kAssignToken = 1; // GUESS: stands between a key and its value
     constexpr int kOpenBlockToken = 3; // GUESS: opens a block
     constexpr int kCloseBlockToken = 4; // GUESS: closes a block
     constexpr int kEndEntryToken = 0x10; // GUESS: ends an entry
     constexpr int kSeparatorToken = 0x12; // GUESS: separates values
 
-    const int count = self->entryCount;
+    const int count = self->buildingCount;
     if (count <= 0) {
         return;
     }
 
-    int* entryIds = self->entryIds;
+    int* buildingIds = self->buildingIds;
 
     Serializer_BeginField(context);
-    Serializer_WriteToken(context, kEntriesKey);
+    Serializer_WriteToken(context, kBuildingsToken);
     Serializer_WriteToken(context, kAssignToken);
 
     int depth = context->nestingDepth;
@@ -31,7 +31,7 @@ extern "C" EU5_ABI void ToggleAutoExpandCommand_Serialize(CToggleAutoExpandComma
     context->nestingDepth = depth + 1;
 
     for (int i = 0; i < count; ++i) {
-        Serializer_WriteUInt32(context, entryIds[i]);
+        Serializer_WriteUInt32(context, buildingIds[i]);
         Serializer_WriteToken(context, kSeparatorToken);
     }
 

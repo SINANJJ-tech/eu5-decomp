@@ -1,7 +1,7 @@
 #include "HireMercenaryFromLeaderCommand_Execute.h"
 
 // Looks up a table entry using the command's index (falling back to a default slot),
-// resolves the leader and primary objects from their handles, and invokes the
+// resolves the leader and the country, and invokes the
 // mercenary hire helper with the command's payload and parameter.
 extern "C" EU5_ABI void HireMercenaryFromLeaderCommand_Execute( // GUESS: resolves handles and hires mercenary
     CHireMercenaryFromLeaderCommand* self) {
@@ -20,10 +20,10 @@ extern "C" EU5_ABI void HireMercenaryFromLeaderCommand_Execute( // GUESS: resolv
     void* tableEntry = *selectedSlot;
 
     void* leaderObject = Character_ResolveById2(&self->leaderHandle);
-    void* primaryObject = Country_ResolveById(&self->primaryHandle);
+    void* country = Country_ResolveById(&self->countryId);
 
     HireMercenaryFromLeader(
-        primaryObject,
+        country,
         leaderObject,
         &self->payload,
         tableEntry,

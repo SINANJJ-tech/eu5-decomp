@@ -125,6 +125,12 @@ def value(rng,n,consts):
     if k<.78:return (1<<8*n)-1
     if k<.84:return 1<<(8*n-1)
     return rng.getrandbits(8*n)
+SWEEP=10_000_000   # cases from here on also put plain numbers in the four argument registers, even where the analysis found no argument
+def sweepregs(rng,consts,regs,n):
+    regs=list(regs);hit={n%4} if n%3 else {i for i in range(4) if rng.random()<.5}
+    for i in hit:
+        v=[0,0,1,(1<<32)-1,(1<<64)-1,rng.choice(consts)&(1<<64)-1,rng.randrange(8),rng.getrandbits(32),rng.getrandbits(64),rng.getrandbits(32)<<32][n//4%10];regs[i]=v
+    return regs
 def ptr(rng):return ARENA+0x100000+0x1000*rng.randrange(40)+0x10*rng.randrange(3)
 def fill(page):return Random(page*7+3).randbytes(4096)
 class World:
@@ -138,6 +144,7 @@ class World:
         if s.orig:
             for i in range(4):
                 s.case['regs'].append(value(s.rng,8,f.consts) if i in f.params and s.rng.random()<.25 else ptr(s.rng))
+            if index>=SWEEP:s.case['regs']=sweepregs(s.rng,f.consts,s.case['regs'],index-SWEEP)
         for r,v in zip(ARGS,s.case['regs']):m.reg_write(r,v)
         m.reg_write(X.UC_X86_REG_RSP,SP)
         for j,r in enumerate(SAVED):m.reg_write(r,0x5bad00000000+index*64+j)
@@ -405,6 +412,16 @@ def qualify(row,body):
         why=next((d for d in (differ(f,c,code,f.base) for c in cases) if d),None);(killed if why else alive).append(label)
     if len(killed)<5 or len(alive)>max(1,.1*(len(killed)+len(alive))):raise Skip(f'tests too weak: {len(killed)} wrong variants caught, {len(alive)} missed {alive[:4]}')
     return f,cases,dict(params=[AN[i] for i in f.params],result_bytes=f.ret,edges=len(f.edges),sites=len(f.sites),valid=len(cases),tried=tried,killed=len(killed),missed=alive)
+def sweep(f,image,want=400,limit=2000):
+    """Plain numbers, above all zero, as arguments. Inputs the original cannot handle are left out."""
+    k=0
+    for i in range(SWEEP,SWEEP+limit):
+        c=record(f,i)
+        if c is None or differ(f,c,f.body,f.base):continue
+        k+=1;d=differ(f,c,image,BUILD)
+        if d:return d,k,i
+        if k>=want:break
+    return None,k,None
 def fulltest(f,image,cases,count,start=100000):
     """Corpus first, then count seeded pairs. Returns first failure or evidence."""
     n=0;dig=hashlib.sha256();cov=set();sites=set();i=start
@@ -423,4 +440,6 @@ def fulltest(f,image,cases,count,start=100000):
         d=one(c)
         if d:return dict(first_failure=d,case=c['index'],pairs=n)
         n+=1;done+=1;cov|=c['cov']
-    return dict(first_failure=None,pairs=n,edges=len(cov),of=len(f.edges),sha256=dig.hexdigest())
+    d,k,i=sweep(f,image)
+    if d:return dict(first_failure=d,case=i,pairs=n)
+    return dict(first_failure=None,pairs=n,number_arguments=k,edges=len(cov),of=len(f.edges),sha256=dig.hexdigest())

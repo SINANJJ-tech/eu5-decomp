@@ -5,11 +5,11 @@ struct CommandArgs; // GUESS: command serialization target
 
 struct CUpgradeArmyCommand {
     unsigned char padding_00[0x20];
-    int linkedId; // +0x20 // GUESS: linked entity identifier, -1 when unset
+    int unitId; // +0x20 // GUESS: unit identifier, -1 when unset
 };
 
 extern "C" EU5_ABI void Serializer_BeginField(CommandArgs* args); // GUESS: begins a record
-extern "C" EU5_ABI void Serializer_WriteToken(CommandArgs* args, int value); // GUESS: writes an integer token or value
-extern "C" EU5_ABI void Serializer_WriteUInt32(CommandArgs* args, int linkedId); // GUESS: writes the linked identifier
+extern "C" EU5_ABI void Serializer_WriteToken(CommandArgs* args, int value); // GUESS: writes a token
+extern "C" EU5_ABI void Serializer_WriteUInt32(CommandArgs* args, int unitId); // GUESS: writes a 32-bit value
 
-extern "C" EU5_ABI void UpgradeArmyCommand_Serialize(CUpgradeArmyCommand* self, CommandArgs* args); // GUESS: writes command data into args
+extern "C" EU5_ABI void UpgradeArmyCommand_Serialize(CUpgradeArmyCommand* self, CommandArgs* args); // GUESS: saves the object

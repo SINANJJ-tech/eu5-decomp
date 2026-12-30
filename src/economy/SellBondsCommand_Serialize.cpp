@@ -1,22 +1,20 @@
 #include "SellBondsCommand_Serialize.h"
 
-// Does nothing if the command's amount field is -1.
-// Otherwise starts an entry on the sink, writes the field and assignment tokens,
-// re-reads and writes the amount, and finishes with the end-of-entry marker.
-extern "C" EU5_ABI void SellBondsCommand_Serialize(CSellBondsCommand* self, NetSink* sink) // GUESS: serializes sell-bonds command amount to sink
+// Saves the country identifier unless it is -1. The value is read again after the tokens are written.
+extern "C" EU5_ABI void SellBondsCommand_Serialize(CSellBondsCommand* self, NetSink* sink) // GUESS: saves the object
 {
-    constexpr int kInvalidAmount = -1;
-    constexpr int kUnknownToken2CD7 = 0x2CD7; // GUESS: serializer token
+    constexpr int kInvalidId = -1; // GUESS: marks an unset identifier
+    constexpr int kCountryToken = 0x2CD7; // "country" in the game's token table
     constexpr int kAssignToken = 1; // GUESS: stands between a key and its value
     constexpr int kEndEntryToken = 0x10; // GUESS: ends an entry
 
-    if (self->amount == kInvalidAmount) {
+    if (self->countryId == kInvalidId) {
         return;
     }
 
     Serializer_BeginField(sink);
-    Serializer_WriteToken(sink, kUnknownToken2CD7);
+    Serializer_WriteToken(sink, kCountryToken);
     Serializer_WriteToken(sink, kAssignToken);
-    Serializer_WriteUInt32(sink, self->amount);
+    Serializer_WriteUInt32(sink, self->countryId);
     return Serializer_WriteToken(sink, kEndEntryToken);
 }

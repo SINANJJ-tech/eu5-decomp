@@ -18,7 +18,7 @@ extern "C" EU5_ABI void ProvinceBasedTacticalMilitaryObjective_Serialize(
     int* provinceIds = self->provinceIds;
 
     Serializer_BeginField(context);
-    Serializer_WriteToken(context, kUnknownFieldKey);
+    Serializer_WriteToken(context, kProvincesToken);
     Serializer_WriteToken(context, kAssignToken);
 
     int depth = context->nestingDepth;

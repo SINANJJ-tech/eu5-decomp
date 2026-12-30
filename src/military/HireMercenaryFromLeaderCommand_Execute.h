@@ -25,7 +25,7 @@ static_assert(sizeof(IndexedEntryTable) == 0x160);
 
 struct CHireMercenaryFromLeaderCommand {
     void* const* vtable; // +0x00 GUESS: virtual table pointer
-    unsigned int primaryHandle; // +0x08 GUESS: primary object handle
+    unsigned int countryId; // +0x08 GUESS: country identifier
     unsigned int leaderHandle; // +0x0C GUESS: leader object handle
     MercenaryHirePayload payload; // +0x10 GUESS: hire payload passed by address
     unsigned short tableIndex; // +0xD0 GUESS: 1-based index into global entry table
@@ -33,7 +33,7 @@ struct CHireMercenaryFromLeaderCommand {
     unsigned int hireParam; // +0xD4 GUESS: 32-bit hire parameter
 };
 static_assert(__builtin_offsetof(CHireMercenaryFromLeaderCommand, vtable) == 0x00);
-static_assert(__builtin_offsetof(CHireMercenaryFromLeaderCommand, primaryHandle) == 0x08);
+static_assert(__builtin_offsetof(CHireMercenaryFromLeaderCommand, countryId) == 0x08);
 static_assert(__builtin_offsetof(CHireMercenaryFromLeaderCommand, leaderHandle) == 0x0C);
 static_assert(__builtin_offsetof(CHireMercenaryFromLeaderCommand, payload) == 0x10);
 static_assert(__builtin_offsetof(CHireMercenaryFromLeaderCommand, tableIndex) == 0xD0);
@@ -44,9 +44,9 @@ extern "C" const IndexedEntryTable* const gGameState; // GUESS: global indexed e
 extern "C" void* const gDefaultLocation; // GUESS: fallback entry when table index is invalid
 
 extern "C" EU5_ABI void* Character_ResolveById2(unsigned int* leaderHandle); // GUESS: resolves leader object by handle
-extern "C" EU5_ABI void* Country_ResolveById(unsigned int* primaryHandle); // GUESS: resolves primary object by handle
+extern "C" EU5_ABI void* Country_ResolveById(unsigned int* countryId); // GUESS: resolves the country from its identifier
 extern "C" EU5_ABI void HireMercenaryFromLeader( // GUESS: executes mercenary hire from leader
-    void* primaryObject,
+    void* country,
     void* leaderObject,
     MercenaryHirePayload* payload,
     void* tableEntry,

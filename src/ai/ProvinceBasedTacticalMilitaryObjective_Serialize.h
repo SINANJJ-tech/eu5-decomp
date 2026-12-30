@@ -20,7 +20,7 @@ enum SerializerToken : int { // GUESS: serializer control token identifiers
     kCloseBlockToken = 4,      // GUESS: end block token
     kEndEntryToken = 0x10,     // GUESS: end field token
     kSeparatorToken = 0x12,    // GUESS: element separator token
-    kUnknownFieldKey = 0x6B7,  // GUESS: field key for province ID list
+    kProvincesToken = 0x6B7, // "provinces" in the game's token table
 };
 
 static_assert(__builtin_offsetof(CProvinceBasedTacticalMilitaryObjective, provinceIds) == 0x10);

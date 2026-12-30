@@ -22,12 +22,11 @@ A different game version stops with a message.
 
 ## How it works
 
-The script finds the original function by its size and the SHA-256 of its machine code (`fingerprints.csv`). It runs the original in an emulator on random inputs, and the functions it calls are replaced by stand-ins that return varied values and change memory. Your C++ must make the same calls with the same arguments, write the same bytes and return the same result. Before that, the test has to reach every branch of the original and notice deliberately wrong versions of it.
+The script finds the original function by its size and the SHA-256 of its machine code (`fingerprints.csv`). It runs the original in an emulator on random inputs, and the functions it calls are replaced by stand-ins that return varied values and change memory. Some of the runs put zero, -1 and other plain numbers into every argument register, even where the script sees no argument. Your C++ must make the same calls with the same arguments, write the same bytes and return the same result. Before that, the test has to reach every branch of the original and notice deliberately wrong versions of it.
 
 `symbols` in `fingerprints.csv` says where each external name comes from: `Name=12+0` means the place that instruction number 12 of the original refers to.
 
 **Limits.**
-- Known gap: the test does not try zero, -1 and other plain numbers in every argument register. It wrongly passed `PatrolTheSeasObjective_IsValid`, which replaced a zero argument with another value. That function was taken out until it is repaired, and the next update adds the missing cases.
 - Not compared: bytes left over in a reused local buffer, some stack arguments, floating-point arguments, and spare argument registers when the called function is unknown.
 - A pass is strong evidence for one function alone. It is not proof, and it does not show that the function works inside the running game.
 - Functions marked `no` under `behaviour_test` in `FUNCTIONS.csv` cannot be judged by this script. They were checked in another way.

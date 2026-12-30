@@ -7,7 +7,7 @@ Functions of Europa Universalis V 1.4.8 as readable C++. [FUNCTIONS.csv](../FUNC
 - `run_in_game` and byte-exact: none of these files has run inside the game, and none is byte-exact.
 - `readable`: "reviewed" means the code was read and judged readable. So far only AI reviewers have done this.
 - `behaviour_test`: "yes" means you can test it yourself with your own copy of the game. "no" means that test cannot judge it. After the final tidy-up, it was compared with the version that had already passed. `recheck_after_cleaning` says how.
-- `// GUESS:` marks a guessed name. Class names come from the game's own type information. Method names are guesses.
+- `// GUESS:` marks a guessed name. Class names come from the game's own type information. Names of save tokens, such as "country", come from the game's own token table where a comment says so. Method names are guesses.
 - Things declared `extern "C"` but not defined are other parts of the game. The files compile but do not link into a program.
 - Every header stands alone. Shared types are repeated and can differ between files, so do not include two of them together.
 

@@ -16,19 +16,19 @@ struct TransferTargetTable { // GUESS: global table of transfer target slots
     int entryCount; // +0x15C // GUESS: signed upper bound for valid slot indices
 };
 
-struct TransferCommandBody { // GUESS: payload passed to handle resolver
-    unsigned int rawValue; // +0x00 // GUESS: raw handle value
+struct CountryRef { // GUESS: reference to a country
+    unsigned int countryId; // +0x00 // GUESS: country identifier
 };
 
 struct CTransferOccupationCommand {
     char padding_0000[0x0C];
-    TransferCommandBody body; // +0x0C // GUESS: command payload passed to resolver
+    CountryRef countryRef; // +0x0C // GUESS: country reference
     unsigned short targetId; // +0x10 // GUESS: 16-bit index into global target table
 };
 
 extern "C" TransferTargetTable* gGameState; // GUESS: pointer to global target slot table
 extern "C" TransferTargetSlot gDefaultLocation; // GUESS: fallback slot used when index is invalid
-extern "C" EU5_ABI unsigned long long Country_ResolveById(TransferCommandBody* body, TransferTargetSlot* slot); // GUESS: resolves transfer handle from command body and slot
-extern "C" EU5_ABI unsigned long long DispatchTransferOccupation(TransferDispatchTarget* target, unsigned long long resolvedHandle, unsigned long long arg3, unsigned long long arg4); // GUESS: dispatches occupation transfer on target
+extern "C" EU5_ABI unsigned long long Country_ResolveById(CountryRef* countryRef, TransferTargetSlot* slot); // GUESS: resolves the country, the second argument is left over
+extern "C" EU5_ABI unsigned long long DispatchTransferOccupation(TransferDispatchTarget* target, unsigned long long country, unsigned long long arg3, unsigned long long arg4); // GUESS: dispatches occupation transfer on target
 
-extern "C" EU5_ABI unsigned long long TransferOccupationCommand_Execute(CTransferOccupationCommand* command); // GUESS: selects target slot, resolves handle, and dispatches occupation transfer
+extern "C" EU5_ABI unsigned long long TransferOccupationCommand_Execute(CTransferOccupationCommand* command); // GUESS: selects target slot, resolves the country, and dispatches occupation transfer

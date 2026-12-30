@@ -251,6 +251,14 @@
    "confirmed": true
   },
   {
+   "name": "HuntArmiesObjective_CheckKeyInRange",
+   "file": "src/ai/HuntArmiesObjective_CheckKeyInRange.cpp",
+   "area": "AI",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
    "name": "JoinToUnitObjective_GetTarget",
    "file": "src/ai/JoinToUnitObjective_GetTarget.cpp",
    "area": "AI",
@@ -269,6 +277,14 @@
   {
    "name": "ProvinceBasedTacticalMilitaryObjective_Serialize",
    "file": "src/ai/ProvinceBasedTacticalMilitaryObjective_Serialize.cpp",
+   "area": "AI",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "TransportTroopsObjective_SubmitAction",
+   "file": "src/ai/TransportTroopsObjective_SubmitAction.cpp",
    "area": "AI",
    "cases": 10400,
    "helper_test": true,
@@ -395,6 +411,14 @@
    "confirmed": true
   },
   {
+   "name": "RenameCharacterCommand_Serialize",
+   "file": "src/characters/RenameCharacterCommand_Serialize.cpp",
+   "area": "Characters",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
    "name": "ResetCharacterLocationEffect_Execute",
    "file": "src/characters/ResetCharacterLocationEffect_Execute.cpp",
    "area": "Characters",
@@ -467,6 +491,38 @@
    "confirmed": false
   },
   {
+   "name": "AddAcceptedCultureEffect_Execute",
+   "file": "src/culture/AddAcceptedCultureEffect_Execute.cpp",
+   "area": "Culture",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "IsMergedCultureGroup_Evaluate",
+   "file": "src/culture/IsMergedCultureGroup_Evaluate.cpp",
+   "area": "Culture",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "AddRivalEffect_Execute",
+   "file": "src/diplomacy/AddRivalEffect_Execute.cpp",
+   "area": "Diplomacy",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "ChangeCharacterAllegianceEffect_Execute",
+   "file": "src/diplomacy/ChangeCharacterAllegianceEffect_Execute.cpp",
+   "area": "Diplomacy",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
    "name": "DestroyDiplomaticObjectiveCommand_Serialize",
    "file": "src/diplomacy/DestroyDiplomaticObjectiveCommand_Serialize.cpp",
    "area": "Diplomacy",
@@ -499,6 +555,14 @@
    "confirmed": false
   },
   {
+   "name": "InternationalOrganizationSetNewLeaderEffect_Execute",
+   "file": "src/diplomacy/InternationalOrganizationSetNewLeaderEffect_Execute.cpp",
+   "area": "Diplomacy",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
    "name": "PeaceTreatyInstallRuler_Serialize",
    "file": "src/diplomacy/PeaceTreatyInstallRuler_Serialize.cpp",
    "area": "Diplomacy",
@@ -517,6 +581,14 @@
   {
    "name": "RefreshDiplomaticObjectiveCommand_Serialize",
    "file": "src/diplomacy/RefreshDiplomaticObjectiveCommand_Serialize.cpp",
+   "area": "Diplomacy",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "SetVassalStanceCommand_Serialize",
+   "file": "src/diplomacy/SetVassalStanceCommand_Serialize.cpp",
    "area": "Diplomacy",
    "cases": 10400,
    "helper_test": true,
@@ -555,6 +627,22 @@
    "confirmed": true
   },
   {
+   "name": "ChangeBuildingLevel_ValidateAndApply",
+   "file": "src/economy/ChangeBuildingLevel_ValidateAndApply.cpp",
+   "area": "Economy",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "ConstructBuildingCommand_Execute",
+   "file": "src/economy/ConstructBuildingCommand_Execute.cpp",
+   "area": "Economy",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
    "name": "CreateTradeEffect_BindParameters",
    "file": "src/economy/CreateTradeEffect_BindParameters.cpp",
    "area": "Economy",
@@ -573,6 +661,14 @@
   {
    "name": "MergeSpecificTradesCommand_Execute",
    "file": "src/economy/MergeSpecificTradesCommand_Execute.cpp",
+   "area": "Economy",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "MostPowerfulMerchantLink_Evaluate",
+   "file": "src/economy/MostPowerfulMerchantLink_Evaluate.cpp",
    "area": "Economy",
    "cases": 10400,
    "helper_test": true,
@@ -651,6 +747,22 @@
    "confirmed": true
   },
   {
+   "name": "EstateConstructBuildingCommand_Execute",
+   "file": "src/estates/EstateConstructBuildingCommand_Execute.cpp",
+   "area": "Estates",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "ParliamentAgendaAcceptUIClickAction_Execute",
+   "file": "src/estates/ParliamentAgendaAcceptUIClickAction_Execute.cpp",
+   "area": "Estates",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
    "name": "ActivateSituationEffect_Execute",
    "file": "src/events/ActivateSituationEffect_Execute.cpp",
    "area": "Events",
@@ -675,8 +787,32 @@
    "confirmed": true
   },
   {
+   "name": "KnownInCountryLink_Resolve",
+   "file": "src/government/KnownInCountryLink_Resolve.cpp",
+   "area": "Government",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "CancelAreaExplorationEffect_Execute",
+   "file": "src/map/CancelAreaExplorationEffect_Execute.cpp",
+   "area": "Map",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
    "name": "RenameLocationCommand_Serialize",
    "file": "src/map/RenameLocationCommand_Serialize.cpp",
+   "area": "Map",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "RenameLocationCommand_Validate",
+   "file": "src/map/RenameLocationCommand_Validate.cpp",
    "area": "Map",
    "cases": 10400,
    "helper_test": true,
@@ -779,6 +915,14 @@
    "confirmed": true
   },
   {
+   "name": "DisbandAllLeviesCommand_Serialize",
+   "file": "src/military/DisbandAllLeviesCommand_Serialize.cpp",
+   "area": "Military",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
    "name": "DismissMercenaryCommand_Serialize",
    "file": "src/military/DismissMercenaryCommand_Serialize.cpp",
    "area": "Military",
@@ -805,6 +949,14 @@
   {
    "name": "HirePrisonersAsMercenariesCommand_Serialize",
    "file": "src/military/HirePrisonersAsMercenariesCommand_Serialize.cpp",
+   "area": "Military",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "MergeUnitsCommand_Write",
+   "file": "src/military/MergeUnitsCommand_Write.cpp",
    "area": "Military",
    "cases": 10400,
    "helper_test": true,
@@ -916,6 +1068,22 @@
    "confirmed": true
   },
   {
+   "name": "AddFoodEffect_Execute",
+   "file": "src/other/AddFoodEffect_Execute.cpp",
+   "area": "Other",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "AddSpreaderEffect_Execute",
+   "file": "src/other/AddSpreaderEffect_Execute.cpp",
+   "area": "Other",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
    "name": "AssaultCommand_ResolveTarget",
    "file": "src/other/AssaultCommand_ResolveTarget.cpp",
    "area": "Other",
@@ -924,8 +1092,24 @@
    "confirmed": true
   },
   {
+   "name": "AssignLeaderCommand_CanExecute",
+   "file": "src/other/AssignLeaderCommand_CanExecute.cpp",
+   "area": "Other",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
    "name": "AssumeControlCommand_Serialize",
    "file": "src/other/AssumeControlCommand_Serialize.cpp",
+   "area": "Other",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "ChangeDialectEffect_Execute",
+   "file": "src/other/ChangeDialectEffect_Execute.cpp",
    "area": "Other",
    "cases": 10400,
    "helper_test": true,
@@ -972,6 +1156,14 @@
    "confirmed": true
   },
   {
+   "name": "DetachRegularsCommand_CanExecute",
+   "file": "src/other/DetachRegularsCommand_CanExecute.cpp",
+   "area": "Other",
+   "cases": 10401,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
    "name": "DetachSupportCommand_Serialize",
    "file": "src/other/DetachSupportCommand_Serialize.cpp",
    "area": "Other",
@@ -1012,8 +1204,24 @@
    "confirmed": true
   },
   {
+   "name": "LeaveChivalricOrderEffect_Execute",
+   "file": "src/other/LeaveChivalricOrderEffect_Execute.cpp",
+   "area": "Other",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
    "name": "MothBallCommand_Serialize",
    "file": "src/other/MothBallCommand_Serialize.cpp",
+   "area": "Other",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "ProposeResolutionCommand_Serialize",
+   "file": "src/other/ProposeResolutionCommand_Serialize.cpp",
    "area": "Other",
    "cases": 10400,
    "helper_test": true,
@@ -1056,6 +1264,30 @@
    "file": "src/other/SetGroupLogisticsCommand_Serialize.cpp",
    "area": "Other",
    "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "SetLowbornEffect_Execute",
+   "file": "src/other/SetLowbornEffect_Execute.cpp",
+   "area": "Other",
+   "cases": 10401,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "SetPlayerProficiencyCommand_Write",
+   "file": "src/other/SetPlayerProficiencyCommand_Write.cpp",
+   "area": "Other",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "StartGameCommand_Execute",
+   "file": "src/other/StartGameCommand_Execute.cpp",
+   "area": "Other",
+   "cases": 10401,
    "helper_test": true,
    "confirmed": true
   },
@@ -1198,6 +1430,22 @@
   {
    "name": "DismissReligiousFigureCommand_Serialize",
    "file": "src/religion/DismissReligiousFigureCommand_Serialize.cpp",
+   "area": "Religion",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "EnableReligionEffect_Execute",
+   "file": "src/religion/EnableReligionEffect_Execute.cpp",
+   "area": "Religion",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "FoundReligiousOrderEffect_Validate",
+   "file": "src/religion/FoundReligiousOrderEffect_Validate.cpp",
    "area": "Religion",
    "cases": 10400,
    "helper_test": true,

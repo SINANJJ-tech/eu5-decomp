@@ -14,11 +14,11 @@ static_assert(sizeof(SmallString) == 16);
 
 struct CCreateNewReligionCommand {
     unsigned char pad00[0x20];
-    unsigned int religionId; // +0x20 // GUESS: religion or template identifier
+    unsigned int countryId; // +0x20 // GUESS: country identifier, -1 when unset
     unsigned char pad24[4];
     SmallString name; // +0x28 // GUESS: new religion name
 };
-static_assert(__builtin_offsetof(CCreateNewReligionCommand, religionId) == 0x20);
+static_assert(__builtin_offsetof(CCreateNewReligionCommand, countryId) == 0x20);
 static_assert(__builtin_offsetof(CCreateNewReligionCommand, name) == 0x28);
 
 struct StringSlice { // GUESS: non-owning string view passed to writer
@@ -31,8 +31,8 @@ static_assert(__builtin_offsetof(StringSlice, flag) == 0x0C);
 static_assert(sizeof(StringSlice) == 16);
 
 extern "C" void EU5_ABI Serializer_BeginField(CommandWriter* writer); // GUESS: starts a serialized field entry
-extern "C" unsigned long long EU5_ABI Serializer_WriteToken(CommandWriter* writer, unsigned int token); // GUESS: writes a serialization token
-extern "C" void EU5_ABI Serializer_WriteUInt32(CommandWriter* writer, unsigned int value); // GUESS: writes a 32-bit unsigned integer
+extern "C" unsigned long long EU5_ABI Serializer_WriteToken(CommandWriter* writer, unsigned int token); // GUESS: writes a token
+extern "C" void EU5_ABI Serializer_WriteUInt32(CommandWriter* writer, unsigned int value); // GUESS: writes a 32-bit value
 extern "C" void EU5_ABI Writer_WriteString(CommandWriter* writer, StringSlice* slice, unsigned long long flags); // GUESS: writes a string slice
 
-extern "C" unsigned long long EU5_ABI CreateNewReligionCommand_Serialize(CCreateNewReligionCommand* self, CommandWriter* writer); // GUESS: serializes create new religion command fields
+extern "C" unsigned long long EU5_ABI CreateNewReligionCommand_Serialize(CCreateNewReligionCommand* self, CommandWriter* writer); // GUESS: saves the object

@@ -1,21 +1,21 @@
 #include "TickTask_AIEconomyMonthly_Serialize.h"
 
-// Serializes each element in the tick task's element array into the given serializer context.
-// Returns immediately when the element count is non-positive; otherwise opens a block if nesting
-// depth is non-negative, calls each element's virtual serialize method, and closes the block if needed.
+// Saves the list of pending trades if there are any.
+// Opens a block if the nesting depth is non-negative, calls each element's virtual serialize
+// method, and closes the block if needed.
 extern "C" EU5_ABI void TickTask_AIEconomyMonthly_Serialize(
     CTickTask_AIEconomyMonthly* self,
     SerializerContext* context)
 {
-    int count = self->elementCount;
+    int count = self->pendingTradeCount;
     if (count <= 0) {
         return;
     }
 
-    EconomyTaskElement* element = self->elements;
+    EconomyTaskElement* element = self->pendingTrades;
 
     Serializer_BeginField(context);
-    Serializer_WriteToken(context, kUnknownFieldKey);
+    Serializer_WriteToken(context, kPendingTradesToken);
     Serializer_WriteToken(context, kAssignToken);
 
     int depth = context->nestingDepth;

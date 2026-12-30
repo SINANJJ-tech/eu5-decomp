@@ -1,45 +1,45 @@
 #include "ReorderTradeOrderCommand_Serialize.h"
 
-// Writes the two unsigned integer fields unconditionally, then writes the first byte flag if it is 0 and the second byte flag if it is 1.
-// Returns the result of the last end-entry token write.
-extern "C" EU5_ABI unsigned long long ReorderTradeOrderCommand_Serialize(CReorderTradeOrderCommand* command, void* writer) // GUESS: serializes reorder trade order command
+// Saves the country identifier and the trade order. Saves moveUp when it is 0 and toExtreme when it is 1.
+// Returns the result of the last token write.
+extern "C" EU5_ABI unsigned long long ReorderTradeOrderCommand_Serialize(CReorderTradeOrderCommand* command, void* writer) // GUESS: saves the object
 {
-    constexpr unsigned int kUnknownToken2CD7 = 0x2CD7u; // GUESS: serializer token
-    constexpr unsigned int kTargetIndexKey = 0x4007u; // GUESS: serializer token
-    constexpr unsigned int kFlagZeroKey = 0x3DEEu; // GUESS: serializer token
-    constexpr unsigned int kFlagOneKey = 0x3FFDu; // GUESS: serializer token
+    constexpr unsigned int kCountryToken = 0x2CD7u; // "country" in the game's token table
+    constexpr unsigned int kTradeOrderRefToken = 0x4007u; // "trade_order_ref" in the game's token table
+    constexpr unsigned int kTradeOrderMoveUpToken = 0x3DEEu; // "trade_order_move_up" in the game's token table
+    constexpr unsigned int kTradeOrderToExtremeToken = 0x3FFDu; // "trade_order_to_extreme" in the game's token table
     constexpr unsigned int kAssignToken = 1u; // GUESS: stands between a key and its value
     constexpr unsigned int kEndEntryToken = 0x10u; // GUESS: ends an entry
 
     unsigned long long result;
 
     Serializer_BeginField(writer);
-    Serializer_WriteToken(writer, kUnknownToken2CD7);
+    Serializer_WriteToken(writer, kCountryToken);
     Serializer_WriteToken(writer, kAssignToken);
-    Serializer_WriteUInt32(writer, command->tradeId);
+    Serializer_WriteUInt32(writer, command->countryId);
     Serializer_WriteToken(writer, kEndEntryToken);
 
     Serializer_BeginField(writer);
-    Serializer_WriteToken(writer, kTargetIndexKey);
+    Serializer_WriteToken(writer, kTradeOrderRefToken);
     Serializer_WriteToken(writer, kAssignToken);
-    Serializer_WriteUInt32(writer, command->targetIndex);
+    Serializer_WriteUInt32(writer, command->tradeOrderRef);
     result = Serializer_WriteToken(writer, kEndEntryToken);
 
-    if (command->flagZero == 0)
+    if (command->moveUp == 0)
     {
         Serializer_BeginField(writer);
-        Serializer_WriteToken(writer, kFlagZeroKey);
+        Serializer_WriteToken(writer, kTradeOrderMoveUpToken);
         Serializer_WriteToken(writer, kAssignToken);
-        Serializer_WriteFlag(writer, command->flagZero);
+        Serializer_WriteFlag(writer, command->moveUp);
         result = Serializer_WriteToken(writer, kEndEntryToken);
     }
 
-    if (command->flagOne == 1)
+    if (command->toExtreme == 1)
     {
         Serializer_BeginField(writer);
-        Serializer_WriteToken(writer, kFlagOneKey);
+        Serializer_WriteToken(writer, kTradeOrderToExtremeToken);
         Serializer_WriteToken(writer, kAssignToken);
-        Serializer_WriteFlag(writer, command->flagOne);
+        Serializer_WriteFlag(writer, command->toExtreme);
         return Serializer_WriteToken(writer, kEndEntryToken);
     }
     else

@@ -5,7 +5,7 @@
 extern "C" EU5_ABI void UpgradeSubUnitCommand_Serialize(CUpgradeSubUnitCommand* self, WriteContext* context) // GUESS: serializes the upgrade subunit command
 {
     constexpr int kInvalidSubUnitId = -1; // GUESS: sentinel for unset subunit id
-    constexpr int kSubUnitToken = 0x2D33; // GUESS: subunit field token
+    constexpr int kSubUnitToken = 0x2D33; // "sub_unit" in the game's token table
     constexpr int kAssignToken = 1; // GUESS: stands between a key and its value
     constexpr int kEndEntryToken = 0x10; // GUESS: ends an entry
 

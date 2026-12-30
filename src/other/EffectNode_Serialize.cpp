@@ -1,12 +1,12 @@
 #include "EffectNode_Serialize.h"
 
-// Serializes two small-string fields from the effect node into the output context.
-// Each string is resolved from either its inline storage or heap pointer based on the high bit of its flags byte.
-// Returns the result of the final end-of-field token write.
-extern "C" unsigned long long EU5_ABI EffectNode_Serialize(CEffectNode* self, void* context) // GUESS: serializes two string fields of an effect node
+// Saves the file name and the effect name.
+// Each string comes from its inline storage or its heap pointer, depending on the high bit of its flags byte.
+// Returns the result of the last token write.
+extern "C" unsigned long long EU5_ABI EffectNode_Serialize(CEffectNode* self, void* context) // GUESS: saves the object
 {
-    constexpr unsigned int kFirstFieldToken = 0x1Au; // GUESS: serializer token
-    constexpr unsigned int kSecondFieldToken = 0x59u; // GUESS: serializer token
+    constexpr unsigned int kFileToken = 0x1Au; // "file" in the game's token table
+    constexpr unsigned int kEffectToken = 0x59u; // "effect" in the game's token table
     constexpr unsigned int kAssignToken = 1u; // GUESS: stands between a key and its value
     constexpr unsigned int kEndEntryToken = 0x10u; // GUESS: ends an entry
     constexpr unsigned char kHeapStringMask = 0x80u;
@@ -14,14 +14,14 @@ extern "C" unsigned long long EU5_ABI EffectNode_Serialize(CEffectNode* self, vo
 
     StringSlice slice;
 
-    unsigned char firstFlags = self->firstNameFlags;
+    unsigned char firstFlags = self->fileFlags;
     void* firstData;
     unsigned int firstLength;
     if (firstFlags & kHeapStringMask) {
-        firstData = self->firstNameData;
-        firstLength = self->firstNameLength;
+        firstData = self->fileData;
+        firstLength = self->fileLength;
     } else {
-        firstData = const_cast<void*>(static_cast<const volatile void*>(&self->firstNameData));
+        firstData = const_cast<void*>(static_cast<const volatile void*>(&self->fileData));
         firstLength = firstFlags & kInlineLengthMask;
     }
     slice.data = firstData;
@@ -29,19 +29,19 @@ extern "C" unsigned long long EU5_ABI EffectNode_Serialize(CEffectNode* self, vo
     slice.flag = 0;
 
     Serializer_BeginField(context);
-    (void)Serializer_WriteToken(context, kFirstFieldToken);
+    (void)Serializer_WriteToken(context, kFileToken);
     (void)Serializer_WriteToken(context, kAssignToken);
     Writer_WriteString(context, &slice, 0);
     (void)Serializer_WriteToken(context, kEndEntryToken);
 
-    unsigned char secondFlags = self->secondNameFlags;
+    unsigned char secondFlags = self->effectFlags;
     void* secondData;
     unsigned int secondLength;
     if (secondFlags & kHeapStringMask) {
-        secondLength = self->secondNameLength;
-        secondData = self->secondNameData;
+        secondLength = self->effectLength;
+        secondData = self->effectData;
     } else {
-        secondData = const_cast<void*>(static_cast<const volatile void*>(&self->secondNameData));
+        secondData = const_cast<void*>(static_cast<const volatile void*>(&self->effectData));
         secondLength = secondFlags & kInlineLengthMask;
     }
     slice.data = secondData;
@@ -49,7 +49,7 @@ extern "C" unsigned long long EU5_ABI EffectNode_Serialize(CEffectNode* self, vo
     slice.flag = 0;
 
     Serializer_BeginField(context);
-    (void)Serializer_WriteToken(context, kSecondFieldToken);
+    (void)Serializer_WriteToken(context, kEffectToken);
     (void)Serializer_WriteToken(context, kAssignToken);
     Writer_WriteString(context, &slice, 0);
 
