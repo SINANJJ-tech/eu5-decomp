@@ -816,7 +816,8 @@
    "area": "Military",
    "cases": 10032,
    "helper_test": false,
-   "confirmed": true
+   "confirmed": true,
+   "note": "Checked with a different test, not the public one. The newer cases with zero and other plain numbers as arguments have not been run on it."
   },
   {
    "name": "PlaceNavalTransportRequestCommand_Serialize",
