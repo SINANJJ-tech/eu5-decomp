@@ -2,7 +2,7 @@
  "repo": "SINANJJ-tech/eu5-decomp",
  "chat": "",
  "build": "1.4.8",
- "as_of": "2026-12-30T06:10+01:00",
+ "as_of": "2026-12-30T17:08+01:00",
  "functions": 13280,
  "in_game_years": 5,
  "code_ranges": 671888,
@@ -25,6 +25,10 @@
   },
   {
    "at": "2026-12-30T06:10+01:00",
+   "passed": 5029
+  },
+  {
+   "at": "2026-12-30T17:08+01:00",
    "passed": 5029
   }
  ],
@@ -217,7 +221,9 @@
   "Estate taxable income"
  ],
  "compared_only": [
-  "Maximum tax rate"
+  "Maximum tax rate",
+  "Minimum tax rate",
+  "Monthly tax per estate"
  ],
  "next_jobs": [
   "More new functions to rebuild, once this list runs low",
@@ -1468,7 +1474,7 @@
    "confirmed": true
   }
  ],
- "other_confirmed": 244,
+ "other_confirmed": 381,
  "open": [
   {
    "name": "AICabinetTarget_Unnamed1",
@@ -1720,5 +1726,12 @@
    "area": "Interface",
    "size": 246
   }
- ]
+ ],
+ "running": "The tax calculation is the first whole system we are trying to replace. All four of its estate functions gave the same results as the original inside the game. A two-year run with the replacements started on 30 December at 17:08 and has no result yet.",
+ "stricter": {
+  "match": 4967,
+  "of": 4969,
+  "left": 60
+ },
+ "other_as_of": "30 December, 10:34"
 }
