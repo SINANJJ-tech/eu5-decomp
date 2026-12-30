@@ -7,7 +7,7 @@ body:
     id: job
     attributes:
       label: Job
-      options: [Improve the tools, Review the instructions]
+      options: [Review finished code, Improve the tools, Review the instructions]
     validations: {required: true}
   - type: input
     id: part

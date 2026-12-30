@@ -1,6 +1,6 @@
 # Helping out
 
-The rebuilt C++ and the test script are not here yet, so only jobs on tools, the website and instructions are open. The rules about functions apply once they arrive.
+The first rebuilt C++ is in `src/`, but the test script is not here yet. Open now: reviewing that C++, and work on the tools, the website and the instructions. If you change code in a review, a maintainer has to test it again before it is merged.
 
 ## Claim a job
 

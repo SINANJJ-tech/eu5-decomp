@@ -1,0 +1,6 @@
+name,file,status,readable,run_in_game,tests_passed,independently_confirmed,in_main_count,game_version,class_name,recheck_after_cleaning
+DynastyHomeLink_Resolve,src/characters/DynastyHomeLink_Resolve.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CDynastyHomeLink,retested
+RulerLink_Resolve,src/characters/RulerLink_Resolve.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CRulerLink,retested
+SetDynastyNameTypeEffect_Parse,src/characters/SetDynastyNameTypeEffect_Parse.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CSetDynastyNameTypeEffect,retested
+AddFertilityEffect_Execute,src/population/AddFertilityEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CAddFertilityEffect,retested
+AddPopEffect_Validate,src/population/AddPopEffect_Validate.cpp,passing,reviewed,no,10400,no,no,1.4.8,CAddPopEffect,retested

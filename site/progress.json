@@ -173,6 +173,10 @@
   },
   "jobs": [
     {
+      "t": "Review finished code",
+      "d": "Read one of the C++ files online and confirm, correct or question its guessed names. Say why. You don't need the game, but knowing it helps."
+    },
+    {
       "t": "Improve the tools",
       "d": "Work on the content check, this website or the instructions. You don't need the game."
     },
@@ -200,8 +204,44 @@
     "Rebuild functions that don't pass yet. AI and interface are nearly untouched",
     "Rebuild shared classes and structures so one small system uses the same headers",
     "Complete the tax functions so a whole system can be replaced",
-    "Review finished code and confirm or mark guessed names",
     "Get the test tools running on a fresh machine with your own copy of the game"
   ],
-  "draft": 714
+  "draft": 714,
+  "online": [
+    {
+      "name": "DynastyHomeLink_Resolve",
+      "file": "src/characters/DynastyHomeLink_Resolve.cpp",
+      "area": "Characters",
+      "cases": 10400,
+      "confirmed": true
+    },
+    {
+      "name": "RulerLink_Resolve",
+      "file": "src/characters/RulerLink_Resolve.cpp",
+      "area": "Characters",
+      "cases": 10400,
+      "confirmed": true
+    },
+    {
+      "name": "SetDynastyNameTypeEffect_Parse",
+      "file": "src/characters/SetDynastyNameTypeEffect_Parse.cpp",
+      "area": "Characters",
+      "cases": 10400,
+      "confirmed": true
+    },
+    {
+      "name": "AddFertilityEffect_Execute",
+      "file": "src/population/AddFertilityEffect_Execute.cpp",
+      "area": "Population",
+      "cases": 10400,
+      "confirmed": true
+    },
+    {
+      "name": "AddPopEffect_Validate",
+      "file": "src/population/AddPopEffect_Validate.cpp",
+      "area": "Population",
+      "cases": 10400,
+      "confirmed": false
+    }
+  ]
 }
