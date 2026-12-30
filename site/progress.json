@@ -172,7 +172,7 @@
     "done": false
    },
    {
-    "name": "1,000 individually written functions are byte-exact",
+    "name": "1,000 functions with their own source are byte-exact, not counting repeats",
     "done": false
    }
   ]
@@ -1890,10 +1890,12 @@
  "verified": 5430,
  "split_note": "The passing count is from about 18:50 on 30 December (Berlin time). The coloured split, the share by size, the map and the tables by size and part of the game are from 17:41, when 5,400 passed.",
  "byte_exact": {
-  "individual": 170,
-  "repeats": 15362,
-  "bytes": 1393126,
-  "code_share": "0.74%",
-  "as_of": "30 December 2026"
+  "individual": 338,
+  "repeats": 55183,
+  "bytes": 3591725,
+  "code_share": "1.9%",
+  "as_of": "30 December 2026",
+  "scripted": 148,
+  "note": "19,688 of the repeats are one pattern of only 30 bytes."
  }
 }
