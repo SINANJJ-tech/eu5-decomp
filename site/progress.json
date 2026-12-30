@@ -2,7 +2,7 @@
  "repo": "SINANJJ-tech/eu5-decomp",
  "chat": "",
  "build": "1.4.8",
- "as_of": "2026-12-30T17:42+01:00",
+ "as_of": "2026-12-30T17:41+01:00",
  "functions": 13280,
  "code_ranges": 671888,
  "history": [
@@ -27,45 +27,45 @@
    "passed": 5029
   },
   {
-   "at": "2026-12-30T17:42+01:00",
-   "passed": 5023
+   "at": "2026-12-30T17:41+01:00",
+   "passed": 5022
   }
  ],
  "areas": [
   {
    "name": "Diplomacy",
    "total": 971,
-   "passed": 289,
+   "passed": 286,
    "bytes": 669030,
-   "bytes_passed": 58581
+   "bytes_passed": 44138
   },
   {
    "name": "AI",
    "total": 343,
    "passed": 7,
    "bytes": 225437,
-   "bytes_passed": 1728
+   "bytes_passed": 301
   },
   {
    "name": "Economy",
    "total": 754,
    "passed": 332,
    "bytes": 348338,
-   "bytes_passed": 62086
+   "bytes_passed": 59072
   },
   {
    "name": "Military",
    "total": 656,
    "passed": 238,
    "bytes": 441185,
-   "bytes_passed": 35714
+   "bytes_passed": 32381
   },
   {
    "name": "Estates and parliament",
    "total": 335,
    "passed": 198,
    "bytes": 211980,
-   "bytes_passed": 40667
+   "bytes_passed": 40325
   },
   {
    "name": "Population",
@@ -79,7 +79,7 @@
    "total": 27,
    "passed": 11,
    "bytes": 24914,
-   "bytes_passed": 4486
+   "bytes_passed": 2441
   },
   {
    "name": "Interface",
@@ -93,51 +93,46 @@
    "total": 673,
    "passed": 237,
    "bytes": 365195,
-   "bytes_passed": 47780
+   "bytes_passed": 47653
   },
   {
    "name": "Unclassified",
    "total": 9019,
-   "passed": 3648,
+   "passed": 3644,
    "bytes": 4158819,
-   "bytes_passed": 570334
+   "bytes_passed": 556889
   }
  ],
  "sizes": [
   {
-   "name": "1 to 32",
-   "total": 217,
-   "passed": 176
-  },
-  {
-   "name": "33 to 64",
-   "total": 1123,
-   "passed": 486
+   "name": "1 to 64",
+   "total": 1340,
+   "passed": 662
   },
   {
    "name": "65 to 128",
    "total": 3284,
-   "passed": 2209
+   "passed": 2180
   },
   {
    "name": "129 to 256",
    "total": 3150,
-   "passed": 1479
+   "passed": 1423
   },
   {
    "name": "257 to 512",
    "total": 2485,
-   "passed": 481
+   "passed": 441
   },
   {
    "name": "513 to 1,024",
    "total": 1466,
-   "passed": 168
+   "passed": 153
   },
   {
    "name": "Over 1,024",
    "total": 1555,
-   "passed": 30
+   "passed": 29
   }
  ],
  "milestones": {
@@ -210,10 +205,10 @@
  ],
  "contributors": [],
  "merged": [],
- "passed": 5029,
+ "passed": 5022,
  "generated": 4266,
  "bytes": 6921943,
- "bytes_passed": 838012,
+ "bytes_passed": 799836,
  "replaced": [
   "Rebel count",
   "Estate loyalty",
@@ -228,7 +223,7 @@
   "Rewrite drafts and script-generated translations that pass into finished C++ with real names and types, then test them again",
   "Complete the tax functions so a whole system can be replaced"
  ],
- "draft": 714,
+ "draft": 707,
  "online": [
   {
    "name": "AIParliamentTarget_Serialize",
@@ -676,7 +671,7 @@
    "area": "Economy",
    "cases": 10400,
    "helper_test": true,
-   "confirmed": true
+   "confirmed": false
   },
   {
    "name": "RemoveGoodsTradePolicyEffect_Execute",
@@ -740,7 +735,7 @@
    "area": "Economy",
    "cases": 10400,
    "helper_test": true,
-   "confirmed": true
+   "confirmed": false
   },
   {
    "name": "TickTask_AIEconomyMonthly_Serialize",
@@ -1472,7 +1467,7 @@
    "confirmed": true
   }
  ],
- "other_confirmed": 381,
+ "other_confirmed": 378,
  "open": [
   {
    "name": "AICabinetTarget_Unnamed1",
@@ -1725,13 +1720,12 @@
    "size": 246
   }
  ],
- "stricter": "We tested the whole main list again with stricter cases. 5,023 functions passed, including two that needed a small fix first. Six failed and no longer count as passing.",
- "other_as_of": "30 December, 10:34",
+ "stricter": "We tested the whole main list again with stricter cases. 5,023 functions passed, including two that needed a small fix first. One of them is not counted yet because of a bookkeeping error. Six failed and no longer count as passing.",
+ "other_as_of": "30 December, 17:41",
  "runs": [
   "Rebel count, estate loyalty and estate taxable income ran together for 5 in-game years.",
   "The four estate tax functions ran together for 2 in-game years without a crash. In the first year, every result was also checked against the original, with no differences. After saving and reloading, the second year ran on the rebuilt code only.",
   "The four are part of the tax calculation, the first whole system we are trying to replace. It has 9 core functions, so 5 are still to do."
  ],
- "verified": 5400,
- "split_note": "The coloured split, the share by size, the map and the tables by size and part of the game are from before a recount on 30 December. The split adds up to 5,410 passing functions. The recount gave 5,400."
+ "sized": 4888
 }

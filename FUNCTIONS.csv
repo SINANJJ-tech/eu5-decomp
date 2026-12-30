@@ -54,7 +54,7 @@ ConstructBuildingCommand_Execute,src/economy/ConstructBuildingCommand_Execute.cp
 CreateTradeEffect_BindParameters,src/economy/CreateTradeEffect_BindParameters.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CCreateTradeEffect,retested,yes
 DestroyBuildingCommand_Execute,src/economy/DestroyBuildingCommand_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CDestroyBuildingCommand,retested,yes
 MergeSpecificTradesCommand_Execute,src/economy/MergeSpecificTradesCommand_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CMergeSpecificTradesCommand,retested,yes
-MostPowerfulMerchantLink_Evaluate,src/economy/MostPowerfulMerchantLink_Evaluate.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CMostPowerfulMerchantLink,retested,yes
+MostPowerfulMerchantLink_Evaluate,src/economy/MostPowerfulMerchantLink_Evaluate.cpp,passing,reviewed,no,10400,no,no,1.4.8,CMostPowerfulMerchantLink,retested,yes
 RemoveGoodsTradePolicyEffect_Execute,src/economy/RemoveGoodsTradePolicyEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CRemoveGoodsTradePolicyEffect,retested,yes
 ReorderTradeOrderCommand_Serialize,src/economy/ReorderTradeOrderCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CReorderTradeOrderCommand,retested,yes
 RepayAllLoansCommand_Serialize,src/economy/RepayAllLoansCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CRepayAllLoansCommand,retested,yes
@@ -62,7 +62,7 @@ RepayAllPossibleLoansCommand_Serialize,src/economy/RepayAllPossibleLoansCommand_
 RepayLoanCommand_Serialize,src/economy/RepayLoanCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CRepayLoanCommand,retested,yes
 SellBondsCommand_Serialize,src/economy/SellBondsCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CSellBondsCommand,retested,yes
 SetBuildingSubsidisedEffect_Execute,src/economy/SetBuildingSubsidisedEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CSetBuildingSubsidisedEffect,retested,yes
-SetGoodsExportTradePolicyCommand_Serialize,src/economy/SetGoodsExportTradePolicyCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CSetGoodsExportTradePolicyCommand,retested,yes
+SetGoodsExportTradePolicyCommand_Serialize,src/economy/SetGoodsExportTradePolicyCommand_Serialize.cpp,passing,reviewed,no,10400,no,no,1.4.8,CSetGoodsExportTradePolicyCommand,retested,yes
 TickTask_AIEconomyMonthly_Serialize,src/economy/TickTask_AIEconomyMonthly_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CTickTask_AIEconomyMonthly,retested,yes
 EstateConstructBuildingCommand_Execute,src/estates/EstateConstructBuildingCommand_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CEstateConstructBuildingCommand,retested,yes
 ParliamentAgendaAcceptUIClickAction_Execute,src/estates/ParliamentAgendaAcceptUIClickAction_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CParliamentAgendaAcceptUIClickAction,retested,yes
