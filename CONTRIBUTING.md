@@ -1,5 +1,7 @@
 # Helping out
 
+The rebuilt C++ and the test script are not here yet, so only jobs on tools, the website and instructions are open. The rules about functions apply once they arrive.
+
 ## Claim a job
 
 1. Open an issue with the **Claim a job** form. If someone already has that job, pick another.

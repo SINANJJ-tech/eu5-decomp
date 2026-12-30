@@ -1,5 +1,5 @@
 {
-  "repo": "",
+  "repo": "SINANJJ-tech/eu5-decomp",
   "chat": "",
   "build": "1.4.7",
   "as_of": "2026-12-29T19:21+01:00",
@@ -7,15 +7,32 @@
   "tested": 1787,
   "readable": 112,
   "in_game": 3,
-  "in_game_names": ["Rebel count", "Estate loyalty", "Estate taxable income"],
+  "in_game_names": [
+    "Rebel count",
+    "Estate loyalty",
+    "Estate taxable income"
+  ],
   "in_game_years": 5,
   "byte_exact": 0,
   "code_ranges": 692148,
   "history": [],
   "areas": [],
   "sizes": [],
-  "milestones": {"done": 4, "of": 8, "list": []},
-  "jobs": [],
+  "milestones": {
+    "done": 4,
+    "of": 8,
+    "list": []
+  },
+  "jobs": [
+    {
+      "t": "Improve the tools",
+      "d": "Work on the content check, this website or the instructions. You don't need the game."
+    },
+    {
+      "t": "Review the instructions",
+      "d": "Read them as a new helper and report what is unclear or missing. You don't need the game."
+    }
+  ],
   "contributors": [],
   "merged": []
 }

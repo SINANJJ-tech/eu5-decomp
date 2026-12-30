@@ -4,6 +4,10 @@ Rebuilding the gameplay code of Europa Universalis V (PC, version 1.4.7) as read
 
 A function counts as **passing** when the test script gets the same results from it as from the original on every input tried. That is strong evidence, not proof. **Byte-exact** means the compiled code is identical to the game's. No function here is byte-exact yet, and the two are always counted separately.
 
+**Status:** the rebuilt C++ and the test script are not in this repository yet. For now you can help with the tools, the website and the instructions. Function work opens after that.
+
+Progress: https://sinanjj-tech.github.io/eu5-decomp/
+
 - To help, read [CONTRIBUTING.md](CONTRIBUTING.md).
 - If you use an AI agent, point it at [AGENTS.md](AGENTS.md).
 
