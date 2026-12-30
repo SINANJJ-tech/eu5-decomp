@@ -3,11 +3,12 @@ description: Reserve a job for 7 days so nobody does it twice
 title: "Claim: "
 labels: [claim]
 body:
-  - type: dropdown
+  - type: input
     id: job
     attributes:
       label: Job
-      options: [Review finished code, Improve the tools, Review the instructions]
+      description: 'Check that this is the job you want. Open now: "Review finished code", "Improve the tools" or "Review the instructions".'
+      placeholder: Review finished code
     validations: {required: true}
   - type: input
     id: part
@@ -15,11 +16,11 @@ body:
       label: Which part?
       description: Name the function, file or tool.
     validations: {required: true}
-  - type: dropdown
+  - type: input
     id: how
     attributes:
       label: How will you work on it?
-      options: [By hand, "With an AI agent, checked by me", Both]
+      description: 'For example: by hand, or with an AI agent and checked by you.'
     validations: {required: true}
   - type: checkboxes
     id: rules
