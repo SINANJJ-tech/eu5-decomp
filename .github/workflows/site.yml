@@ -1,0 +1,17 @@
+name: Website
+# Started by hand only. Running it makes the site public.
+on: workflow_dispatch
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: {name: github-pages}
+    steps:
+      - uses: actions/checkout@v7
+        with: {persist-credentials: false}
+      - uses: actions/upload-pages-artifact@v5
+        with: {path: site}
+      - uses: actions/deploy-pages@v5

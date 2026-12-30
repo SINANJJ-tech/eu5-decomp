@@ -1,0 +1,21 @@
+{
+  "repo": "",
+  "chat": "",
+  "build": "1.4.7",
+  "as_of": "2026-12-29T19:21+01:00",
+  "functions": 13280,
+  "tested": 1787,
+  "readable": 112,
+  "in_game": 3,
+  "in_game_names": ["Rebel count", "Estate loyalty", "Estate taxable income"],
+  "in_game_years": 5,
+  "byte_exact": 0,
+  "code_ranges": 692148,
+  "history": [],
+  "areas": [],
+  "sizes": [],
+  "milestones": {"done": 4, "of": 8, "list": []},
+  "jobs": [],
+  "contributors": [],
+  "merged": []
+}

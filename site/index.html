@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EU5 Decomp</title>
+<meta name="claude:search" content="Progress site for a fan decompilation of Europa Universalis V: gameplay functions rebuilt as C++ and tested against the original. Has progress, map, burndown, join and how-it-works views, and a form that writes a claim for a job. Laid out like the Spore and Fallout decompilation progress sites.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e6f1f5,#0c1b24);--panel:light-dark(#fff,#132833);--ink:light-dark(#13242e,#e9f1f3);--mut:light-dark(#465b67,#a5bac4);--line:light-dark(#c3d6de,#28444f);--todo:light-dark(#d3e1e7,#24414d);--test:light-dark(#1c7fae,#4fb3e0);--read:light-dark(#8a4513,#e0a468);--game:light-dark(#c00f69,#ff6bb4);--code:light-dark(#dfebf0,#1a3441)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+header,main,footer{max-width:960px;margin:auto;padding-inline:16px}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:0 24px;padding-top:20px}
+header>a{font-weight:700;font-size:20px;color:var(--ink);text-decoration:none;padding:9px 0}
+nav{display:flex;flex-wrap:wrap;gap:0 18px}nav a{color:var(--mut);text-decoration:none;padding:9px 0;min-height:44px}
+nav a[aria-current]{color:var(--ink);box-shadow:inset 0 -2px var(--game)}
+a{color:var(--game);text-underline-offset:3px}:focus-visible{outline:3px solid var(--game);outline-offset:2px}
+h1{font-size:clamp(30px,5vw,42px);line-height:1.12;margin:28px 0 10px;text-wrap:balance}h2{font-size:21px;line-height:1.3;margin:38px 0 10px}h3{font-size:16px;margin:0}
+p{max-width:68ch;margin:0 0 14px}.lede{color:var(--mut);font-size:17px}.note{color:var(--mut);font-size:14px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:20px;margin-bottom:16px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-bottom:20px}
+.stats b{display:block;font-size:34px;line-height:1.15;font-variant-numeric:tabular-nums}.stats span{color:var(--mut);font-size:14px;line-height:1.4;display:block}
+.bar{display:flex;height:16px;border-radius:8px;overflow:hidden;background:var(--todo)}.bar i{display:block;flex:none}
+.leg{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mut);margin-top:10px}.leg i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.scroll,pre{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+th,td{padding:8px;text-align:right;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left}th{color:var(--mut);font-weight:600}
+canvas,svg{display:block;width:100%}svg text{font-size:13px;fill:var(--mut)}
+pre{background:var(--code);border-radius:6px;padding:14px;font-size:14px;margin:0 0 14px;white-space:pre-wrap;overflow-wrap:anywhere}
+label{display:block;font-weight:600;margin:14px 0 4px}select,input,textarea{width:100%;min-height:44px;font:16px system-ui,sans-serif;padding:9px 11px;border:1px solid var(--mut);border-radius:6px;background:var(--bg);color:var(--ink)}
+.btn{display:inline-block;min-height:44px;font:600 16px system-ui,sans-serif;padding:10px 18px;border:0;border-radius:6px;background:var(--game);color:light-dark(#fff,#1b0510);cursor:pointer;text-decoration:none}
+li{margin:7px 0;max-width:68ch}section[hidden]{display:none}
+footer{color:var(--mut);font-size:14px;padding-block:32px 40px}
+@media(max-width:640px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats b{font-size:28px}}
+</style></head><body>
+<header><a href="#progress">EU5 Decomp</a><nav id="nav"></nav></header>
+<main>
+<section id="v-progress">
+<h1>Europa Universalis V, rebuilt function by function</h1>
+<p class="lede">We are rewriting the gameplay code of EU5 as C++ that behaves like the original, and testing every function against the game itself.</p>
+<div class="panel"><div class="stats" id="stats"></div><div class="bar" id="bar"></div><div class="leg" id="leg"></div></div>
+<p><b>Passing tests</b> means the rebuilt function gave the same results as the original on every input we tried. That is strong evidence, not proof. <b>Byte-exact</b>, where the compiled code is identical to the game's, is a stricter standard that no function here meets yet.</p>
+<div id="ingame"></div>
+<div id="x-hist"></div><div id="x-size"></div><div id="x-area"></div><div id="x-people"></div><div id="x-merged"></div>
+<h2>Help rebuild it</h2><p>Pick a job, claim it, and send a pull request. You can write the code yourself or with an AI agent. <a href="#join">Start here</a></p>
+</section>
+
+<section id="v-map" hidden><h1>Map</h1><p class="lede" id="maptext"></p>
+<div class="panel"><canvas id="cv" role="img" aria-label="Grid with one square per gameplay function, coloured by state"></canvas><div class="leg" id="leg2"></div></div>
+<p class="note">Squares are grouped by state. Their position says nothing about where a function sits in the game.</p></section>
+
+<section id="v-burndown" hidden><h1>Burndown</h1><p class="lede">What is left, counted down to zero.</p><div class="panel"><table><thead><tr><th>Still to do</th><th>Left</th><th>Done</th></tr></thead><tbody id="burn"></tbody></table></div><div id="x-miles"></div></section>
+
+<section id="v-join" hidden><h1>Join</h1><p class="lede">Pick a job, claim it so nobody does it twice, and open a pull request when it passes.</p>
+<h2>You need</h2><ul id="need"><li>Your own legal copy of EU5 for PC, version <span class="bld"></span></li><li>A free GitHub account</li><li>Some C++, or an AI agent that writes it and the patience to check its work</li></ul>
+<h2>Claim a job</h2>
+<form class="panel" id="claim"><label for="job" style="margin-top:0">Job</label><select id="job"></select><p class="note" id="jobd" style="margin:8px 0 0"></p>
+<label for="fn">Which part? (optional)</label><input id="fn" maxlength="120" placeholder="For example: estate income">
+<label for="tool">How will you work on it?</label><select id="tool"><option>By hand</option><option>With an AI agent, checked by me</option><option>Both</option></select>
+<label for="out">Your claim</label><pre id="out" tabindex="0"></pre>
+<div id="act"></div><p class="note" id="said" role="status" style="margin:10px 0 0"></p></form>
+<h2>From claim to merged</h2><ol><li>Post your claim. The job is yours for 7 days, and an update keeps it yours for longer.</li><li>Write the function on your own computer and run the tests against your copy of the game.</li><li>Open a pull request. Say what you tested, and which AI model helped, if one did.</li><li>Automatic checks build your code and run the shared tests on a temporary machine that has no access to the game.</li><li>A maintainer reviews it, merges it and credits you on this site.</li></ol><p>Stuck? Release the job and leave your notes. A failed attempt that is written down still helps the next person.</p>
+<h2>Using an AI agent?</h2><p>Paste this to it:</p><pre>Read AGENTS.md in the EU5 Decomp repository and follow it. Work only on the job I claimed. Never commit game files, disassembly or raw decompiler output. Report a function as passing only when the test script says so, and tell me what you could not solve.</pre>
+<h2>The rules, briefly</h2><ul><li>No game files, art, text, executables, machine code, disassembly or raw decompiler output</li><li>No leaked source code, and nothing covered by an NDA</li><li>The test script decides what passes. A person or an AI saying it looks right does not count</li><li>Never change a test to make a function pass</li></ul><div id="talk"></div></section>
+
+<section id="v-how" hidden><h1>How it works</h1>
+<h2>What "passing tests" means</h2><p>The original function and the rebuilt one get the same inputs. If any result differs, the rebuilt one fails. Inputs nobody tried could still behave differently.</p>
+<h2>What "in the game" means</h2><p>The rebuilt function replaced the original in a separate copy of the game, and the game kept running with it. This is the hardest test we do so far.</p>
+<h2>How to read the total</h2><p>The number of gameplay functions is an estimate. The whole program splits into <span id="ranges"></span> pieces of code, but most of them are libraries, wrappers and cleanup that do not need rewriting by hand.</p>
+<h2>Why bother</h2><p>To understand how the game really calculates things, to help modders, and to preserve it. Readable, tested code is also the first step towards fixing or extending it.</p>
+<h2>What is not here</h2><p>No game code, data or art, and nothing you can play. You need to own the game to work on it.</p></section>
+</main>
+<footer><p>Game version <span class="bld"></span>. Numbers from <span id="when"></span>.<span id="err"></span></p><p>An unofficial fan project, not affiliated with or endorsed by Paradox Interactive. Europa Universalis is a trademark of its owner.</p></footer>
+<script>{
+const $=i=>document.getElementById(i),n=x=>Number(x).toLocaleString('en-US'),E=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),pc=(a,b)=>(a/b*100).toFixed(1)+'%';
+const V=[['progress','Progress'],['map','Map'],['burndown','Burndown'],['join','Join'],['how','How it works']];
+let D=null;
+const S=()=>[['In the game',D.in_game,'--game'],['Readable',D.readable-D.in_game,'--read'],['Passing tests',D.tested-D.readable,'--test'],['Not yet',D.functions-D.tested,'--todo']];
+const go=()=>{const h=location.hash.slice(1),v=V.some(x=>x[0]==h)?h:'progress';V.forEach(([k])=>$('v-'+k).hidden=k!=v);$('nav').innerHTML=V.map(([k,t])=>`<a href="#${k}"${k==v?' aria-current="page"':''}>${t}</a>`).join('')+(D&&D.repo?`<a href="https://github.com/${E(D.repo)}">GitHub</a>`:'');scrollTo(0,0);if(D)draw()};
+const draw=()=>{const c=$('cv'),w=c.clientWidth;if(!w)return;const cols=w<560?83:166,rows=Math.ceil(D.functions/cols),r=devicePixelRatio||1,s=w/cols;c.style.height=rows*s+'px';c.width=w*r;c.height=rows*s*r;const g=c.getContext('2d');g.scale(r,r);const p=document.createElement('i');document.body.append(p);let k=0;for(const[,q,v]of S()){p.style.color=`var(${v})`;g.fillStyle=getComputedStyle(p).color;for(let i=0;i<q;i++,k++)g.fillRect(k%cols*s,Math.floor(k/cols)*s,s*.84,s*.84)}p.remove()};
+const tbl=(t,h,r)=>r.length?`<h2>${t}</h2><div class="panel scroll"><table><thead><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${r.map(a=>`<tr>${a.map(x=>`<td>${E(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`:'';
+const chart=h=>{if(h.length<2)return'';const W=900,H=250,L=60,R=120,T=16,B=32,a=h.map(p=>[Date.parse(p.at),p.tested]),x0=a[0][0],x1=a.at(-1)[0],m=Math.max(...a.map(p=>p[1]))*1.1,X=t=>L+(W-L-R)*(t-x0)/(x1-x0),Y=v=>T+(H-T-B)*(1-v/m);const f=t=>new Date(t).toLocaleDateString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
+return`<h2>Over time</h2><div class="panel scroll"><svg viewBox="0 0 ${W} ${H}" style="min-width:560px" role="img" aria-label="Functions passing tests over time">${[0,.5,1].map(q=>`<line x1="${L}" x2="${W-R}" y1="${Y(m/1.1*q)}" y2="${Y(m/1.1*q)}" stroke="var(--line)"/><text x="${L-8}" y="${Y(m/1.1*q)+4}" text-anchor="end">${n(Math.round(m/1.1*q))}</text>`).join('')}<polyline points="${a.map(p=>X(p[0])+','+Y(p[1])).join(' ')}" fill="none" stroke="var(--test)" stroke-width="3"/>${a.map(p=>`<circle cx="${X(p[0])}" cy="${Y(p[1])}" r="4" fill="var(--test)"/>`).join('')}<text x="${X(x1)+10}" y="${Y(a.at(-1)[1])+5}" style="fill:var(--test);font-weight:600">${n(a.at(-1)[1])} passing</text><text x="${L}" y="${H-8}">${f(x0)}</text><text x="${W-R}" y="${H-8}" text-anchor="end">${f(x1)}</text></svg></div>`};
+const jobs=()=>D.jobs.length?D.jobs:[{t:'Rebuild a gameplay function',d:'Write readable C++ for one function and get it through the tests.'},{t:'Make tested code readable',d:'Give passing functions real names and clear types without changing what they do.'},{t:'Test the tests',d:'Look for inputs where a function that passes still behaves differently.'},{t:'Improve the tools',d:'Work on the test script, this website or the instructions. No copy of the game needed.'}];
+const text=()=>`Claim: ${$('job').value}${$('fn').value.trim()?' ('+$('fn').value.trim()+')':''}\n\nHow I will work: ${$('tool').value}\nGame version: ${D.build}\nI own the game and have read the rules.`;
+const claim=()=>{const j=jobs().find(x=>x.t==$('job').value);$('jobd').textContent=j.d;$('out').textContent=text();if(D.repo){const t=text().split('\n')[0];$('act').innerHTML=`<a class="btn" href="https://github.com/${E(D.repo)}/issues/new?${E(new URLSearchParams({template:'claim.yml',title:t,job:$('job').value,part:$('fn').value.trim(),how:$('tool').value}))}">Post claim on GitHub</a>`}};
+const show=()=>{const d=D;document.querySelectorAll('.bld').forEach(e=>e.textContent=d.build);$('ranges').textContent=n(d.code_ranges);$('when').textContent=new Date(d.as_of).toLocaleString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'Europe/Berlin'});
+$('stats').innerHTML=[[pc(d.tested,d.functions),'of gameplay functions pass tests'],[n(d.tested),`of about ${n(d.functions)} pass tests`],[n(d.readable),'are readable C++'],[n(d.in_game),'have run in the game']].map(s=>`<div><b>${s[0]}</b><span>${s[1]}</span></div>`).join('');
+$('bar').innerHTML=S().slice(0,3).map(s=>`<i style="width:${s[1]/d.functions*100}%;background:var(${s[2]})"></i>`).join('');
+$('leg').innerHTML=$('leg2').innerHTML=S().map(s=>`<span><i style="background:var(${s[2]})"></i>${s[0]} ${n(s[1])}</span>`).join('');
+$('ingame').innerHTML=`<h2>Already running in the game</h2><div class="panel"><p>${d.in_game_names.map(E).join(', ')}.</p><p style="margin:0">All ${n(d.in_game)} replaced the originals at the same time in a separate copy of EU5, which then ran for ${n(d.in_game_years)} in-game years.</p></div>`;
+$('x-hist').innerHTML=chart(d.history);$('x-size').innerHTML=tbl('By function size',['Size','Passing','Of','Share'],d.sizes.map(r=>[r.name,n(r.tested),n(r.total),pc(r.tested,r.total)]));$('x-area').innerHTML=tbl('By part of the game',['Part','Passing','Of','Share'],d.areas.map(r=>[r.name,n(r.tested),n(r.total),pc(r.tested,r.total)]));
+$('x-people').innerHTML=tbl('Contributors',['Contributor','Pull requests','Functions'],d.contributors.map(r=>[r.name,n(r.prs),n(r.functions)]));$('x-merged').innerHTML=tbl('Recent pull requests',['Pull request','Author','Functions','Model or tool'],d.merged.map(r=>[r.title,r.author,n(r.functions),r.tool]));
+$('maptext').textContent=`Every square is one of the roughly ${n(d.functions)} gameplay functions.`;
+$('burn').innerHTML=[['Functions that do not pass tests yet',d.functions-d.tested,d.tested],['Functions that are not readable yet',d.functions-d.readable,d.readable],['Functions that have not run in the game',d.functions-d.in_game,d.in_game],['Milestones',d.milestones.of-d.milestones.done,d.milestones.done]].map(r=>`<tr><td>${r[0]}</td><td><b>${n(r[1])}</b></td><td>${n(r[2])}</td></tr>`).join('');
+$('x-miles').innerHTML=tbl('Milestones',['Milestone','State'],d.milestones.list.map(m=>[m.name,m.done?'Done':'Open']));
+$('job').innerHTML=jobs().map(j=>`<option>${E(j.t)}</option>`).join('');
+if(d.chat)$('talk').innerHTML=`<h2>Talk to us</h2><p><a href="${E(d.chat)}">Join the chat</a></p>`;
+if(!d.repo){$('act').innerHTML='<button class="btn" id="copy" type="button">Copy claim</button>';$('said').textContent='This is a preview. Once the project is on GitHub, this button posts the claim there.';$('copy').onclick=()=>navigator.clipboard.writeText(text()).then(()=>$('said').textContent='Copied. Claims cannot be posted until the project is on GitHub.',()=>$('said').textContent='Copying was blocked. Select the claim text and copy it by hand.')}
+$('claim').oninput=claim;$('claim').onsubmit=e=>e.preventDefault();const h=self.claude?.hot;h?.snapshot?.(()=>({c:['job','fn','tool'].map(i=>$(i).value)}));const old=h?.data?.c;if(old)['job','fn','tool'].forEach((i,k)=>{const e=$(i),b=e.value;e.value=old[k];if(e.selectedIndex===-1)e.value=b});claim();go()};
+addEventListener('hashchange',go);const ro=new ResizeObserver(()=>D&&draw());ro.observe($('cv'));matchMedia('(prefers-color-scheme:dark)').onchange=()=>D&&draw();const mo=new MutationObserver(()=>D&&draw());mo.observe(document.documentElement,{attributeFilter:['data-theme']});
+go();fetch('progress.json').then(r=>r.ok?r.json():Promise.reject()).then(d=>{D=d;show()}).catch(()=>$('err').textContent=' The numbers could not be loaded. Reload to try again.');
+}</script></body></html>

@@ -1,0 +1,32 @@
+name: Claim a job
+description: Reserve a job for 7 days so nobody does it twice
+title: "Claim: "
+labels: [claim]
+body:
+  - type: dropdown
+    id: job
+    attributes:
+      label: Job
+      options: [Rebuild a gameplay function, Make tested code readable, Test the tests, Improve the tools]
+    validations: {required: true}
+  - type: input
+    id: part
+    attributes:
+      label: Which part?
+      description: Name the function, file or tool.
+    validations: {required: true}
+  - type: dropdown
+    id: how
+    attributes:
+      label: How will you work on it?
+      options: [By hand, "With an AI agent, checked by me", Both]
+    validations: {required: true}
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Before you start
+      options:
+        - label: I have read CONTRIBUTING.md
+          required: true
+        - label: If this job needs the game, I own a legal copy
+          required: true
