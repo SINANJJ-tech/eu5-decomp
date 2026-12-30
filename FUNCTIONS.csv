@@ -3,7 +3,6 @@ AIParliamentTarget_Serialize,src/ai/AIParliamentTarget_Serialize.cpp,passing,rev
 FriendlyNavalTransportObjective_Serialize,src/ai/FriendlyNavalTransportObjective_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CFriendlyNavalTransportObjective,retested,yes
 HuntArmiesBaseObjective_Serialize,src/ai/HuntArmiesBaseObjective_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CHuntArmiesBaseObjective,retested,yes
 JoinToUnitObjective_GetTarget,src/ai/JoinToUnitObjective_GetTarget.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CJoinToUnitObjective,retested,yes
-PatrolTheSeasObjective_IsValid,src/ai/PatrolTheSeasObjective_IsValid.cpp,passing,reviewed,no,10400,no,no,1.4.8,CPatrolTheSeasObjective,retested,yes
 PatrolTheSeasObjective_Serialize,src/ai/PatrolTheSeasObjective_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CPatrolTheSeasObjective,retested,yes
 ProvinceBasedTacticalMilitaryObjective_Serialize,src/ai/ProvinceBasedTacticalMilitaryObjective_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CProvinceBasedTacticalMilitaryObjective,retested,yes
 WinWarObjective_Refresh,src/ai/WinWarObjective_Refresh.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CWinWarObjective,retested,yes

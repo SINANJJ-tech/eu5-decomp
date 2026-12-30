@@ -27,6 +27,7 @@ The script finds the original function by its size and the SHA-256 of its machin
 `symbols` in `fingerprints.csv` says where each external name comes from: `Name=12+0` means the place that instruction number 12 of the original refers to.
 
 **Limits.**
+- Known gap: the test does not try zero, -1 and other plain numbers in every argument register. It wrongly passed `PatrolTheSeasObjective_IsValid`, which replaced a zero argument with another value. That function was taken out until it is repaired, and the next update adds the missing cases.
 - Not compared: bytes left over in a reused local buffer, some stack arguments, floating-point arguments, and spare argument registers when the called function is unknown.
 - A pass is strong evidence for one function alone. It is not proof, and it does not show that the function works inside the running game.
 - Functions marked `no` under `behaviour_test` in `FUNCTIONS.csv` cannot be judged by this script. They were checked in another way.

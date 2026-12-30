@@ -259,14 +259,6 @@
    "confirmed": true
   },
   {
-   "name": "PatrolTheSeasObjective_IsValid",
-   "file": "src/ai/PatrolTheSeasObjective_IsValid.cpp",
-   "area": "AI",
-   "cases": 10400,
-   "helper_test": true,
-   "confirmed": false
-  },
-  {
    "name": "PatrolTheSeasObjective_Serialize",
    "file": "src/ai/PatrolTheSeasObjective_Serialize.cpp",
    "area": "AI",
