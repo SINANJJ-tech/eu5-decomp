@@ -6,17 +6,17 @@ extern "C" EU5_ABI void RefillGarrisonCommand_Serialize(
     CRefillGarrisonCommand* self,
     RefillGarrisonContext* context) { // GUESS: serializes refill-garrison command state
     constexpr int kNoRefillPending = -1;
-    constexpr int kUnknownFieldToken = 0x27F7;
-    constexpr int kUnknownAssignToken = 1;
-    constexpr int kUnknownEndToken = 0x10;
+    constexpr int kUnknownToken27F7 = 0x27F7; // GUESS: serializer token
+    constexpr int kAssignToken = 1; // GUESS: stands between a key and its value
+    constexpr int kEndEntryToken = 0x10; // GUESS: ends an entry
 
     if (self->refillState == kNoRefillPending) {
         return;
     }
 
     Serializer_BeginField(context);
-    Serializer_WriteToken(context, kUnknownFieldToken);
-    Serializer_WriteToken(context, kUnknownAssignToken);
+    Serializer_WriteToken(context, kUnknownToken27F7);
+    Serializer_WriteToken(context, kAssignToken);
     Serializer_WriteUInt32(context, self->refillState);
-    return Serializer_WriteToken(context, kUnknownEndToken);
+    return Serializer_WriteToken(context, kEndEntryToken);
 }

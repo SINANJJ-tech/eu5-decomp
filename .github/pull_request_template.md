@@ -16,5 +16,5 @@ Claim: #
 
 - [ ] The test script reported every pass I list
 - [ ] I did not change a test to get a pass
-- [ ] There are no game files, machine code, disassembly or raw decompiler output here
+- [ ] There are no game files, machine code, disassembly (nothing that `locate.py` printed) or raw decompiler output here
 - [ ] I marked names and types that are guesses

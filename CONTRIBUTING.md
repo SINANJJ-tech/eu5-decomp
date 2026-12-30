@@ -1,6 +1,6 @@
 # Helping out
 
-Open now: trying the behaviour test, improving or reviewing the C++ in `src/`, sharing types between functions, and work on the tools, the website and the instructions. Rebuilding new functions opens later, once there is a list of functions to pick from.
+Open now: rebuilding a new function from [open_functions.csv](open_functions.csv), trying the behaviour test, improving or reviewing the C++ in `src/`, sharing types between functions, and work on the tools, the website and the instructions.
 
 ## Claim a job
 
@@ -14,6 +14,17 @@ Open now: trying the behaviour test, improving or reviewing the C++ in `src/`, s
 - Work on your own computer with your own legal copy of the game, at the version named in the README.
 - Write C++ that a person can read, with real names and types where you can support them. Mark guesses as guesses.
 - Let the test script decide whether a function passes. Never change a test to make a function pass. If a test looks wrong, open an issue about the test.
+
+## Rebuild a new function
+
+1. Pick a name from [open_functions.csv](open_functions.csv) that nobody has claimed, and claim it. Short ones are easier. `size` is in bytes.
+2. See the original in your own copy of the game: `python3 tests/locate.py "PATH/TO/eu5.exe" NAME`
+3. Write the C++ and add one line for it to `tests/fingerprints.csv`. [tests/README.md](tests/README.md) explains both.
+4. Run the behaviour test. Send it in when it passes.
+
+**The output of `locate.py` is disassembly. Keep it to yourself.** Never put it in an issue, a comment, a pull request or a file here, not even a few lines. The automatic check reads files only. Text you post in an issue or a pull request is public at once.
+
+Leave `open_functions.csv` and `FUNCTIONS.csv` alone. A maintainer updates them when your function is accepted.
 
 ## Test a function
 
@@ -39,7 +50,7 @@ The automatic check looks for files and text that must not be published. It cann
 ## Never submit
 
 - Game files, art, text, saves or executables
-- Machine code, disassembly, memory dumps or raw decompiler output
+- Machine code, disassembly (including anything `tests/locate.py` prints), memory dumps or raw decompiler output
 - Leaked source code, or anything covered by an NDA
 - Inline assembly or bytes copied from the game
 - Ways around copy protection

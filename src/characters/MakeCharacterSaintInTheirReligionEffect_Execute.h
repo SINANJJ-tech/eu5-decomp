@@ -49,7 +49,7 @@ struct SaintOptions { // GUESS: options passed to saint creation
 extern "C" EU5_ABI Character* Character_ResolveById(Id* id); // GUESS: resolves character from scope id
 extern "C" EU5_ABI Country* Country_ResolveById2(Id* id); // GUESS: resolves country from scope id
 extern "C" EU5_ABI void ScopeExpression_Evaluate(CountrySelector* selector, Scope* outScope, Context* context, Byte* metadata, unsigned unknownA, unsigned unknownB); // GUESS: evaluates target country selector into a scope
-extern "C" EU5_ABI Religion* ResolveSaintService(ObjectReference* ref); // GUESS: resolves religion from reference
+extern "C" EU5_ABI Religion* Religion_ResolveById(ObjectReference* ref); // GUESS: resolves religion from reference
 extern "C" EU5_ABI void MakeCharacterSaint(Religion* religion, Character* subject, Country* country, unsigned unknownFlag, SaintOptions* options); // GUESS: makes a character a saint in the given religion and country
 
 extern "C" EU5_ABI void MakeCharacterSaintInTheirReligionEffect_Execute(MakeCharacterSaintInTheirReligionEffect* effect, Context* context); // GUESS: executes effect to make current character a saint in their religion

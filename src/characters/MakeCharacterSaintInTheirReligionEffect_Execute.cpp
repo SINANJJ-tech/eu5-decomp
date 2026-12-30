@@ -31,7 +31,7 @@ extern "C" EU5_ABI void MakeCharacterSaintInTheirReligionEffect_Execute(MakeChar
         country = Country_ResolveById2(&scratch.id);
     }
 
-    Religion* religion = ResolveSaintService(&subject->religionRef);
+    Religion* religion = Religion_ResolveById(&subject->religionRef);
     scratch.options = SaintOptions{kUnknownSaintOptionCode, ~Id{0}};
     MakeCharacterSaint(religion, subject, country, 0, &scratch.options);
 }
