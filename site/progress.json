@@ -2,9 +2,8 @@
  "repo": "SINANJJ-tech/eu5-decomp",
  "chat": "",
  "build": "1.4.8",
- "as_of": "2026-12-30T17:08+01:00",
+ "as_of": "2026-12-30T17:38+01:00",
  "functions": 13280,
- "in_game_years": 5,
  "code_ranges": 671888,
  "history": [
   {
@@ -218,13 +217,12 @@
  "replaced": [
   "Rebel count",
   "Estate loyalty",
-  "Estate taxable income"
- ],
- "compared_only": [
+  "Estate taxable income",
   "Maximum tax rate",
   "Minimum tax rate",
   "Monthly tax per estate"
  ],
+ "compared_only": [],
  "next_jobs": [
   "More new functions to rebuild, once this list runs low",
   "Rewrite drafts and script-generated translations that pass into finished C++ with real names and types, then test them again",
@@ -1727,11 +1725,15 @@
    "size": 246
   }
  ],
- "running": "The tax calculation is the first whole system we are trying to replace. All four of its estate functions gave the same results as the original inside the game. A two-year run with the replacements started on 30 December at 17:08 and has no result yet.",
  "stricter": {
   "match": 4967,
   "of": 4969,
   "left": 60
  },
- "other_as_of": "30 December, 10:34"
+ "other_as_of": "30 December, 10:34",
+ "runs": [
+  "Rebel count, estate loyalty and estate taxable income ran together for 5 in-game years.",
+  "The four estate tax functions ran together for 2 in-game years without a crash. In the first year, every result was also checked against the original, with no differences. After saving and reloading, the second year ran on the rebuilt code only.",
+  "The four are part of the tax calculation, the first whole system we are trying to replace. It has 9 core functions, so 5 are still to do."
+ ]
 }
