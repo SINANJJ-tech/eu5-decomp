@@ -64,7 +64,7 @@ extern "C" EU5_ABI bool UnitAbility_Handle( // GUESS: executes an ability on a u
     UnitAbility* ability,
     ContextEntry* context,
     void* unusedArg);
-extern "C" ContextRegistry* const gLocationRegistry; // GUESS: global pointer to context registry
+extern "C" ContextRegistry* const gGameState; // GUESS: global pointer to context registry
 extern "C" ContextEntry* const gDefaultLocation; // GUESS: fallback context entry slot
 
 extern "C" EU5_ABI bool UseUnitAbility_Execute( // GUESS: validates and executes the unit ability

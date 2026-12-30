@@ -8,16 +8,16 @@ static_assert(sizeof(unsigned long long) == 8);
 static_assert(sizeof(void*) == 8);
 
 struct Unit; // GUESS: game unit object
-struct RelatedObject; // GUESS: related object validated before detach
+struct RelatedUnit; // GUESS: related unit validated before detach
 
 struct UnitRef { // GUESS: unit identifier wrapper
     unsigned int rawId; // +0x00 GUESS: unit handle or identifier
 };
 
-struct RelatedObjectRef { // GUESS: related object identifier wrapper
-    unsigned int rawId; // +0x00 GUESS: related object handle or identifier
+struct RelatedUnitRef { // GUESS: related unit identifier wrapper
+    unsigned int rawId; // +0x00 GUESS: related unit handle or identifier
 };
-static_assert(sizeof(RelatedObjectRef) == 4);
+static_assert(sizeof(RelatedUnitRef) == 4);
 
 struct UnitVtable { // GUESS: virtual table for unit
     const void* slot00; // +0x00 GUESS: unused virtual slot
@@ -31,23 +31,23 @@ struct Unit { // GUESS: game unit object
     unsigned long long detachState; // +0x888 GUESS: 64-bit detach state reset after detach
     unsigned short detachIndex; // +0x890 GUESS: 16-bit index reset to invalid sentinel
     unsigned char pad892[0xA2];
-    unsigned int relatedObjectRef; // +0x934 GUESS: handle of related object to validate
+    unsigned int relatedUnitRef; // +0x934 GUESS: handle of related unit to validate
 };
 static_assert(__builtin_offsetof(Unit, vtable) == 0x000);
 static_assert(__builtin_offsetof(Unit, detachState) == 0x888);
 static_assert(__builtin_offsetof(Unit, detachIndex) == 0x890);
-static_assert(__builtin_offsetof(Unit, relatedObjectRef) == 0x934);
+static_assert(__builtin_offsetof(Unit, relatedUnitRef) == 0x934);
 
-struct RelatedObjectVtable { // GUESS: virtual table for related object
+struct RelatedUnitVtable { // GUESS: virtual table for related unit
     const void* slot00; // +0x00 GUESS: unused virtual slot
-    bool (EU5_ABI *isValid)(RelatedObject* self); // +0x08 GUESS: returns whether related object is valid
+    bool (EU5_ABI *isValid)(RelatedUnit* self); // +0x08 GUESS: returns whether related unit is valid
 };
-static_assert(__builtin_offsetof(RelatedObjectVtable, isValid) == 0x08);
+static_assert(__builtin_offsetof(RelatedUnitVtable, isValid) == 0x08);
 
-struct RelatedObject { // GUESS: related object validated before detach
-    const RelatedObjectVtable* vtable; // +0x00 GUESS: virtual table pointer
+struct RelatedUnit { // GUESS: related unit validated before detach
+    const RelatedUnitVtable* vtable; // +0x00 GUESS: virtual table pointer
 };
-static_assert(__builtin_offsetof(RelatedObject, vtable) == 0x00);
+static_assert(__builtin_offsetof(RelatedUnit, vtable) == 0x00);
 
 struct CDetachUnitCommand {
     const void* vtable; // +0x00 GUESS: virtual table pointer
@@ -59,7 +59,7 @@ static_assert(__builtin_offsetof(CDetachUnitCommand, unitRef) == 0x08);
 extern "C" const unsigned long long gDetachContext; // GUESS: global context value passed to detach
 
 extern "C" EU5_ABI Unit* ResolveSharedObject(UnitRef* unitRef); // GUESS: resolves unit from reference
-extern "C" EU5_ABI RelatedObject* Unit_ResolveById(RelatedObjectRef* relatedRef); // GUESS: resolves related object from reference
+extern "C" EU5_ABI RelatedUnit* Unit_ResolveById(RelatedUnitRef* relatedRef); // GUESS: resolves related unit from reference
 extern "C" EU5_ABI void DetachUnit(Unit* unit, unsigned long long context); // GUESS: detaches the unit
 
 extern "C" EU5_ABI void DetachUnitCommand_Execute(CDetachUnitCommand* command); // GUESS: validates and detaches a unit

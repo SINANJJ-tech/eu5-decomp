@@ -11,10 +11,10 @@ struct UnitHandle { // GUESS: 32-bit handle for a unit
 };
 static_assert(sizeof(UnitHandle) == 4);
 
-struct OwnerHandle { // GUESS: 32-bit handle for a unit owner
-    unsigned int rawId; // +0x00, GUESS: raw owner handle value
+struct ParentUnitHandle { // GUESS: 32-bit handle for a parent unit
+    unsigned int rawId; // +0x00, GUESS: raw parent unit handle value
 };
-static_assert(sizeof(OwnerHandle) == 4);
+static_assert(sizeof(ParentUnitHandle) == 4);
 
 struct CChangeUnitBoxCommand {
     unsigned char pad_00[0x20];
@@ -28,24 +28,24 @@ struct Unit { // GUESS: unit game object
     unsigned char pad_00[0x20];
     unsigned int unknown_20; // +0x20
     unsigned int unknown_24; // +0x24
-    OwnerHandle ownerHandle; // +0x28, GUESS: handle of the unit's owner
+    ParentUnitHandle parentUnitHandle; // +0x28, GUESS: handle of the unit's parent unit
     unsigned char pad_2c[0x50];
     unsigned char unknown_7c; // +0x7C
 };
 static_assert(__builtin_offsetof(Unit, unknown_20) == 0x20);
 static_assert(__builtin_offsetof(Unit, unknown_24) == 0x24);
-static_assert(__builtin_offsetof(Unit, ownerHandle) == 0x28);
+static_assert(__builtin_offsetof(Unit, parentUnitHandle) == 0x28);
 static_assert(__builtin_offsetof(Unit, unknown_7c) == 0x7C);
 
-struct SubObjectRef { // GUESS: embedded reference inside Owner
+struct SubObjectRef { // GUESS: embedded reference inside ParentUnit
     unsigned char unknown_00; // +0x00
 };
 
-struct Owner { // GUESS: unit owner object
+struct ParentUnit { // GUESS: parent unit object
     unsigned char pad_000[0x920];
     SubObjectRef subObjectRef; // +0x920, GUESS: reference used to look up status object
 };
-static_assert(__builtin_offsetof(Owner, subObjectRef) == 0x920);
+static_assert(__builtin_offsetof(ParentUnit, subObjectRef) == 0x920);
 
 struct StatusObject; // GUESS: status object queried for blocking state
 
@@ -61,8 +61,8 @@ struct StatusObject { // GUESS: status object queried for blocking state
 static_assert(__builtin_offsetof(StatusObject, vtable) == 0x00);
 
 extern "C" EU5_ABI Unit* ResolveUnit(UnitHandle* handle); // GUESS: resolves unit handle to Unit
-extern "C" EU5_ABI Owner* Unit_ResolveById(OwnerHandle* handle); // GUESS: resolves owner handle to Owner
-extern "C" EU5_ABI StatusObject* ResolveStatusObject(SubObjectRef* ref); // GUESS: resolves owner sub-object to StatusObject
+extern "C" EU5_ABI ParentUnit* Unit_ResolveById(ParentUnitHandle* handle); // GUESS: resolves the parent unit from its handle
+extern "C" EU5_ABI StatusObject* ResolveStatusObject(SubObjectRef* ref); // GUESS: resolves parent unit sub-object to StatusObject
 
 extern "C" EU5_ABI bool ChangeUnitBoxCommand_CanExecute( // GUESS: validates whether the unit box change is allowed
     CChangeUnitBoxCommand* command);

@@ -40,7 +40,7 @@ static_assert(__builtin_offsetof(CHireMercenaryFromLeaderCommand, tableIndex) ==
 static_assert(__builtin_offsetof(CHireMercenaryFromLeaderCommand, hireParam) == 0xD4);
 static_assert(sizeof(CHireMercenaryFromLeaderCommand) == 0xD8);
 
-extern "C" const IndexedEntryTable* const gLocationRegistry; // GUESS: global indexed entry table pointer
+extern "C" const IndexedEntryTable* const gGameState; // GUESS: global indexed entry table pointer
 extern "C" void* const gDefaultLocation; // GUESS: fallback entry when table index is invalid
 
 extern "C" EU5_ABI void* Character_ResolveById2(unsigned int* leaderHandle); // GUESS: resolves leader object by handle

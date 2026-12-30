@@ -231,595 +231,1000 @@
    "file": "src/ai/AIParliamentTarget_Serialize.cpp",
    "area": "AI",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "FriendlyNavalTransportObjective_Serialize",
+   "file": "src/ai/FriendlyNavalTransportObjective_Serialize.cpp",
+   "area": "AI",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "HuntArmiesBaseObjective_Serialize",
    "file": "src/ai/HuntArmiesBaseObjective_Serialize.cpp",
    "area": "AI",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "JoinToUnitObjective_GetTarget",
    "file": "src/ai/JoinToUnitObjective_GetTarget.cpp",
    "area": "AI",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "PatrolTheSeasObjective_IsValid",
+   "file": "src/ai/PatrolTheSeasObjective_IsValid.cpp",
+   "area": "AI",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": false
   },
   {
    "name": "PatrolTheSeasObjective_Serialize",
    "file": "src/ai/PatrolTheSeasObjective_Serialize.cpp",
    "area": "AI",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "ProvinceBasedTacticalMilitaryObjective_Serialize",
+   "file": "src/ai/ProvinceBasedTacticalMilitaryObjective_Serialize.cpp",
+   "area": "AI",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "WinWarObjective_Refresh",
    "file": "src/ai/WinWarObjective_Refresh.cpp",
    "area": "AI",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "WinWarObjective_Serialize",
    "file": "src/ai/WinWarObjective_Serialize.cpp",
    "area": "AI",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "WinWarVersusObjective_SetTarget",
+   "file": "src/ai/WinWarVersusObjective_SetTarget.cpp",
+   "area": "AI",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "ChangeCharacterCultureEffect_Execute",
    "file": "src/characters/ChangeCharacterCultureEffect_Execute.cpp",
    "area": "Characters",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "ChangeHeirSelectionEffect_Execute",
    "file": "src/characters/ChangeHeirSelectionEffect_Execute.cpp",
    "area": "Characters",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "CharacterManager_Serialize",
+   "file": "src/characters/CharacterManager_Serialize.cpp",
+   "area": "Characters",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "CommissionArtCharacterEffect_Validate",
    "file": "src/characters/CommissionArtCharacterEffect_Validate.cpp",
    "area": "Characters",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "DynastyHomeLink_Resolve",
    "file": "src/characters/DynastyHomeLink_Resolve.cpp",
    "area": "Characters",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "HeirLink_Evaluate",
    "file": "src/characters/HeirLink_Evaluate.cpp",
    "area": "Characters",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "MakeCharacterSaintEffect_Execute",
    "file": "src/characters/MakeCharacterSaintEffect_Execute.cpp",
    "area": "Characters",
    "cases": 10032,
-   "helper_test": false
+   "helper_test": false,
+   "confirmed": true
   },
   {
    "name": "MakeCharacterSaintInTheirReligionEffect_Execute",
    "file": "src/characters/MakeCharacterSaintInTheirReligionEffect_Execute.cpp",
    "area": "Characters",
    "cases": 10401,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "MarryNobleCommand_Execute",
    "file": "src/characters/MarryNobleCommand_Execute.cpp",
    "area": "Characters",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "MarryNobleCommand_Execute_2",
    "file": "src/characters/MarryNobleCommand_Execute_2.cpp",
    "area": "Characters",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "PerformCharacterInteractionCommand_Serialize",
+   "file": "src/characters/PerformCharacterInteractionCommand_Serialize.cpp",
+   "area": "Characters",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "RemoveCabinetCharacterCommand_Serialize",
+   "file": "src/characters/RemoveCabinetCharacterCommand_Serialize.cpp",
+   "area": "Characters",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "ResetCharacterLocationEffect_Execute",
    "file": "src/characters/ResetCharacterLocationEffect_Execute.cpp",
    "area": "Characters",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "ResetCharacterReligiousFigureEffect_Execute",
    "file": "src/characters/ResetCharacterReligiousFigureEffect_Execute.cpp",
    "area": "Characters",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "RulerLink_Resolve",
    "file": "src/characters/RulerLink_Resolve.cpp",
    "area": "Characters",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "RulerTermManager_MarkCacheActive",
    "file": "src/characters/RulerTermManager_MarkCacheActive.cpp",
    "area": "Characters",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "SetCabinetCharacterCommand_Serialize",
+   "file": "src/characters/SetCabinetCharacterCommand_Serialize.cpp",
+   "area": "Characters",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "SetCharacterAsDesignedHeirEffect_Validate",
    "file": "src/characters/SetCharacterAsDesignedHeirEffect_Validate.cpp",
    "area": "Characters",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "SetCharacterLocationEffect_Execute",
    "file": "src/characters/SetCharacterLocationEffect_Execute.cpp",
    "area": "Characters",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "SetDynastyNameTypeEffect_Parse",
    "file": "src/characters/SetDynastyNameTypeEffect_Parse.cpp",
    "area": "Characters",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "SwapCabinetActionsCommand_Validate",
+   "file": "src/characters/SwapCabinetActionsCommand_Validate.cpp",
+   "area": "Characters",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": false
   },
   {
    "name": "DestroyDiplomaticObjectiveCommand_Serialize",
    "file": "src/diplomacy/DestroyDiplomaticObjectiveCommand_Serialize.cpp",
    "area": "Diplomacy",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "DiplomaticActionCommandUIClickAction_BuildResult",
+   "file": "src/diplomacy/DiplomaticActionCommandUIClickAction_BuildResult.cpp",
+   "area": "Diplomacy",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "DiplomaticActionCommandUIClickAction_Execute",
    "file": "src/diplomacy/DiplomaticActionCommandUIClickAction_Execute.cpp",
    "area": "Diplomacy",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "InternationalOrganizationLeadershipResolutionLink_Resolve",
+   "file": "src/diplomacy/InternationalOrganizationLeadershipResolutionLink_Resolve.cpp",
+   "area": "Diplomacy",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": false
   },
   {
    "name": "PeaceTreatyInstallRuler_Serialize",
    "file": "src/diplomacy/PeaceTreatyInstallRuler_Serialize.cpp",
    "area": "Diplomacy",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "PeaceTreatyWithProvince_Serialize",
+   "file": "src/diplomacy/PeaceTreatyWithProvince_Serialize.cpp",
+   "area": "Diplomacy",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "RefreshDiplomaticObjectiveCommand_Serialize",
+   "file": "src/diplomacy/RefreshDiplomaticObjectiveCommand_Serialize.cpp",
+   "area": "Diplomacy",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "TickTask_AIDiplomacyMonthlyTasksRunDaily_Serialize",
    "file": "src/diplomacy/TickTask_AIDiplomacyMonthlyTasksRunDaily_Serialize.cpp",
    "area": "Diplomacy",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "ToggleAutoReturnHomeAtWarCommand_Serialize",
    "file": "src/diplomacy/ToggleAutoReturnHomeAtWarCommand_Serialize.cpp",
    "area": "Diplomacy",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "CancelConstructionCommand_Execute",
    "file": "src/economy/CancelConstructionCommand_Execute.cpp",
    "area": "Economy",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "CancelTradeCommand_Serialize",
+   "file": "src/economy/CancelTradeCommand_Serialize.cpp",
+   "area": "Economy",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "CreateTradeEffect_BindParameters",
+   "file": "src/economy/CreateTradeEffect_BindParameters.cpp",
+   "area": "Economy",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "DestroyBuildingCommand_Execute",
    "file": "src/economy/DestroyBuildingCommand_Execute.cpp",
    "area": "Economy",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "MergeSpecificTradesCommand_Execute",
    "file": "src/economy/MergeSpecificTradesCommand_Execute.cpp",
    "area": "Economy",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "RemoveGoodsTradePolicyEffect_Execute",
+   "file": "src/economy/RemoveGoodsTradePolicyEffect_Execute.cpp",
+   "area": "Economy",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "ReorderTradeOrderCommand_Serialize",
+   "file": "src/economy/ReorderTradeOrderCommand_Serialize.cpp",
+   "area": "Economy",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "RepayAllLoansCommand_Serialize",
+   "file": "src/economy/RepayAllLoansCommand_Serialize.cpp",
+   "area": "Economy",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "RepayAllPossibleLoansCommand_Serialize",
+   "file": "src/economy/RepayAllPossibleLoansCommand_Serialize.cpp",
+   "area": "Economy",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "RepayLoanCommand_Serialize",
+   "file": "src/economy/RepayLoanCommand_Serialize.cpp",
+   "area": "Economy",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "SellBondsCommand_Serialize",
    "file": "src/economy/SellBondsCommand_Serialize.cpp",
    "area": "Economy",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "SetBuildingSubsidisedEffect_Execute",
    "file": "src/economy/SetBuildingSubsidisedEffect_Execute.cpp",
    "area": "Economy",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "SetGoodsExportTradePolicyCommand_Serialize",
+   "file": "src/economy/SetGoodsExportTradePolicyCommand_Serialize.cpp",
+   "area": "Economy",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "TickTask_AIEconomyMonthly_Serialize",
+   "file": "src/economy/TickTask_AIEconomyMonthly_Serialize.cpp",
+   "area": "Economy",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "ActivateSituationEffect_Execute",
+   "file": "src/events/ActivateSituationEffect_Execute.cpp",
+   "area": "Events",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "ChangeGovernmentReformCommand_Execute",
    "file": "src/government/ChangeGovernmentReformCommand_Execute.cpp",
    "area": "Government",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "DiscoverCountryCapitalCommand_Serialize",
    "file": "src/government/DiscoverCountryCapitalCommand_Serialize.cpp",
    "area": "Government",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "RenameLocationCommand_Serialize",
+   "file": "src/map/RenameLocationCommand_Serialize.cpp",
+   "area": "Map",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "TransferProvinceOccupationCommand_Serialize",
+   "file": "src/map/TransferProvinceOccupationCommand_Serialize.cpp",
+   "area": "Map",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "AddRebelProgressEffect_Execute",
+   "file": "src/military/AddRebelProgressEffect_Execute.cpp",
+   "area": "Military",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "AttachUnitCommand_Execute",
    "file": "src/military/AttachUnitCommand_Execute.cpp",
    "area": "Military",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "AttachUnitCommand_Serialize",
    "file": "src/military/AttachUnitCommand_Serialize.cpp",
    "area": "Military",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "CancelNavalTransportRequestCommand_Serialize",
    "file": "src/military/CancelNavalTransportRequestCommand_Serialize.cpp",
    "area": "Military",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "CancelUnitAbility_Serialize",
    "file": "src/military/CancelUnitAbility_Serialize.cpp",
    "area": "Military",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "ChangeUnitBoxCommand_CanExecute",
    "file": "src/military/ChangeUnitBoxCommand_CanExecute.cpp",
    "area": "Military",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "CreateNumSubUnitOfCategoryEffect_ParseField",
    "file": "src/military/CreateNumSubUnitOfCategoryEffect_ParseField.cpp",
    "area": "Military",
    "cases": 10403,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "DetachLeviesCommand_CanExecute",
    "file": "src/military/DetachLeviesCommand_CanExecute.cpp",
    "area": "Military",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "DetachLeviesCommand_Serialize",
    "file": "src/military/DetachLeviesCommand_Serialize.cpp",
    "area": "Military",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "DetachMercenariesCommand_CanExecute",
    "file": "src/military/DetachMercenariesCommand_CanExecute.cpp",
    "area": "Military",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "DetachUnitCommand_Execute",
    "file": "src/military/DetachUnitCommand_Execute.cpp",
    "area": "Military",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "DismissMercenaryCommand_Serialize",
    "file": "src/military/DismissMercenaryCommand_Serialize.cpp",
    "area": "Military",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "HireMercenaryEffect_Dispatch",
    "file": "src/military/HireMercenaryEffect_Dispatch.cpp",
    "area": "Military",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "HireMercenaryFromLeaderCommand_Execute",
    "file": "src/military/HireMercenaryFromLeaderCommand_Execute.cpp",
    "area": "Military",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "HirePrisonersAsMercenariesCommand_Serialize",
    "file": "src/military/HirePrisonersAsMercenariesCommand_Serialize.cpp",
    "area": "Military",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "NavalTransportManager_Clear",
    "file": "src/military/NavalTransportManager_Clear.cpp",
    "area": "Military",
    "cases": 10032,
-   "helper_test": false
+   "helper_test": false,
+   "confirmed": true
+  },
+  {
+   "name": "PlaceNavalTransportRequestCommand_Serialize",
+   "file": "src/military/PlaceNavalTransportRequestCommand_Serialize.cpp",
+   "area": "Military",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "RaiseLeviesEffect_Validate",
    "file": "src/military/RaiseLeviesEffect_Validate.cpp",
    "area": "Military",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "RebelIsSupportedByCharacter_Evaluate",
    "file": "src/military/RebelIsSupportedByCharacter_Evaluate.cpp",
    "area": "Military",
    "cases": 10032,
-   "helper_test": false
+   "helper_test": false,
+   "confirmed": true
+  },
+  {
+   "name": "SetAutobalanceArmyCommand_Serialize",
+   "file": "src/military/SetAutobalanceArmyCommand_Serialize.cpp",
+   "area": "Military",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "SetCountryMilitaryStanceEffect_Execute",
    "file": "src/military/SetCountryMilitaryStanceEffect_Execute.cpp",
    "area": "Military",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "SetUnitActivityCommand_Serialize",
+   "file": "src/military/SetUnitActivityCommand_Serialize.cpp",
+   "area": "Military",
+   "cases": 10401,
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "TacticalMilitaryObjectiveGroupManager_RebuildCache",
    "file": "src/military/TacticalMilitaryObjectiveGroupManager_RebuildCache.cpp",
    "area": "Military",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "ToggleAllowExtendMercenaryCommand_Serialize",
    "file": "src/military/ToggleAllowExtendMercenaryCommand_Serialize.cpp",
    "area": "Military",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "UpgradeArmyCommand_Serialize",
    "file": "src/military/UpgradeArmyCommand_Serialize.cpp",
    "area": "Military",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "UpgradeSubUnitCommand_Serialize",
    "file": "src/military/UpgradeSubUnitCommand_Serialize.cpp",
    "area": "Military",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "UseUnitAbility_Execute",
    "file": "src/military/UseUnitAbility_Execute.cpp",
    "area": "Military",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "UseUnitAbility_Execute_2",
    "file": "src/military/UseUnitAbility_Execute_2.cpp",
    "area": "Military",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "AssaultCommand_ResolveTarget",
    "file": "src/other/AssaultCommand_ResolveTarget.cpp",
    "area": "Other",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "AssumeControlCommand_Serialize",
    "file": "src/other/AssumeControlCommand_Serialize.cpp",
    "area": "Other",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "ChangeLeaderCommand_Serialize",
    "file": "src/other/ChangeLeaderCommand_Serialize.cpp",
    "area": "Other",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "CreateNewAmbitionCommand_Execute",
    "file": "src/other/CreateNewAmbitionCommand_Execute.cpp",
    "area": "Other",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "CreateRouteAStarEffect_ValidateEndpoints",
+   "file": "src/other/CreateRouteAStarEffect_ValidateEndpoints.cpp",
+   "area": "Other",
+   "cases": 10401,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "DecisionTakenCommand_Execute",
+   "file": "src/other/DecisionTakenCommand_Execute.cpp",
+   "area": "Other",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "DetachBlockadeCommand_Serialize",
    "file": "src/other/DetachBlockadeCommand_Serialize.cpp",
    "area": "Other",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "DetachSupportCommand_Serialize",
    "file": "src/other/DetachSupportCommand_Serialize.cpp",
    "area": "Other",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "DowngradeCityCommand_Execute",
+   "file": "src/other/DowngradeCityCommand_Execute.cpp",
+   "area": "Other",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "EffectNode_Serialize",
+   "file": "src/other/EffectNode_Serialize.cpp",
+   "area": "Other",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "ExtendRegencyCommand_Serialize",
    "file": "src/other/ExtendRegencyCommand_Serialize.cpp",
    "area": "Other",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "IfEffect_Execute",
+   "file": "src/other/IfEffect_Execute.cpp",
+   "area": "Other",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "MothBallCommand_Serialize",
    "file": "src/other/MothBallCommand_Serialize.cpp",
    "area": "Other",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "RefillGarrisonCommand_Serialize",
    "file": "src/other/RefillGarrisonCommand_Serialize.cpp",
    "area": "Other",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "ServerInformationCommand_Serialize",
    "file": "src/other/ServerInformationCommand_Serialize.cpp",
    "area": "Other",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "SetAutoAcceptTransportRequestsCommand_Serialize",
+   "file": "src/other/SetAutoAcceptTransportRequestsCommand_Serialize.cpp",
+   "area": "Other",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "SetGameSpeedCommand_Serialize",
    "file": "src/other/SetGameSpeedCommand_Serialize.cpp",
    "area": "Other",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "SetGroupLogisticsCommand_Serialize",
    "file": "src/other/SetGroupLogisticsCommand_Serialize.cpp",
    "area": "Other",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "StartTutorialLessonCommand_Execute",
+   "file": "src/other/StartTutorialLessonCommand_Execute.cpp",
+   "area": "Other",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "ToggleAutoExpandCommand_Serialize",
    "file": "src/other/ToggleAutoExpandCommand_Serialize.cpp",
    "area": "Other",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "ToggleAutoGarrisonRefillCommand_Serialize",
    "file": "src/other/ToggleAutoGarrisonRefillCommand_Serialize.cpp",
    "area": "Other",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "ToggleCanAttachCommand_Serialize",
    "file": "src/other/ToggleCanAttachCommand_Serialize.cpp",
    "area": "Other",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "TransferOccupationCommand_Execute",
+   "file": "src/other/TransferOccupationCommand_Execute.cpp",
+   "area": "Other",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "AddAdditionalMigrationEffect_Execute",
    "file": "src/population/AddAdditionalMigrationEffect_Execute.cpp",
    "area": "Population",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "AddFertilityEffect_Execute",
    "file": "src/population/AddFertilityEffect_Execute.cpp",
    "area": "Population",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "AddPopEffect_Validate",
    "file": "src/population/AddPopEffect_Validate.cpp",
    "area": "Population",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "AddPopSatisfactionEffect_Execute",
    "file": "src/population/AddPopSatisfactionEffect_Execute.cpp",
    "area": "Population",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "ChangePopAllegianceEffect_VisitRelation",
    "file": "src/population/ChangePopAllegianceEffect_VisitRelation.cpp",
    "area": "Population",
    "cases": 10032,
-   "helper_test": false
+   "helper_test": false,
+   "confirmed": true
   },
   {
    "name": "ChangePopOwnerEffect_VisitRelation",
    "file": "src/population/ChangePopOwnerEffect_VisitRelation.cpp",
    "area": "Population",
    "cases": 10032,
-   "helper_test": false
+   "helper_test": false,
+   "confirmed": true
   },
   {
    "name": "DestroyPopEffect_VisitTarget",
    "file": "src/population/DestroyPopEffect_VisitTarget.cpp",
    "area": "Population",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "RemoveAdditionalMigrationEffect_Execute",
+   "file": "src/population/RemoveAdditionalMigrationEffect_Execute.cpp",
+   "area": "Population",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "RemovePopAllegianceEffect_Execute",
    "file": "src/population/RemovePopAllegianceEffect_Execute.cpp",
    "area": "Population",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "AddReligiousFocusProgressEffect_Execute",
    "file": "src/religion/AddReligiousFocusProgressEffect_Execute.cpp",
    "area": "Religion",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "ChangeReligionEffect_Execute",
    "file": "src/religion/ChangeReligionEffect_Execute.cpp",
    "area": "Religion",
    "cases": 10032,
-   "helper_test": false
+   "helper_test": false,
+   "confirmed": true
+  },
+  {
+   "name": "CreateNewReligionCommand_Serialize",
+   "file": "src/religion/CreateNewReligionCommand_Serialize.cpp",
+   "area": "Religion",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
+  },
+  {
+   "name": "DismissReligiousFigureCommand_Serialize",
+   "file": "src/religion/DismissReligiousFigureCommand_Serialize.cpp",
+   "area": "Religion",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true
   },
   {
    "name": "JoinReligiousOrderEffect_Execute",
    "file": "src/religion/JoinReligiousOrderEffect_Execute.cpp",
    "area": "Religion",
    "cases": 10032,
-   "helper_test": false
+   "helper_test": false,
+   "confirmed": true
   },
   {
    "name": "SetReligiousOrderZealEffect_Execute",
    "file": "src/religion/SetReligiousOrderZealEffect_Execute.cpp",
    "area": "Religion",
    "cases": 10400,
-   "helper_test": true
+   "helper_test": true,
+   "confirmed": true
   }
  ],
  "other_confirmed": 244,

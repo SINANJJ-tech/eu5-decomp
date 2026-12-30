@@ -23,8 +23,8 @@ struct ValidityVTable { // GUESS: virtual table with validity check
     Byte (EU5_ABI *isValid)(T*); // +0x08 GUESS: returns nonzero if object is valid
 };
 
-struct Allegiance { // GUESS: allegiance group game object
-    ValidityVTable<Allegiance>* vtable; // +0x00 GUESS: virtual method table pointer
+struct Rebel { // GUESS: rebel object
+    ValidityVTable<Rebel>* vtable; // +0x00 GUESS: virtual method table pointer
 };
 
 struct Pop { // GUESS: population unit game object
@@ -34,10 +34,10 @@ struct Pop { // GUESS: population unit game object
     Byte unknown_100[8];
     volatile Amount rating; // +0x108 GUESS: clamped pop rating value
     Byte unknown_110[0x28];
-    Id allegianceId; // +0x138 GUESS: allegiance group identifier
+    Id rebelId; // +0x138 GUESS: identifier of the rebel the pop supports
 };
 
-static_assert(__builtin_offsetof(Pop, allegianceId) == 0x138);
+static_assert(__builtin_offsetof(Pop, rebelId) == 0x138);
 
 struct Message { // GUESS: formatted diagnostic message buffer
     char text[512]; // +0x00 GUESS: formatted message bytes
@@ -61,8 +61,8 @@ extern "C" const char kPopLabel[]; // GUESS: diagnostic label for missing pop
 extern "C" unsigned EU5_ABI MeasureString(const char* text); // GUESS: returns the length of a C string
 extern "C" void EU5_ABI ReportEffectError(RemovePopAllegianceEffect* effect, StringView* view); // GUESS: reports an effect execution error
 extern "C" Pop* EU5_ABI Pop_ResolveById(Id* id); // GUESS: looks up a pop by identifier
-extern "C" Allegiance* EU5_ABI ResolveLinkedObject(Id* id); // GUESS: looks up an allegiance group by identifier
-extern "C" void EU5_ABI DetachPopFromAllegiance(Allegiance* allegiance, Pop* pop, Byte flag); // GUESS: detaches a pop from its allegiance group
+extern "C" Rebel* EU5_ABI Rebel_ResolveById2(Id* id); // GUESS: looks up a rebel by identifier
+extern "C" void EU5_ABI DetachPopFromRebel(Rebel* rebel, Pop* pop, Byte flag); // GUESS: detaches a pop from the rebel it supports
 extern "C" void EU5_ABI RecalculatePopRating(Pop* pop, Amount* output, unsigned flags); // GUESS: recalculates the pop's rating value
 
 extern "C" EU5_ABI void RemovePopAllegianceEffect_Execute(RemovePopAllegianceEffect* self, Context* context); // GUESS: executes the remove pop allegiance effect

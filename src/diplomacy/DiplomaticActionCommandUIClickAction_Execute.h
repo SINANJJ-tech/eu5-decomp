@@ -12,7 +12,7 @@ struct CDiplomaticActionCommandUIClickAction
 extern "C" unsigned char gSourceTypeDescriptor; // GUESS: source type identifier for interface lookup
 extern "C" unsigned char gTargetTypeDescriptor; // GUESS: target type identifier for interface lookup
 
-extern "C" void* EU5_ABI LookupHostInterface(void* host, unsigned int mode, void* sourceType, void* targetType, unsigned int flags); // GUESS: looks up or casts an interface on the host object
+extern "C" void* EU5_ABI DynamicCast(void* host, unsigned int mode, void* sourceType, void* targetType, unsigned int flags); // GUESS: looks up or casts an interface on the host object
 extern "C" void EU5_ABI DispatchClickAction(void* target, unsigned int code, void* userData); // GUESS: dispatches the UI click action to the resolved target
 
 extern "C" unsigned int EU5_ABI DiplomaticActionCommandUIClickAction_Execute(CDiplomaticActionCommandUIClickAction* self, unsigned int code, void* userData); // GUESS: resolves the target from the host and dispatches a click action

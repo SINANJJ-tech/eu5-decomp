@@ -14,7 +14,7 @@ void reportMissingPop(RemovePopAllegianceEffect* effect, Scratch& scratch) {
 } // namespace
 
 // Resolves the current scope's pop and reports an error if it is invalid.
-// If the pop's allegiance group is valid, detaches the pop from it.
+// If the rebel the pop supports is valid, detaches the pop from it.
 // Clears the pop's commitment if nonzero and updates its rating to the recalculated value clamped to [0, 100000].
 extern "C" EU5_ABI void RemovePopAllegianceEffect_Execute(RemovePopAllegianceEffect* self, Context* context) { // GUESS: executes the remove pop allegiance effect
     constexpr unsigned short kPopScopeKind = 13;
@@ -26,9 +26,9 @@ extern "C" EU5_ABI void RemovePopAllegianceEffect_Execute(RemovePopAllegianceEff
         return reportMissingPop(self, scratch);
     }
 
-    Allegiance* group = ResolveLinkedObject(&pop->allegianceId);
-    if (group->vtable->isValid(group)) {
-        DetachPopFromAllegiance(group, pop, 1);
+    Rebel* rebel = Rebel_ResolveById2(&pop->rebelId);
+    if (rebel->vtable->isValid(rebel)) {
+        DetachPopFromRebel(rebel, pop, 1);
     }
 
     if (pop->commitment != 0) {

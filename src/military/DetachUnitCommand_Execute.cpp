@@ -1,6 +1,6 @@
 #include "DetachUnitCommand_Execute.h"
 
-// Resolves the target unit and its related object, returning early if either fails
+// Resolves the target unit and its related unit, returning early if either fails
 // validation. Otherwise it detaches the unit using the global context and resets
 // the unit's detach state and index fields.
 extern "C" EU5_ABI void DetachUnitCommand_Execute(CDetachUnitCommand* command) {
@@ -12,9 +12,9 @@ extern "C" EU5_ABI void DetachUnitCommand_Execute(CDetachUnitCommand* command) {
         return;
     }
 
-    RelatedObjectRef relatedRef{unit->relatedObjectRef};
-    RelatedObject* const relatedObject = Unit_ResolveById(&relatedRef);
-    if (!relatedObject->vtable->isValid(relatedObject)) {
+    RelatedUnitRef relatedRef{unit->relatedUnitRef};
+    RelatedUnit* const relatedUnit = Unit_ResolveById(&relatedRef);
+    if (!relatedUnit->vtable->isValid(relatedUnit)) {
         return;
     }
 

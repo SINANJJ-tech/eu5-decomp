@@ -1,6 +1,6 @@
 #include "ChangeUnitBoxCommand_CanExecute.h"
 
-// Resolves the command's unit, its owner, and the owner's status object to check
+// Resolves the command's unit, its parent unit, and the parent unit's status object to check
 // whether the command is blocked. If not blocked, allows execution when the target
 // box is not the disallowed value and either the unit's bit flag is clear or its two state values match.
 extern "C" EU5_ABI bool ChangeUnitBoxCommand_CanExecute(CChangeUnitBoxCommand* command) {
@@ -9,10 +9,10 @@ extern "C" EU5_ABI bool ChangeUnitBoxCommand_CanExecute(CChangeUnitBoxCommand* c
     const unsigned int targetBox = command->targetBox;
     Unit* const unit = ResolveUnit(&command->unitHandle);
 
-    OwnerHandle localOwnerHandle = unit->ownerHandle;
-    Owner* const owner = Unit_ResolveById(&localOwnerHandle);
+    ParentUnitHandle localParentHandle = unit->parentUnitHandle;
+    ParentUnit* const parentUnit = Unit_ResolveById(&localParentHandle);
 
-    StatusObject* const status = ResolveStatusObject(&owner->subObjectRef);
+    StatusObject* const status = ResolveStatusObject(&parentUnit->subObjectRef);
     if (status->vtable->isBlocked(status)) {
         return false;
     }

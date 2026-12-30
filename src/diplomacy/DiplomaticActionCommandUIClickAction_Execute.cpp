@@ -9,7 +9,7 @@ extern "C" unsigned int EU5_ABI DiplomaticActionCommandUIClickAction_Execute(CDi
     constexpr unsigned int kDispatchTargetOffset = 0x08u;
 
     void* host = *reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(self) - kHostBackOffset);
-    void* found = LookupHostInterface(host, 0u, &gSourceTypeDescriptor, &gTargetTypeDescriptor, 0u);
+    void* found = DynamicCast(host, 0u, &gSourceTypeDescriptor, &gTargetTypeDescriptor, 0u);
     if (found == nullptr)
     {
         return 0u;

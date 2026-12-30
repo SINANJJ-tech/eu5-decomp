@@ -4,7 +4,7 @@
 // Reads the entity's identifier, resolves a handle through the lookup helper, and returns the result of the finalization helper.
 extern "C" unsigned long long EU5_ABI AssaultCommand_ResolveTarget(CAssaultCommand* self)
 {
-    EntityTable* table = gLocationRegistry;
+    EntityTable* table = gGameState;
     AssaultTarget* target;
     if (table)
     {

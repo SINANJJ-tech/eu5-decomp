@@ -41,7 +41,7 @@ struct HeirSelection { // GUESS: resolved heir selection object
     unsigned char unknown_00[1];
 };
 
-struct HeirSelectionComponent { // GUESS: country heir selection component
+struct Government { // GUESS: country government data
     unsigned char unknown_00[1];
 };
 
@@ -64,13 +64,13 @@ struct TargetCountry { // GUESS: resolved country target
     unsigned char pad00[0x08];
     TargetStateInterface stateInterface;  // +0x08 // GUESS: validity interface subobject
     unsigned char pad10[0x33D0];
-    HeirSelectionComponent heirSelection; // +0x33E0 // GUESS: country heir selection component
+    Government government; // +0x33E0 // GUESS: country government data
 };
 
 static_assert(__builtin_offsetof(TargetCountry, stateInterface) == 0x08);
-static_assert(__builtin_offsetof(TargetCountry, heirSelection) == 0x33E0);
+static_assert(__builtin_offsetof(TargetCountry, government) == 0x33E0);
 
-extern "C" HeirSelectionComponent* const gFallbackGovernment; // GUESS: fallback heir selection component pointer
+extern "C" Government* const gFallbackGovernment; // GUESS: fallback government pointer
 
 extern "C" EU5_ABI TargetCountry* Country_ResolveById2(const unsigned int* targetId); // GUESS: looks up target country by ID
 extern "C" EU5_ABI void ScopeExpression_Evaluate(
@@ -83,10 +83,10 @@ extern "C" EU5_ABI void ScopeExpression_Evaluate(
 ); // GUESS: evaluates heir selection query into a reference
 extern "C" EU5_ABI HeirSelection* ResolveHeirSelection(HeirSelectionRef* ref); // GUESS: resolves heir selection reference to an object
 extern "C" EU5_ABI void ApplyHeirSelection(
-    HeirSelectionComponent* component,
+    Government* government,
     HeirSelection* heirSelection,
     bool forceOrNotify
-); // GUESS: applies heir selection to target component
+); // GUESS: applies heir selection to the government
 
 extern "C" EU5_ABI void ChangeHeirSelectionEffect_Execute(
     CChangeHeirSelectionEffect* self,

@@ -7,7 +7,7 @@ extern "C" EU5_ABI void HireMercenaryFromLeaderCommand_Execute( // GUESS: resolv
     CHireMercenaryFromLeaderCommand* self) {
     unsigned int hireParam = self->hireParam;
 
-    const IndexedEntryTable* table = gLocationRegistry;
+    const IndexedEntryTable* table = gGameState;
     void* const* selectedSlot = &gDefaultLocation;
 
     if (table != nullptr) {

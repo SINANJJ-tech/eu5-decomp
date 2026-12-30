@@ -38,7 +38,7 @@ extern "C" EU5_ABI void AddAdditionalMigrationEffect_Execute( // GUESS: executes
         0U);
     const u32 thirdId =
         (evaluatedScope.typeTag == kThirdScopeTag) ? evaluatedScope.id : kInvalidId;
-    ThirdScopeObject* thirdObj = ResolveThirdScope(&thirdId);
+    ThirdScopeObject* thirdObj = CabinetAction_ResolveById(&thirdId);
 
     ApplyAdditionalMigration(target, secondObj->unknown_08, thirdObj);
 }

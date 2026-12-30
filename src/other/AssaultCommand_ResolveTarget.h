@@ -26,7 +26,7 @@ struct TargetLookupKey // GUESS: wrapper passed by pointer to the handle lookup 
     unsigned int value; // +0x00 // GUESS: target identifier value
 };
 
-extern "C" EntityTable* gLocationRegistry; // GUESS: global pointer to the indexed entity table
+extern "C" EntityTable* gGameState; // GUESS: global pointer to the indexed entity table
 extern "C" AssaultTarget* gDefaultLocation; // GUESS: fallback target entity pointer
 
 extern "C" unsigned long long EU5_ABI LookupTargetHandle(TargetLookupKey* key, AssaultTarget** fallbackSlot); // GUESS: resolves a handle from the target key

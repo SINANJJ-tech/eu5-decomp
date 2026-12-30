@@ -42,7 +42,7 @@ struct LocationRegistry { // GUESS: registry of map locations
 struct DynastyHomeLink;
 
 extern "C" EU5_ABI Dynasty* Dynasty_ResolveById(unsigned int* id); // GUESS: looks up a dynasty by ID
-extern "C" LocationRegistry* gLocationRegistry; // GUESS: global location registry pointer
+extern "C" LocationRegistry* gGameState; // GUESS: global location registry pointer
 extern "C" Location* gDefaultLocation; // GUESS: default location fallback pointer
 
 extern "C" EU5_ABI Scope* DynastyHomeLink_Resolve(DynastyHomeLink*, Scope* out, ScopeContext* context); // GUESS: resolves the home location scope for the current dynasty scope

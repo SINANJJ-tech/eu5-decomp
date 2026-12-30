@@ -15,7 +15,7 @@ extern "C" EU5_ABI bool UseUnitAbility_Execute(CUseUnitAbility* self) {
     }
 
     UnitAbility* const ability = self->ability;
-    const ContextRegistry* const registry = gLocationRegistry;
+    const ContextRegistry* const registry = gGameState;
 
     ContextEntry* const* contextSlot = &gDefaultLocation;
     if (registry != nullptr) {

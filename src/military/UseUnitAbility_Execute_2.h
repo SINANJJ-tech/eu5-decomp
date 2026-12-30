@@ -62,7 +62,7 @@ struct OwnerRegistry { // GUESS: registry of owner contexts
 static_assert(__builtin_offsetof(OwnerRegistry, entries) == 0x150);
 static_assert(__builtin_offsetof(OwnerRegistry, entryCount) == 0x15C);
 
-extern "C" const OwnerRegistry* const gLocationRegistry; // GUESS: global owner registry pointer
+extern "C" const OwnerRegistry* const gGameState; // GUESS: global owner registry pointer
 extern "C" OwnerContext* const gDefaultLocation; // GUESS: fallback owner context pointer
 
 extern "C" EU5_ABI Unit* Unit_ResolveById(UnitRef* unitRef); // GUESS: resolves unit from reference

@@ -18,7 +18,7 @@ extern "C" EU5_ABI Scope* DynastyHomeLink_Resolve(DynastyHomeLink*, Scope* out, 
         return out;
     }
 
-    LocationRegistry* registry = gLocationRegistry;
+    LocationRegistry* registry = gGameState;
     Location** slot = &gDefaultLocation;
     if (registry) {
         int index = dynasty->homeIndex;

@@ -74,7 +74,7 @@ extern "C" EU5_ABI void ScopeExpression_Evaluate( // GUESS: evaluates target exp
     u32 flagB);
 
 extern "C" EU5_ABI SecondScopeObject* ResolveSecondScope(const u32* scopeId); // GUESS: resolves second scope object by id
-extern "C" EU5_ABI ThirdScopeObject* ResolveThirdScope(const u32* scopeId); // GUESS: resolves third scope object by id
+extern "C" EU5_ABI ThirdScopeObject* CabinetAction_ResolveById(const u32* scopeId); // GUESS: resolves third scope object by id
 
 extern "C" EU5_ABI void ApplyAdditionalMigration( // GUESS: applies additional migration to target
     TargetScopeObject* target,

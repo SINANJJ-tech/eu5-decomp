@@ -1,9 +1,9 @@
 #include "ChangeHeirSelectionEffect_Execute.h"
 
 // Looks up the target country from the context scope, evaluates and resolves
-// the effect's heir selection query, and selects either the country's own heir
-// selection component or the fallback global component if invalid. Finally
-// applies the resolved heir selection to the chosen component.
+// the effect's heir selection query, and selects either the country's own
+// government or the fallback government if the country is invalid. Finally
+// applies the resolved heir selection to the chosen government.
 extern "C" EU5_ABI void ChangeHeirSelectionEffect_Execute(
     CChangeHeirSelectionEffect* self,
     EffectContext* context
@@ -30,12 +30,12 @@ extern "C" EU5_ABI void ChangeHeirSelectionEffect_Execute(
 
     HeirSelection* heirSelection = ResolveHeirSelection(&heirSelectionRef);
 
-    HeirSelectionComponent* targetComponent = nullptr;
+    Government* targetGovernment = nullptr;
     if (target->stateInterface.vtable->isValid(&target->stateInterface)) {
-        targetComponent = &target->heirSelection;
+        targetGovernment = &target->government;
     } else {
-        targetComponent = gFallbackGovernment;
+        targetGovernment = gFallbackGovernment;
     }
 
-    ApplyHeirSelection(targetComponent, heirSelection, true);
+    ApplyHeirSelection(targetGovernment, heirSelection, true);
 }

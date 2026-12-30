@@ -39,7 +39,7 @@ static_assert(__builtin_offsetof(LookupTable, entries) == 0x150);
 static_assert(__builtin_offsetof(LookupTable, entryCount) == 0x15c);
 
 extern "C" ResolvedUnit* EU5_ABI Unit_ResolveById(UnitRef* targetRef); // GUESS: resolves a unit reference to a unit object
-extern "C" LookupTable* gLocationRegistry; // GUESS: global lookup table pointer
+extern "C" LookupTable* gGameState; // GUESS: global lookup table pointer
 extern "C" IndexedObject* gDefaultLocation; // GUESS: fallback object when lookup fails
 
 extern "C" EU5_ABI IndexedObject* JoinToUnitObjective_GetTarget(JoinToUnitObjective* self); // GUESS: resolves the objective's target table entry

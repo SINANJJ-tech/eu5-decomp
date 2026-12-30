@@ -1,7 +1,7 @@
 #include "MakeCharacterSaintEffect_Execute.h"
 
 // Resolves the subject character from the current scope and the target country either from the effect's
-// country selector or from the current scope. Looks up the country's saint service and invokes saint
+// country selector or from the current scope. Looks up the country's religion and invokes saint
 // creation with fixed options.
 extern "C" EU5_ABI void MakeCharacterSaintEffect_Execute(MakeCharacterSaintEffect* effect, Context* context) {
     constexpr unsigned short kCharacterScope = 11;
@@ -31,7 +31,7 @@ extern "C" EU5_ABI void MakeCharacterSaintEffect_Execute(MakeCharacterSaintEffec
         country = Country_ResolveById2(&scratch.id);
     }
 
-    SaintService* service = Religion_ResolveById(&country->serviceRef);
+    Religion* religion = Religion_ResolveById(&country->religionRef);
     scratch.options = SaintOptions{kUnknownSaintOptionCode, ~Id{0}};
-    MakeCharacterSaint(service, subject, country, 0, &scratch.options);
+    MakeCharacterSaint(religion, subject, country, 0, &scratch.options);
 }
