@@ -7,7 +7,7 @@ body:
     id: job
     attributes:
       label: Job
-      description: 'Check that this is the job you want. Open now: "Review finished code", "Improve the tools" or "Review the instructions".'
+      description: 'Check that this is the job you want. The open jobs are listed on the Join page of the website.'
       placeholder: Review finished code
     validations: {required: true}
   - type: input

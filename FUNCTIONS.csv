@@ -1,6 +1,46 @@
-name,file,status,readable,run_in_game,tests_passed,independently_confirmed,in_main_count,game_version,class_name,recheck_after_cleaning
-DynastyHomeLink_Resolve,src/characters/DynastyHomeLink_Resolve.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CDynastyHomeLink,retested
-RulerLink_Resolve,src/characters/RulerLink_Resolve.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CRulerLink,retested
-SetDynastyNameTypeEffect_Parse,src/characters/SetDynastyNameTypeEffect_Parse.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CSetDynastyNameTypeEffect,retested
-AddFertilityEffect_Execute,src/population/AddFertilityEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CAddFertilityEffect,retested
-AddPopEffect_Validate,src/population/AddPopEffect_Validate.cpp,passing,reviewed,no,10400,no,no,1.4.8,CAddPopEffect,retested
+name,file,status,readable,run_in_game,tests_passed,independently_confirmed,in_main_count,game_version,class_name,recheck_after_cleaning,behaviour_test
+HuntArmiesBaseObjective_Serialize,src/ai/HuntArmiesBaseObjective_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CHuntArmiesBaseObjective,retested,yes
+JoinToUnitObjective_GetTarget,src/ai/JoinToUnitObjective_GetTarget.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CJoinToUnitObjective,retested,yes
+WinWarObjective_Serialize,src/ai/WinWarObjective_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CWinWarObjective,retested,yes
+ChangeCharacterCultureEffect_Execute,src/characters/ChangeCharacterCultureEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CChangeCharacterCultureEffect,retested,yes
+CommissionArtCharacterEffect_Validate,src/characters/CommissionArtCharacterEffect_Validate.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CCommissionArtCharacterEffect,retested,yes
+DynastyHomeLink_Resolve,src/characters/DynastyHomeLink_Resolve.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CDynastyHomeLink,retested,yes
+HeirLink_Evaluate,src/characters/HeirLink_Evaluate.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CHeirLink,retested,yes
+MakeCharacterSaintEffect_Execute,src/characters/MakeCharacterSaintEffect_Execute.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CMakeCharacterSaintEffect,same traces as the tested version,no
+MakeCharacterSaintInTheirReligionEffect_Execute,src/characters/MakeCharacterSaintInTheirReligionEffect_Execute.cpp,passing,reviewed,no,10401,yes,no,1.4.8,CMakeCharacterSaintInTheirReligionEffect,retested,yes
+ResetCharacterLocationEffect_Execute,src/characters/ResetCharacterLocationEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CResetCharacterLocationEffect,retested,yes
+ResetCharacterReligiousFigureEffect_Execute,src/characters/ResetCharacterReligiousFigureEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CResetCharacterReligiousFigureEffect,retested,yes
+RulerLink_Resolve,src/characters/RulerLink_Resolve.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CRulerLink,retested,yes
+RulerTermManager_MarkCacheActive,src/characters/RulerTermManager_MarkCacheActive.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CRulerTermManager,retested,yes
+SetCharacterLocationEffect_Execute,src/characters/SetCharacterLocationEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CSetCharacterLocationEffect,retested,yes
+SetDynastyNameTypeEffect_Parse,src/characters/SetDynastyNameTypeEffect_Parse.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CSetDynastyNameTypeEffect,retested,yes
+PeaceTreatyInstallRuler_Serialize,src/diplomacy/PeaceTreatyInstallRuler_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CPeaceTreatyInstallRuler,retested,yes
+ChangeUnitBoxCommand_CanExecute,src/military/ChangeUnitBoxCommand_CanExecute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CChangeUnitBoxCommand,retested,yes
+DetachLeviesCommand_Serialize,src/military/DetachLeviesCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CDetachLeviesCommand,retested,yes
+DetachMercenariesCommand_CanExecute,src/military/DetachMercenariesCommand_CanExecute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CDetachMercenariesCommand,retested,yes
+DetachUnitCommand_Execute,src/military/DetachUnitCommand_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CDetachUnitCommand,retested,yes
+HireMercenaryFromLeaderCommand_Execute,src/military/HireMercenaryFromLeaderCommand_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CHireMercenaryFromLeaderCommand,retested,yes
+NavalTransportManager_Clear,src/military/NavalTransportManager_Clear.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CNavalTransportManager,same machine code as the tested version,no
+RaiseLeviesEffect_Validate,src/military/RaiseLeviesEffect_Validate.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CRaiseLeviesEffect,retested,yes
+RebelIsSupportedByCharacter_Evaluate,src/military/RebelIsSupportedByCharacter_Evaluate.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CRebelIsSupportedByCharacter,same traces as the tested version,no
+SetCountryMilitaryStanceEffect_Execute,src/military/SetCountryMilitaryStanceEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CSetCountryMilitaryStanceEffect,retested,yes
+TacticalMilitaryObjectiveGroupManager_RebuildCache,src/military/TacticalMilitaryObjectiveGroupManager_RebuildCache.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CTacticalMilitaryObjectiveGroupManager,retested,yes
+UpgradeArmyCommand_Serialize,src/military/UpgradeArmyCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CUpgradeArmyCommand,retested,yes
+UseUnitAbility_Execute,src/military/UseUnitAbility_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CUseUnitAbility,retested,yes
+UseUnitAbility_Execute_2,src/military/UseUnitAbility_Execute_2.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CUseUnitAbility,retested,yes
+ChangeLeaderCommand_Serialize,src/other/ChangeLeaderCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CChangeLeaderCommand,retested,yes
+DetachBlockadeCommand_Serialize,src/other/DetachBlockadeCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CDetachBlockadeCommand,retested,yes
+ExtendRegencyCommand_Serialize,src/other/ExtendRegencyCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CExtendRegencyCommand,retested,yes
+MothBallCommand_Serialize,src/other/MothBallCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CMothBallCommand,retested,yes
+RefillGarrisonCommand_Serialize,src/other/RefillGarrisonCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CRefillGarrisonCommand,retested,yes
+ToggleAutoGarrisonRefillCommand_Serialize,src/other/ToggleAutoGarrisonRefillCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CToggleAutoGarrisonRefillCommand,retested,yes
+AddAdditionalMigrationEffect_Execute,src/population/AddAdditionalMigrationEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CAddAdditionalMigrationEffect,retested,yes
+AddFertilityEffect_Execute,src/population/AddFertilityEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CAddFertilityEffect,retested,yes
+AddPopEffect_Validate,src/population/AddPopEffect_Validate.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CAddPopEffect,retested,yes
+AddPopSatisfactionEffect_Execute,src/population/AddPopSatisfactionEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CAddPopSatisfactionEffect,retested,yes
+ChangePopAllegianceEffect_VisitRelation,src/population/ChangePopAllegianceEffect_VisitRelation.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CChangePopAllegianceEffect,same traces as the tested version,no
+ChangePopOwnerEffect_VisitRelation,src/population/ChangePopOwnerEffect_VisitRelation.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CChangePopOwnerEffect,same traces as the tested version,no
+RemovePopAllegianceEffect_Execute,src/population/RemovePopAllegianceEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CRemovePopAllegianceEffect,retested,yes
+AddReligiousFocusProgressEffect_Execute,src/religion/AddReligiousFocusProgressEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CAddReligiousFocusProgressEffect,retested,yes
+JoinReligiousOrderEffect_Execute,src/religion/JoinReligiousOrderEffect_Execute.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CJoinReligiousOrderEffect,same traces as the tested version,no
+SetReligiousOrderZealEffect_Execute,src/religion/SetReligiousOrderZealEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CSetReligiousOrderZealEffect,retested,yes

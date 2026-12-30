@@ -1,6 +1,6 @@
 # Helping out
 
-The first rebuilt C++ is in `src/`, but the test script is not here yet. Open now: reviewing that C++, and work on the tools, the website and the instructions. If you change code in a review, a maintainer has to test it again before it is merged.
+Open now: trying the behaviour test, improving or reviewing the C++ in `src/`, sharing types between functions, and work on the tools, the website and the instructions. Rebuilding new functions opens later, once there is a list of functions to pick from.
 
 ## Claim a job
 
@@ -14,6 +14,17 @@ The first rebuilt C++ is in `src/`, but the test script is not here yet. Open no
 - Work on your own computer with your own legal copy of the game, at the version named in the README.
 - Write C++ that a person can read, with real names and types where you can support them. Mark guesses as guesses.
 - Let the test script decide whether a function passes. Never change a test to make a function pass. If a test looks wrong, open an issue about the test.
+
+## Test a function
+
+[tests/README.md](tests/README.md) explains the setup. Then run the test for each function you changed:
+
+```
+python3 tests/compile_all.py
+python3 tests/check_behaviour.py "PATH/TO/eu5.exe" FUNCTION_NAME --cases 10000
+```
+
+The test cannot judge functions marked `no` under `behaviour_test` in `FUNCTIONS.csv`. If you change the code of one of those, say so in the pull request, and a maintainer will check it another way. Changing only comments needs no test.
 
 ## Send it in
 
