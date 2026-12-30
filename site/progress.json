@@ -1,27 +1,176 @@
 {
   "repo": "SINANJJ-tech/eu5-decomp",
   "chat": "",
-  "build": "1.4.7",
-  "as_of": "2026-12-29T19:21+01:00",
+  "build": "1.4.8",
+  "as_of": "2026-12-30T02:41+01:00",
   "functions": 13280,
-  "tested": 1787,
-  "readable": 112,
-  "in_game": 3,
-  "in_game_names": [
-    "Rebel count",
-    "Estate loyalty",
-    "Estate taxable income"
-  ],
+  "readable": 714,
   "in_game_years": 5,
-  "byte_exact": 0,
-  "code_ranges": 692148,
-  "history": [],
-  "areas": [],
-  "sizes": [],
+  "code_ranges": 671888,
+  "history": [
+    {
+      "at": "2026-12-29T18:06+01:00",
+      "passed": 829
+    },
+    {
+      "at": "2026-12-29T19:21+01:00",
+      "passed": 870
+    },
+    {
+      "at": "2026-12-29T20:35+01:00",
+      "passed": 1787
+    },
+    {
+      "at": "2026-12-30T02:30+01:00",
+      "passed": 5029
+    }
+  ],
+  "areas": [
+    {
+      "name": "Diplomacy",
+      "total": 971,
+      "passed": 289,
+      "bytes": 669030,
+      "bytes_passed": 58581
+    },
+    {
+      "name": "AI",
+      "total": 343,
+      "passed": 7,
+      "bytes": 225437,
+      "bytes_passed": 1728
+    },
+    {
+      "name": "Economy",
+      "total": 754,
+      "passed": 332,
+      "bytes": 348338,
+      "bytes_passed": 62086
+    },
+    {
+      "name": "Military",
+      "total": 656,
+      "passed": 238,
+      "bytes": 441185,
+      "bytes_passed": 35714
+    },
+    {
+      "name": "Estates and parliament",
+      "total": 335,
+      "passed": 198,
+      "bytes": 211980,
+      "bytes_passed": 40667
+    },
+    {
+      "name": "Population",
+      "total": 132,
+      "passed": 63,
+      "bytes": 72664,
+      "bytes_passed": 15934
+    },
+    {
+      "name": "Events",
+      "total": 27,
+      "passed": 11,
+      "bytes": 24914,
+      "bytes_passed": 4486
+    },
+    {
+      "name": "Interface",
+      "total": 370,
+      "passed": 6,
+      "bytes": 404381,
+      "bytes_passed": 702
+    },
+    {
+      "name": "Other",
+      "total": 673,
+      "passed": 237,
+      "bytes": 365195,
+      "bytes_passed": 47780
+    },
+    {
+      "name": "Unclassified",
+      "total": 9019,
+      "passed": 3648,
+      "bytes": 4158819,
+      "bytes_passed": 570334
+    }
+  ],
+  "sizes": [
+    {
+      "name": "1 to 32",
+      "total": 217,
+      "passed": 176
+    },
+    {
+      "name": "33 to 64",
+      "total": 1123,
+      "passed": 486
+    },
+    {
+      "name": "65 to 128",
+      "total": 3284,
+      "passed": 2209
+    },
+    {
+      "name": "129 to 256",
+      "total": 3150,
+      "passed": 1479
+    },
+    {
+      "name": "257 to 512",
+      "total": 2485,
+      "passed": 481
+    },
+    {
+      "name": "513 to 1,024",
+      "total": 1466,
+      "passed": 168
+    },
+    {
+      "name": "Over 1,024",
+      "total": 1555,
+      "passed": 30
+    }
+  ],
   "milestones": {
-    "done": 4,
+    "done": 5,
     "of": 8,
-    "list": []
+    "list": [
+      {
+        "name": "Our DLL loads in EU5",
+        "done": true
+      },
+      {
+        "name": "One rebuilt function agrees with the original inside the game",
+        "done": true
+      },
+      {
+        "name": "One replacement runs for five years, with save and reload",
+        "done": true
+      },
+      {
+        "name": "Three replacements run together",
+        "done": true
+      },
+      {
+        "name": "One gameplay system replaced",
+        "done": false
+      },
+      {
+        "name": "A planned, visible gameplay change (Norway's estate taxes roughly doubled in a test copy)",
+        "done": true
+      },
+      {
+        "name": "A 100-year campaign without a crash",
+        "done": false
+      },
+      {
+        "name": "Five systems replaced together",
+        "done": false
+      }
+    ]
   },
   "jobs": [
     {
@@ -34,5 +183,25 @@
     }
   ],
   "contributors": [],
-  "merged": []
+  "merged": [],
+  "passed": 5029,
+  "generated": 4266,
+  "bytes": 6921943,
+  "bytes_passed": 838012,
+  "replaced": [
+    "Rebel count",
+    "Estate loyalty",
+    "Estate taxable income"
+  ],
+  "compared_only": [
+    "Maximum tax rate"
+  ],
+  "next_jobs": [
+    "Turn script-generated translations that pass into readable, named C++",
+    "Rebuild functions that don't pass yet. AI and interface are nearly untouched",
+    "Rebuild shared classes and structures so one small system uses the same headers",
+    "Complete the tax functions so a whole system can be replaced",
+    "Review readable code and confirm or mark guessed names",
+    "Get the test tools running on a fresh machine with your own copy of the game"
+  ]
 }

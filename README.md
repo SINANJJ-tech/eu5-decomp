@@ -1,8 +1,8 @@
 # EU5 Decomp
 
-Rebuilding the gameplay code of Europa Universalis V (PC, version 1.4.7) as readable C++ that behaves like the original.
+Rebuilding the gameplay code of Europa Universalis V (PC, version 1.4.8) as readable C++ that behaves like the original.
 
-A function counts as **passing** when the test script gets the same results from it as from the original on every input tried. That is strong evidence, not proof. **Byte-exact** means the compiled code is identical to the game's. No function here is byte-exact yet, and the two are always counted separately.
+A function counts as **passing** when the test script gets the same results from it as from the original on every input tried. That is strong evidence, not proof. **Byte-exact** means the compiled code is identical to the game's. A trial on 20 functions made 6 byte-exact, one of them not fully proven, and was not continued. Progress counts behaviour tests.
 
 **Status:** the rebuilt C++ and the test script are not in this repository yet. For now you can help with the tools, the website and the instructions. Function work opens after that.
 
