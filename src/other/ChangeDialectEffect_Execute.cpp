@@ -33,7 +33,7 @@ extern "C" EU5_ABI void ChangeDialectEffect_Execute(CChangeDialectEffect* self, 
         args.buffer = &buffer;
 
         int measured = MeasureString(&buffer);
-        args.messageCode = measured;
+        args.messageLength = measured;
         args.flag = 0;
 
         ReportEffectError(self, &args);

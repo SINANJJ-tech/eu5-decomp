@@ -30,7 +30,7 @@ extern "C" unsigned long long EU5_ABI DisbandAllLeviesCommand_Serialize(CDisband
     if (typeIndex <= kMaxTypeIndex) {
         selectedCommand = gLevyCommandTable[typeIndex].selectedCommand;
     } else {
-        selectedCommand = &gDefaultLevyCommand;
+        selectedCommand = &gDefaultText;
     }
 
     volatile DisbandParams params;

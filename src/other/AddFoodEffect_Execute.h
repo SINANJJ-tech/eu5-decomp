@@ -46,9 +46,9 @@ struct MessageFrame { // GUESS: formatted message buffer paired with its length
     int length; // +0x200 // GUESS: formatted length
 };
 
-struct ErrorMessage { // GUESS: hashed error message descriptor
+struct ErrorMessage { // GUESS: error text and its length
     char* text; // +0x00 // GUESS: pointer to formatted text buffer
-    int hash; // +0x08 // GUESS: hash of the formatted text
+    int length; // +0x08 // GUESS: length of the text
     char flag; // +0x0C // GUESS: message flag
     char pad_0D[3];
 };
@@ -63,7 +63,7 @@ static_assert(__builtin_offsetof(FoodTarget, status) == 0x904);
 static_assert(__builtin_offsetof(FoodTargetVTable, isValid) == 0x08);
 static_assert(sizeof(MessageBuffer) == 0x200);
 static_assert(__builtin_offsetof(MessageFrame, length) == 0x200);
-static_assert(__builtin_offsetof(ErrorMessage, hash) == 0x08);
+static_assert(__builtin_offsetof(ErrorMessage, length) == 0x08);
 static_assert(__builtin_offsetof(ErrorMessage, flag) == 0x0C);
 
 enum AddFoodTag : short { // GUESS: descriptor tag constants
@@ -81,7 +81,7 @@ extern "C" const char kEffectName_AddFoodEffect[]; // GUESS: effect name passed 
 extern "C" EU5_ABI FoodTarget* ResolveSharedObject(int* targetId); // GUESS: looks up a food target by id
 extern "C" EU5_ABI void ValueExpression_Evaluate(void* unknown40, long long* outAmount, AddFoodArgs* args, unsigned long long unknown28, void* unknown10); // GUESS: evaluates the food amount to add
 extern "C" EU5_ABI int FormatString(char* buffer, int size, const char* format, const char* arg); // GUESS: formats a message into a fixed buffer
-extern "C" EU5_ABI int MeasureString(int* buffer); // GUESS: computes a hash of the message buffer
+extern "C" EU5_ABI int MeasureString(int* buffer); // GUESS: measures the length of the text
 extern "C" EU5_ABI void ReportEffectError(CAddFoodEffect* self, ErrorMessage* message); // GUESS: reports an effect execution error
 
 extern "C" EU5_ABI void AddFoodEffect_Execute(CAddFoodEffect* self, AddFoodArgs* args); // GUESS: executes the add food effect

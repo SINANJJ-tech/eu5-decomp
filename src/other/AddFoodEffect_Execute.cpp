@@ -2,7 +2,7 @@
 
 // Looks up the food target from the argument descriptor and checks its validity through its virtual table.
 // If valid, evaluates the food delta, clears the target status flag, and updates the food total clamped between zero and the target cap.
-// Otherwise, formats and hashes an error message and passes it to the error reporter.
+// Otherwise, formats an error message, measures its length and passes it to the error reporter.
 extern "C" EU5_ABI void AddFoodEffect_Execute(CAddFoodEffect* self, AddFoodArgs* args) { // GUESS: executes the add food effect
     EffectDescriptor* desc = args->descriptor;
     int targetId = kInvalidTargetId;
@@ -34,7 +34,7 @@ extern "C" EU5_ABI void AddFoodEffect_Execute(CAddFoodEffect* self, AddFoodArgs*
 
         ErrorMessage errorMessage;
         errorMessage.text = reinterpret_cast<char*>(&frame.buffer);
-        errorMessage.hash = MeasureString(&frame.buffer.value);
+        errorMessage.length = MeasureString(&frame.buffer.value);
         errorMessage.flag = 0;
 
         ReportEffectError(self, &errorMessage);

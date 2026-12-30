@@ -19,18 +19,18 @@ struct LevyTableEntry { // GUESS: entry in the levy command lookup table
 
 struct DisbandParams { // GUESS: descriptor passed when serializing the levy type
     void* selectedCommand; // +0x00 // GUESS: pointer to selected levy command descriptor
-    unsigned int descriptorLength; // +0x08 // GUESS: length or metric computed from selectedCommand
+    unsigned int descriptorLength; // +0x08 // GUESS: length of the name
     unsigned char flag; // +0x0C // GUESS: zeroed flag byte
     char pad0D[3];
 };
 
-extern "C" LevyTableEntry gLevyCommandTable[]; // GUESS: table of levy command descriptors indexed by levyIndex
-extern "C" unsigned char gDefaultLevyCommand; // GUESS: fallback levy command descriptor for out-of-range indices
+extern "C" LevyTableEntry gLevyCommandTable[]; // GUESS: table of levy command descriptors indexed by typeIndex
+extern "C" unsigned char gDefaultText; // GUESS: default text
 
 extern "C" void EU5_ABI Serializer_BeginField(CommandContext* context); // GUESS: begins a command serialization section
 extern "C" unsigned long long EU5_ABI Serializer_WriteToken(CommandContext* context, unsigned int token); // GUESS: writes a token
 extern "C" void EU5_ABI Serializer_WriteUInt32(CommandContext* context, unsigned int countryId); // GUESS: writes a 32-bit value
-extern "C" unsigned int EU5_ABI MeasureString(void* commandDescriptor); // GUESS: computes length or value for the selected command descriptor
+extern "C" unsigned int EU5_ABI MeasureString(void* commandDescriptor); // GUESS: measures the length of the name
 extern "C" void EU5_ABI Writer_WriteString(CommandContext* context, volatile DisbandParams* params, unsigned int count); // GUESS: writes the disband parameter descriptor to the context
 
 extern "C" unsigned long long EU5_ABI DisbandAllLeviesCommand_Serialize(CDisbandAllLeviesCommand* self, CommandContext* context); // GUESS: saves the object

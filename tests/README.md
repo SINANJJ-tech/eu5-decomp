@@ -26,6 +26,8 @@ The script finds the original function by its size and the SHA-256 of its machin
 
 `symbols` in `fingerprints.csv` says where each external name comes from: `Name=12+0` means the place that instruction number 12 of the original refers to.
 
+The result also says how many cases used plain numbers as arguments. If the original can't handle them, those cases don't run and the function is reported as "partly" tested.
+
 **Limits.**
 - Not compared: bytes left over in a reused local buffer, some stack arguments, floating-point arguments, and spare argument registers when the called function is unknown.
 - A pass is strong evidence for one function alone. It is not proof, and it does not show that the function works inside the running game.

@@ -97,7 +97,10 @@ def one(job):
         return row["name"], "error", str(x)
     if r["first_failure"]:
         return row["name"], "FAILED", f"case {r['case']}: {r['first_failure']}"
-    return row["name"], "passed", f"{r['pairs']} cases, {r['edges']} of {r['of']} branch directions"
+    text = f"{r['pairs']} cases, {r['number_arguments']} with plain numbers as arguments, {r['edges']} of {r['of']} branch directions"
+    if not r["number_arguments"]:
+        return row["name"], "partly", text + ". The original cannot handle zero or other plain numbers as arguments here, so those cases did not run"
+    return row["name"], "passed", text
 
 
 def main():
@@ -131,13 +134,14 @@ def main():
     lost = [r["name"] for r in rows if (int(r["size"]), r["sha256"]) not in at]
     if lost:
         sys.exit("Not found in the game file: " + ", ".join(lost))
-    bad = 0
+    bad = partly = 0
     with ProcessPoolExecutor(o.jobs) as ex:
         jobs = [(o.exe, r, at[int(r["size"]), r["sha256"]], o.cases) for r in rows]
         for name, state, text in ex.map(one, jobs):
-            bad += state != "passed"
+            bad += state not in ("passed", "partly")
+            partly += state == "partly"
             print(f"{state:7} {name}: {text}", flush=True)
-    print(f"{len(rows) - bad} of {len(rows)} functions passed")
+    print(f"{len(rows) - bad - partly} of {len(rows)} functions passed" + (f", {partly} only partly tested" if partly else ""))
     sys.exit(bool(bad))
 
 

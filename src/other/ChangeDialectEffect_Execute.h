@@ -51,7 +51,7 @@ struct DialectObject { // GUESS: validatable dialect object
 
 struct ErrorReportArgs { // GUESS: arguments passed to error reporting helper
     EffectBuffer* buffer; // +0x00 // GUESS: pointer to formatted message buffer
-    int messageCode; // +0x08 // GUESS: measured message length or code
+    int messageLength; // +0x08 // GUESS: length of the message
     char flag; // +0x0C // GUESS: error reporting flag
     char pad_0D[3]; // +0x0D
 };
@@ -60,7 +60,7 @@ extern "C" EU5_ABI Culture* ResolveCulture(EffectBuffer* buffer); // GUESS: reso
 extern "C" EU5_ABI void ScopeExpression_Evaluate(void* field50, EffectBuffer* buffer, TaggedValue** tagged, void* field10, int arg5, int arg6); // GUESS: evaluates dialect source into buffer
 extern "C" EU5_ABI DialectObject* LookupDialectObject(EffectBuffer* buffer); // GUESS: looks up dialect object from buffer
 extern "C" EU5_ABI int FormatString(EffectBuffer* buffer, unsigned int size, const char* format, const char* argument); // GUESS: formats diagnostic message into buffer
-extern "C" EU5_ABI int MeasureString(EffectBuffer* buffer); // GUESS: computes length or hash of formatted message
+extern "C" EU5_ABI int MeasureString(EffectBuffer* buffer); // GUESS: measures the length of the message
 extern "C" EU5_ABI void ReportEffectError(CChangeDialectEffect* self, ErrorReportArgs* args); // GUESS: reports invalid target error
 
 extern "C" const char kInvalidScopeFormat[]; // GUESS: format string for invalid target message

@@ -2,7 +2,7 @@
  "repo": "SINANJJ-tech/eu5-decomp",
  "chat": "",
  "build": "1.4.8",
- "as_of": "2026-12-30T18:50+01:00",
+ "as_of": "2026-12-30T23:58+01:00",
  "functions": 13280,
  "code_ranges": 671888,
  "history": [
@@ -29,6 +29,10 @@
   {
    "at": "2026-12-30T17:41+01:00",
    "passed": 5022
+  },
+  {
+   "at": "2026-12-30T23:58+01:00",
+   "passed": 5029
   }
  ],
  "areas": [
@@ -209,7 +213,7 @@
  ],
  "contributors": [],
  "merged": [],
- "passed": 5022,
+ "passed": 5029,
  "generated": 4266,
  "bytes": 6921943,
  "bytes_passed": 799836,
@@ -239,11 +243,38 @@
    "byte_exact": false
   },
   {
+   "name": "FriendlyNavalTransportObjective_Clone",
+   "file": "src/ai/FriendlyNavalTransportObjective_Clone.cpp",
+   "area": "AI",
+   "cases": 10032,
+   "helper_test": false,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
+   "name": "FriendlyNavalTransportObjective_IsSubjectValid",
+   "file": "src/ai/FriendlyNavalTransportObjective_IsSubjectValid.cpp",
+   "area": "AI",
+   "cases": 10032,
+   "helper_test": false,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
    "name": "FriendlyNavalTransportObjective_Serialize",
    "file": "src/ai/FriendlyNavalTransportObjective_Serialize.cpp",
    "area": "AI",
    "cases": 10400,
    "helper_test": true,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
+   "name": "FriendlyNavalTransportObjective_TransferMember",
+   "file": "src/ai/FriendlyNavalTransportObjective_TransferMember.cpp",
+   "area": "AI",
+   "cases": 10032,
+   "helper_test": false,
    "confirmed": true,
    "byte_exact": false
   },
@@ -262,6 +293,15 @@
    "area": "AI",
    "cases": 10400,
    "helper_test": true,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
+   "name": "JoinToUnitObjective_AddUnit",
+   "file": "src/ai/JoinToUnitObjective_AddUnit.cpp",
+   "area": "AI",
+   "cases": 10032,
+   "helper_test": false,
    "confirmed": true,
    "byte_exact": false
   },
@@ -325,8 +365,9 @@
    "area": "AI",
    "cases": 10400,
    "helper_test": true,
-   "confirmed": true,
-   "byte_exact": true
+   "confirmed": false,
+   "byte_exact": true,
+   "note": "The latest recheck ran out of time before it finished. It found no difference, and two earlier rechecks passed."
   },
   {
    "name": "ChangeCharacterCultureEffect_Execute",
@@ -334,6 +375,24 @@
    "area": "Characters",
    "cases": 10400,
    "helper_test": true,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
+   "name": "ChangeCharacterReligionEffect_Execute",
+   "file": "src/characters/ChangeCharacterReligionEffect_Execute.cpp",
+   "area": "Characters",
+   "cases": 10032,
+   "helper_test": false,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
+   "name": "ChangeChildEducationCommand_Execute",
+   "file": "src/characters/ChangeChildEducationCommand_Execute.cpp",
+   "area": "Characters",
+   "cases": 10032,
+   "helper_test": false,
    "confirmed": true,
    "byte_exact": false
   },
@@ -365,6 +424,24 @@
    "byte_exact": false
   },
   {
+   "name": "CreateDynastyEffect_Execute",
+   "file": "src/characters/CreateDynastyEffect_Execute.cpp",
+   "area": "Characters",
+   "cases": 10032,
+   "helper_test": false,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
+   "name": "CurrentRulerTermYears_Evaluate",
+   "file": "src/characters/CurrentRulerTermYears_Evaluate.cpp",
+   "area": "Characters",
+   "cases": 10032,
+   "helper_test": false,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
    "name": "DynastyHomeLink_Resolve",
    "file": "src/characters/DynastyHomeLink_Resolve.cpp",
    "area": "Characters",
@@ -374,11 +451,38 @@
    "byte_exact": false
   },
   {
+   "name": "DynastyLink_Evaluate",
+   "file": "src/characters/DynastyLink_Evaluate.cpp",
+   "area": "Characters",
+   "cases": 10032,
+   "helper_test": false,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
    "name": "HeirLink_Evaluate",
    "file": "src/characters/HeirLink_Evaluate.cpp",
    "area": "Characters",
    "cases": 10400,
    "helper_test": true,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
+   "name": "LastDynastyInLocationLink_Evaluate",
+   "file": "src/characters/LastDynastyInLocationLink_Evaluate.cpp",
+   "area": "Characters",
+   "cases": 10032,
+   "helper_test": false,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
+   "name": "LastValidRulerLink_Resolve",
+   "file": "src/characters/LastValidRulerLink_Resolve.cpp",
+   "area": "Characters",
+   "cases": 10032,
+   "helper_test": false,
    "confirmed": true,
    "byte_exact": false
   },
@@ -428,6 +532,15 @@
    "byte_exact": false
   },
   {
+   "name": "PreviousRulerLink_Resolve",
+   "file": "src/characters/PreviousRulerLink_Resolve.cpp",
+   "area": "Characters",
+   "cases": 10032,
+   "helper_test": false,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
    "name": "RemoveCabinetCharacterCommand_Serialize",
    "file": "src/characters/RemoveCabinetCharacterCommand_Serialize.cpp",
    "area": "Characters",
@@ -464,11 +577,29 @@
    "byte_exact": false
   },
   {
+   "name": "ResetRulerTitleEffect_Execute",
+   "file": "src/characters/ResetRulerTitleEffect_Execute.cpp",
+   "area": "Characters",
+   "cases": 10032,
+   "helper_test": false,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
    "name": "RulerLink_Resolve",
    "file": "src/characters/RulerLink_Resolve.cpp",
    "area": "Characters",
    "cases": 10400,
    "helper_test": true,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
+   "name": "RulerOrHeirIfRegentLink_Evaluate",
+   "file": "src/characters/RulerOrHeirIfRegentLink_Evaluate.cpp",
+   "area": "Characters",
+   "cases": 10032,
+   "helper_test": false,
    "confirmed": true,
    "byte_exact": false
   },
@@ -489,6 +620,15 @@
    "helper_test": true,
    "confirmed": true,
    "byte_exact": true
+  },
+  {
+   "name": "SetCharacterAsDesignedHeirEffect_AssignTarget",
+   "file": "src/characters/SetCharacterAsDesignedHeirEffect_AssignTarget.cpp",
+   "area": "Characters",
+   "cases": 10032,
+   "helper_test": false,
+   "confirmed": true,
+   "byte_exact": false
   },
   {
    "name": "SetCharacterAsDesignedHeirEffect_Validate",
@@ -529,6 +669,15 @@
   {
    "name": "AddAcceptedCultureEffect_Execute",
    "file": "src/culture/AddAcceptedCultureEffect_Execute.cpp",
+   "area": "Culture",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
+   "name": "ChangeArtWorthEffect_Execute",
+   "file": "src/culture/ChangeArtWorthEffect_Execute.cpp",
    "area": "Culture",
    "cases": 10400,
    "helper_test": true,
@@ -635,6 +784,15 @@
    "byte_exact": true
   },
   {
+   "name": "RemoveCharacterAllegianceEffect_Execute",
+   "file": "src/diplomacy/RemoveCharacterAllegianceEffect_Execute.cpp",
+   "area": "Diplomacy",
+   "cases": 10032,
+   "helper_test": false,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
    "name": "SetVassalStanceCommand_Serialize",
    "file": "src/diplomacy/SetVassalStanceCommand_Serialize.cpp",
    "area": "Diplomacy",
@@ -730,7 +888,7 @@
    "area": "Economy",
    "cases": 10400,
    "helper_test": true,
-   "confirmed": false,
+   "confirmed": true,
    "byte_exact": false
   },
   {
@@ -802,7 +960,7 @@
    "area": "Economy",
    "cases": 10400,
    "helper_test": true,
-   "confirmed": false,
+   "confirmed": true,
    "byte_exact": false
   },
   {
@@ -838,6 +996,15 @@
    "area": "Events",
    "cases": 10400,
    "helper_test": true,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
+   "name": "DynamicHistoricalEventFireYearTrigger_ParseKey",
+   "file": "src/events/DynamicHistoricalEventFireYearTrigger_ParseKey.cpp",
+   "area": "Events",
+   "cases": 10032,
+   "helper_test": false,
    "confirmed": true,
    "byte_exact": false
   },
@@ -959,11 +1126,56 @@
    "byte_exact": false
   },
   {
+   "name": "ConfirmUnitAbility_Check",
+   "file": "src/military/ConfirmUnitAbility_Check.cpp",
+   "area": "Military",
+   "cases": 10032,
+   "helper_test": false,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
+   "name": "ConstructUnitTemplateCommand_Clone",
+   "file": "src/military/ConstructUnitTemplateCommand_Clone.cpp",
+   "area": "Military",
+   "cases": 10032,
+   "helper_test": false,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
+   "name": "CreateNumSubUnitEffect_HandleParseKey",
+   "file": "src/military/CreateNumSubUnitEffect_HandleParseKey.cpp",
+   "area": "Military",
+   "cases": 10032,
+   "helper_test": false,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
    "name": "CreateNumSubUnitOfCategoryEffect_ParseField",
    "file": "src/military/CreateNumSubUnitOfCategoryEffect_ParseField.cpp",
    "area": "Military",
    "cases": 10403,
    "helper_test": true,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
+   "name": "DestroyStrategicMilitaryObjectiveCommand_IsValid",
+   "file": "src/military/DestroyStrategicMilitaryObjectiveCommand_IsValid.cpp",
+   "area": "Military",
+   "cases": 10032,
+   "helper_test": false,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
+   "name": "DestroySubUnitEffect_VisitTarget",
+   "file": "src/military/DestroySubUnitEffect_VisitTarget.cpp",
+   "area": "Military",
+   "cases": 10032,
+   "helper_test": false,
    "confirmed": true,
    "byte_exact": false
   },
@@ -1013,6 +1225,15 @@
    "byte_exact": false
   },
   {
+   "name": "DisbandUnitLeviesCommand_Execute",
+   "file": "src/military/DisbandUnitLeviesCommand_Execute.cpp",
+   "area": "Military",
+   "cases": 10032,
+   "helper_test": false,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
    "name": "DismissMercenaryCommand_Serialize",
    "file": "src/military/DismissMercenaryCommand_Serialize.cpp",
    "area": "Military",
@@ -1020,6 +1241,24 @@
    "helper_test": true,
    "confirmed": true,
    "byte_exact": true
+  },
+  {
+   "name": "HasSiegeTrigger_Evaluate",
+   "file": "src/military/HasSiegeTrigger_Evaluate.cpp",
+   "area": "Military",
+   "cases": 10032,
+   "helper_test": false,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
+   "name": "HireMercenaryEffect_AssignValue",
+   "file": "src/military/HireMercenaryEffect_AssignValue.cpp",
+   "area": "Military",
+   "cases": 10032,
+   "helper_test": false,
+   "confirmed": true,
+   "byte_exact": false
   },
   {
    "name": "HireMercenaryEffect_Dispatch",
@@ -1049,6 +1288,15 @@
    "byte_exact": true
   },
   {
+   "name": "MakeUnitAvailableForHireEffect_DispatchProperty",
+   "file": "src/military/MakeUnitAvailableForHireEffect_DispatchProperty.cpp",
+   "area": "Military",
+   "cases": 10032,
+   "helper_test": false,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
    "name": "MergeUnitsCommand_Write",
    "file": "src/military/MergeUnitsCommand_Write.cpp",
    "area": "Military",
@@ -1065,6 +1313,15 @@
    "helper_test": false,
    "confirmed": true,
    "note": "Checked with a different test, not the public one. The newer cases with zero and other plain numbers as arguments have not been run on it.",
+   "byte_exact": false
+  },
+  {
+   "name": "PlaceNavalTransportRequestCommand_IsValid",
+   "file": "src/military/PlaceNavalTransportRequestCommand_IsValid.cpp",
+   "area": "Military",
+   "cases": 10032,
+   "helper_test": false,
+   "confirmed": true,
    "byte_exact": false
   },
   {
@@ -1088,6 +1345,15 @@
   {
    "name": "RebelIsSupportedByCharacter_Evaluate",
    "file": "src/military/RebelIsSupportedByCharacter_Evaluate.cpp",
+   "area": "Military",
+   "cases": 10032,
+   "helper_test": false,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
+   "name": "ReplaceStrategicMilitaryObjectiveCommand_CanExecute",
+   "file": "src/military/ReplaceStrategicMilitaryObjectiveCommand_CanExecute.cpp",
    "area": "Military",
    "cases": 10032,
    "helper_test": false,
@@ -1419,6 +1685,15 @@
    "byte_exact": false
   },
   {
+   "name": "ShatteredRetreatCommand_Clone",
+   "file": "src/other/ShatteredRetreatCommand_Clone.cpp",
+   "area": "Other",
+   "cases": 10032,
+   "helper_test": false,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
    "name": "StartGameCommand_Execute",
    "file": "src/other/StartGameCommand_Execute.cpp",
    "area": "Other",
@@ -1536,6 +1811,42 @@
    "byte_exact": false
   },
   {
+   "name": "NumPopTypeInCountryLink_Evaluate",
+   "file": "src/population/NumPopTypeInCountryLink_Evaluate.cpp",
+   "area": "Population",
+   "cases": 10032,
+   "helper_test": false,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
+   "name": "NumPopTypeLink_Evaluate",
+   "file": "src/population/NumPopTypeLink_Evaluate.cpp",
+   "area": "Population",
+   "cases": 10032,
+   "helper_test": false,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
+   "name": "PercentagePopTypeInCountryLink_Evaluate",
+   "file": "src/population/PercentagePopTypeInCountryLink_Evaluate.cpp",
+   "area": "Population",
+   "cases": 10032,
+   "helper_test": false,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
+   "name": "PopTypeLink_Evaluate",
+   "file": "src/population/PopTypeLink_Evaluate.cpp",
+   "area": "Population",
+   "cases": 10032,
+   "helper_test": false,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
    "name": "RemoveAdditionalMigrationEffect_Execute",
    "file": "src/population/RemoveAdditionalMigrationEffect_Execute.cpp",
    "area": "Population",
@@ -1559,6 +1870,15 @@
    "area": "Religion",
    "cases": 10400,
    "helper_test": true,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
+   "name": "AttachToReligiousOrderEffect_Execute",
+   "file": "src/religion/AttachToReligiousOrderEffect_Execute.cpp",
+   "area": "Religion",
+   "cases": 10032,
+   "helper_test": false,
    "confirmed": true,
    "byte_exact": false
   },
@@ -1617,6 +1937,15 @@
    "byte_exact": false
   },
   {
+   "name": "RemoveFromReligiousFocusQueueCommand_Execute",
+   "file": "src/religion/RemoveFromReligiousFocusQueueCommand_Execute.cpp",
+   "area": "Religion",
+   "cases": 10032,
+   "helper_test": false,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
    "name": "SetReligiousOrderZealEffect_Execute",
    "file": "src/religion/SetReligiousOrderZealEffect_Execute.cpp",
    "area": "Religion",
@@ -1626,7 +1955,7 @@
    "byte_exact": false
   }
  ],
- "other_confirmed": 378,
+ "other_confirmed": 493,
  "open": [
   {
    "name": "AICabinetTarget_Unnamed1",
@@ -1879,16 +2208,16 @@
    "size": 246
   }
  ],
- "stricter": "We tested the whole main list again with stricter cases. 5,023 functions passed, including two that needed a small fix first. One of them is not counted yet because of a bookkeeping error. Six failed and no longer count as passing.",
- "other_as_of": "30 December, 17:41",
+ "stricter": "We tested the whole main list again with stricter cases. 5,023 functions passed, including two that needed a small fix first. Six failed and were taken out of the count.",
+ "other_as_of": "30 December, 23:58",
  "runs": [
   "Rebel count, estate loyalty and estate taxable income ran together for 5 in-game years.",
   "The four estate tax functions ran together for 2 in-game years without a crash. In the first year, every result was also checked against the original, with no differences. After saving and reloading, the second year ran on the rebuilt code only.",
   "The four are part of the tax calculation, the first whole system we are trying to replace. It has 9 core functions, so 5 are still to do."
  ],
  "sized": 4888,
- "verified": 5430,
- "split_note": "The passing count is from about 18:50 on 30 December (Berlin time). The coloured split, the share by size, the map and the tables by size and part of the game are from 17:41, when 5,400 passed.",
+ "verified": 5522,
+ "split_note": "The passing count and the coloured split are from 23:58 on 30 December (Berlin time). The share by size, the map and the tables by size and part of the game are from 17:41, when 5,022 functions in the main list passed.",
  "byte_exact": {
   "individual": 338,
   "repeats": 55183,
@@ -1897,5 +2226,6 @@
   "as_of": "30 December 2026",
   "scripted": 148,
   "note": "19,688 of the repeats are one pattern of only 30 bytes."
- }
+ },
+ "tables_passed": 5022
 }

@@ -1,38 +1,54 @@
 name,file,status,readable,run_in_game,tests_passed,independently_confirmed,in_main_count,game_version,class_name,recheck_after_cleaning,behaviour_test,byte_exact
 AIParliamentTarget_Serialize,src/ai/AIParliamentTarget_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CAIParliamentTarget,retested,yes,no
+FriendlyNavalTransportObjective_Clone,src/ai/FriendlyNavalTransportObjective_Clone.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CFriendlyNavalTransportObjective,retested with its own test,no,no
+FriendlyNavalTransportObjective_IsSubjectValid,src/ai/FriendlyNavalTransportObjective_IsSubjectValid.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CFriendlyNavalTransportObjective,retested with its own test,no,no
 FriendlyNavalTransportObjective_Serialize,src/ai/FriendlyNavalTransportObjective_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CFriendlyNavalTransportObjective,retested,yes,no
+FriendlyNavalTransportObjective_TransferMember,src/ai/FriendlyNavalTransportObjective_TransferMember.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CFriendlyNavalTransportObjective,retested with its own test,no,no
 HuntArmiesBaseObjective_Serialize,src/ai/HuntArmiesBaseObjective_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CHuntArmiesBaseObjective,retested,yes,no
 HuntArmiesObjective_CheckKeyInRange,src/ai/HuntArmiesObjective_CheckKeyInRange.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CHuntArmiesObjective,retested,yes,no
+JoinToUnitObjective_AddUnit,src/ai/JoinToUnitObjective_AddUnit.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CJoinToUnitObjective,retested with its own test,no,no
 JoinToUnitObjective_GetTarget,src/ai/JoinToUnitObjective_GetTarget.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CJoinToUnitObjective,retested,yes,no
 PatrolTheSeasObjective_Serialize,src/ai/PatrolTheSeasObjective_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CPatrolTheSeasObjective,retested,yes,no
 ProvinceBasedTacticalMilitaryObjective_Serialize,src/ai/ProvinceBasedTacticalMilitaryObjective_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CProvinceBasedTacticalMilitaryObjective,retested,yes,no
 TransportTroopsObjective_SubmitAction,src/ai/TransportTroopsObjective_SubmitAction.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CTransportTroopsObjective,retested,yes,no
 WinWarObjective_Refresh,src/ai/WinWarObjective_Refresh.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CWinWarObjective,retested,yes,yes
 WinWarObjective_Serialize,src/ai/WinWarObjective_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CWinWarObjective,retested,yes,yes
-WinWarVersusObjective_SetTarget,src/ai/WinWarVersusObjective_SetTarget.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CWinWarVersusObjective,retested,yes,yes
+WinWarVersusObjective_SetTarget,src/ai/WinWarVersusObjective_SetTarget.cpp,passing,reviewed,no,10400,no,no,1.4.8,CWinWarVersusObjective,retested,yes,yes
 ChangeCharacterCultureEffect_Execute,src/characters/ChangeCharacterCultureEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CChangeCharacterCultureEffect,retested,yes,no
+ChangeCharacterReligionEffect_Execute,src/characters/ChangeCharacterReligionEffect_Execute.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CChangeCharacterReligionEffect,retested with its own test,no,no
+ChangeChildEducationCommand_Execute,src/characters/ChangeChildEducationCommand_Execute.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CChangeChildEducationCommand,retested with its own test,no,no
 ChangeHeirSelectionEffect_Execute,src/characters/ChangeHeirSelectionEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CChangeHeirSelectionEffect,retested,yes,no
 CharacterManager_Serialize,src/characters/CharacterManager_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CCharacterManager,retested,yes,no
 CommissionArtCharacterEffect_Validate,src/characters/CommissionArtCharacterEffect_Validate.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CCommissionArtCharacterEffect,retested,yes,no
+CreateDynastyEffect_Execute,src/characters/CreateDynastyEffect_Execute.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CCreateDynastyEffect,retested with its own test,no,no
+CurrentRulerTermYears_Evaluate,src/characters/CurrentRulerTermYears_Evaluate.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CCurrentRulerTermYears,retested with its own test,no,no
 DynastyHomeLink_Resolve,src/characters/DynastyHomeLink_Resolve.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CDynastyHomeLink,retested,yes,no
+DynastyLink_Evaluate,src/characters/DynastyLink_Evaluate.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CDynastyLink,retested with its own test,no,no
 HeirLink_Evaluate,src/characters/HeirLink_Evaluate.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CHeirLink,retested,yes,no
+LastDynastyInLocationLink_Evaluate,src/characters/LastDynastyInLocationLink_Evaluate.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CLastDynastyInLocationLink,retested with its own test,no,no
+LastValidRulerLink_Resolve,src/characters/LastValidRulerLink_Resolve.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CLastValidRulerLink,retested with its own test,no,no
 MakeCharacterSaintEffect_Execute,src/characters/MakeCharacterSaintEffect_Execute.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CMakeCharacterSaintEffect,same traces as the tested version,no,no
 MakeCharacterSaintInTheirReligionEffect_Execute,src/characters/MakeCharacterSaintInTheirReligionEffect_Execute.cpp,passing,reviewed,no,10401,yes,no,1.4.8,CMakeCharacterSaintInTheirReligionEffect,retested,yes,no
 MarryNobleCommand_Execute,src/characters/MarryNobleCommand_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CMarryNobleCommand,retested,yes,yes
 MarryNobleCommand_Execute_2,src/characters/MarryNobleCommand_Execute_2.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CMarryNobleCommand,retested,yes,yes
 PerformCharacterInteractionCommand_Serialize,src/characters/PerformCharacterInteractionCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CPerformCharacterInteractionCommand,retested,yes,no
+PreviousRulerLink_Resolve,src/characters/PreviousRulerLink_Resolve.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CPreviousRulerLink,retested with its own test,no,no
 RemoveCabinetCharacterCommand_Serialize,src/characters/RemoveCabinetCharacterCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CRemoveCabinetCharacterCommand,retested,yes,yes
 RenameCharacterCommand_Serialize,src/characters/RenameCharacterCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CRenameCharacterCommand,retested,yes,no
 ResetCharacterLocationEffect_Execute,src/characters/ResetCharacterLocationEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CResetCharacterLocationEffect,retested,yes,no
 ResetCharacterReligiousFigureEffect_Execute,src/characters/ResetCharacterReligiousFigureEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CResetCharacterReligiousFigureEffect,retested,yes,no
+ResetRulerTitleEffect_Execute,src/characters/ResetRulerTitleEffect_Execute.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CResetRulerTitleEffect,retested with its own test,no,no
 RulerLink_Resolve,src/characters/RulerLink_Resolve.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CRulerLink,retested,yes,no
+RulerOrHeirIfRegentLink_Evaluate,src/characters/RulerOrHeirIfRegentLink_Evaluate.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CRulerOrHeirIfRegentLink,retested with its own test,no,no
 RulerTermManager_MarkCacheActive,src/characters/RulerTermManager_MarkCacheActive.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CRulerTermManager,retested,yes,no
 SetCabinetCharacterCommand_Serialize,src/characters/SetCabinetCharacterCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CSetCabinetCharacterCommand,retested,yes,yes
+SetCharacterAsDesignedHeirEffect_AssignTarget,src/characters/SetCharacterAsDesignedHeirEffect_AssignTarget.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CSetCharacterAsDesignedHeirEffect,retested with its own test,no,no
 SetCharacterAsDesignedHeirEffect_Validate,src/characters/SetCharacterAsDesignedHeirEffect_Validate.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CSetCharacterAsDesignedHeirEffect,retested,yes,no
 SetCharacterLocationEffect_Execute,src/characters/SetCharacterLocationEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CSetCharacterLocationEffect,retested,yes,no
 SetDynastyNameTypeEffect_Parse,src/characters/SetDynastyNameTypeEffect_Parse.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CSetDynastyNameTypeEffect,retested,yes,no
 SwapCabinetActionsCommand_Validate,src/characters/SwapCabinetActionsCommand_Validate.cpp,passing,reviewed,no,10400,no,no,1.4.8,CSwapCabinetActionsCommand,retested,yes,no
 AddAcceptedCultureEffect_Execute,src/culture/AddAcceptedCultureEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CAddAcceptedCultureEffect,retested,yes,no
+ChangeArtWorthEffect_Execute,src/culture/ChangeArtWorthEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CChangeArtWorthEffect,retested,yes,no
 IsMergedCultureGroup_Evaluate,src/culture/IsMergedCultureGroup_Evaluate.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CIsMergedCultureGroup,retested,yes,no
 AddRivalEffect_Execute,src/diplomacy/AddRivalEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CAddRivalEffect,retested,yes,no
 ChangeCharacterAllegianceEffect_Execute,src/diplomacy/ChangeCharacterAllegianceEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CChangeCharacterAllegianceEffect,retested,yes,no
@@ -44,6 +60,7 @@ InternationalOrganizationSetNewLeaderEffect_Execute,src/diplomacy/InternationalO
 PeaceTreatyInstallRuler_Serialize,src/diplomacy/PeaceTreatyInstallRuler_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CPeaceTreatyInstallRuler,retested,yes,yes
 PeaceTreatyWithProvince_Serialize,src/diplomacy/PeaceTreatyWithProvince_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CPeaceTreatyWithProvince,retested,yes,no
 RefreshDiplomaticObjectiveCommand_Serialize,src/diplomacy/RefreshDiplomaticObjectiveCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CRefreshDiplomaticObjectiveCommand,retested,yes,yes
+RemoveCharacterAllegianceEffect_Execute,src/diplomacy/RemoveCharacterAllegianceEffect_Execute.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CRemoveCharacterAllegianceEffect,retested with its own test,no,no
 SetVassalStanceCommand_Serialize,src/diplomacy/SetVassalStanceCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CSetVassalStanceCommand,retested,yes,yes
 TickTask_AIDiplomacyMonthlyTasksRunDaily_Serialize,src/diplomacy/TickTask_AIDiplomacyMonthlyTasksRunDaily_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CTickTask_AIDiplomacyMonthlyTasksRunDaily,retested,yes,yes
 ToggleAutoReturnHomeAtWarCommand_Serialize,src/diplomacy/ToggleAutoReturnHomeAtWarCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CToggleAutoReturnHomeAtWarCommand,retested,yes,yes
@@ -54,7 +71,7 @@ ConstructBuildingCommand_Execute,src/economy/ConstructBuildingCommand_Execute.cp
 CreateTradeEffect_BindParameters,src/economy/CreateTradeEffect_BindParameters.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CCreateTradeEffect,retested,yes,no
 DestroyBuildingCommand_Execute,src/economy/DestroyBuildingCommand_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CDestroyBuildingCommand,retested,yes,yes
 MergeSpecificTradesCommand_Execute,src/economy/MergeSpecificTradesCommand_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CMergeSpecificTradesCommand,retested,yes,yes
-MostPowerfulMerchantLink_Evaluate,src/economy/MostPowerfulMerchantLink_Evaluate.cpp,passing,reviewed,no,10400,no,no,1.4.8,CMostPowerfulMerchantLink,retested,yes,no
+MostPowerfulMerchantLink_Evaluate,src/economy/MostPowerfulMerchantLink_Evaluate.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CMostPowerfulMerchantLink,retested,yes,no
 RemoveGoodsTradePolicyEffect_Execute,src/economy/RemoveGoodsTradePolicyEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CRemoveGoodsTradePolicyEffect,retested,yes,no
 ReorderTradeOrderCommand_Serialize,src/economy/ReorderTradeOrderCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CReorderTradeOrderCommand,retested,yes,no
 RepayAllLoansCommand_Serialize,src/economy/RepayAllLoansCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CRepayAllLoansCommand,retested,yes,yes
@@ -62,11 +79,12 @@ RepayAllPossibleLoansCommand_Serialize,src/economy/RepayAllPossibleLoansCommand_
 RepayLoanCommand_Serialize,src/economy/RepayLoanCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CRepayLoanCommand,retested,yes,yes
 SellBondsCommand_Serialize,src/economy/SellBondsCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CSellBondsCommand,retested,yes,no
 SetBuildingSubsidisedEffect_Execute,src/economy/SetBuildingSubsidisedEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CSetBuildingSubsidisedEffect,retested,yes,no
-SetGoodsExportTradePolicyCommand_Serialize,src/economy/SetGoodsExportTradePolicyCommand_Serialize.cpp,passing,reviewed,no,10400,no,no,1.4.8,CSetGoodsExportTradePolicyCommand,retested,yes,no
+SetGoodsExportTradePolicyCommand_Serialize,src/economy/SetGoodsExportTradePolicyCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CSetGoodsExportTradePolicyCommand,retested,yes,no
 TickTask_AIEconomyMonthly_Serialize,src/economy/TickTask_AIEconomyMonthly_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CTickTask_AIEconomyMonthly,retested,yes,no
 EstateConstructBuildingCommand_Execute,src/estates/EstateConstructBuildingCommand_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CEstateConstructBuildingCommand,retested,yes,no
 ParliamentAgendaAcceptUIClickAction_Execute,src/estates/ParliamentAgendaAcceptUIClickAction_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CParliamentAgendaAcceptUIClickAction,retested,yes,yes
 ActivateSituationEffect_Execute,src/events/ActivateSituationEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CActivateSituationEffect,retested,yes,no
+DynamicHistoricalEventFireYearTrigger_ParseKey,src/events/DynamicHistoricalEventFireYearTrigger_ParseKey.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CDynamicHistoricalEventFireYearTrigger,retested with its own test,no,no
 ChangeGovernmentReformCommand_Execute,src/government/ChangeGovernmentReformCommand_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CChangeGovernmentReformCommand,retested,yes,no
 DiscoverCountryCapitalCommand_Serialize,src/government/DiscoverCountryCapitalCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CDiscoverCountryCapitalCommand,retested,yes,yes
 KnownInCountryLink_Resolve,src/government/KnownInCountryLink_Resolve.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CKnownInCountryLink,retested,yes,no
@@ -80,21 +98,32 @@ AttachUnitCommand_Serialize,src/military/AttachUnitCommand_Serialize.cpp,passing
 CancelNavalTransportRequestCommand_Serialize,src/military/CancelNavalTransportRequestCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CCancelNavalTransportRequestCommand,retested,yes,yes
 CancelUnitAbility_Serialize,src/military/CancelUnitAbility_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CCancelUnitAbility,retested,yes,yes
 ChangeUnitBoxCommand_CanExecute,src/military/ChangeUnitBoxCommand_CanExecute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CChangeUnitBoxCommand,retested,yes,no
+ConfirmUnitAbility_Check,src/military/ConfirmUnitAbility_Check.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CConfirmUnitAbility,retested with its own test,no,no
+ConstructUnitTemplateCommand_Clone,src/military/ConstructUnitTemplateCommand_Clone.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CConstructUnitTemplateCommand,retested with its own test,no,no
+CreateNumSubUnitEffect_HandleParseKey,src/military/CreateNumSubUnitEffect_HandleParseKey.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CCreateNumSubUnitEffect,retested with its own test,no,no
 CreateNumSubUnitOfCategoryEffect_ParseField,src/military/CreateNumSubUnitOfCategoryEffect_ParseField.cpp,passing,reviewed,no,10403,yes,no,1.4.8,CCreateNumSubUnitOfCategoryEffect,retested,yes,no
+DestroyStrategicMilitaryObjectiveCommand_IsValid,src/military/DestroyStrategicMilitaryObjectiveCommand_IsValid.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CDestroyStrategicMilitaryObjectiveCommand,retested with its own test,no,no
+DestroySubUnitEffect_VisitTarget,src/military/DestroySubUnitEffect_VisitTarget.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CDestroySubUnitEffect,retested with its own test,no,no
 DetachLeviesCommand_CanExecute,src/military/DetachLeviesCommand_CanExecute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CDetachLeviesCommand,retested,yes,no
 DetachLeviesCommand_Serialize,src/military/DetachLeviesCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CDetachLeviesCommand,retested,yes,yes
 DetachMercenariesCommand_CanExecute,src/military/DetachMercenariesCommand_CanExecute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CDetachMercenariesCommand,retested,yes,no
 DetachUnitCommand_Execute,src/military/DetachUnitCommand_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CDetachUnitCommand,retested,yes,yes
 DisbandAllLeviesCommand_Serialize,src/military/DisbandAllLeviesCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CDisbandAllLeviesCommand,retested,yes,no
+DisbandUnitLeviesCommand_Execute,src/military/DisbandUnitLeviesCommand_Execute.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CDisbandUnitLeviesCommand,retested with its own test,no,no
 DismissMercenaryCommand_Serialize,src/military/DismissMercenaryCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CDismissMercenaryCommand,retested,yes,yes
+HasSiegeTrigger_Evaluate,src/military/HasSiegeTrigger_Evaluate.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CHasSiegeTrigger,retested with its own test,no,no
+HireMercenaryEffect_AssignValue,src/military/HireMercenaryEffect_AssignValue.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CHireMercenaryEffect,retested with its own test,no,no
 HireMercenaryEffect_Dispatch,src/military/HireMercenaryEffect_Dispatch.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CHireMercenaryEffect,retested,yes,no
 HireMercenaryFromLeaderCommand_Execute,src/military/HireMercenaryFromLeaderCommand_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CHireMercenaryFromLeaderCommand,retested,yes,no
 HirePrisonersAsMercenariesCommand_Serialize,src/military/HirePrisonersAsMercenariesCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CHirePrisonersAsMercenariesCommand,retested,yes,yes
+MakeUnitAvailableForHireEffect_DispatchProperty,src/military/MakeUnitAvailableForHireEffect_DispatchProperty.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CMakeUnitAvailableForHireEffect,retested with its own test,no,no
 MergeUnitsCommand_Write,src/military/MergeUnitsCommand_Write.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CMergeUnitsCommand,retested,yes,yes
 NavalTransportManager_Clear,src/military/NavalTransportManager_Clear.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CNavalTransportManager,same machine code as the tested version,no,no
+PlaceNavalTransportRequestCommand_IsValid,src/military/PlaceNavalTransportRequestCommand_IsValid.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CPlaceNavalTransportRequestCommand,retested with its own test,no,no
 PlaceNavalTransportRequestCommand_Serialize,src/military/PlaceNavalTransportRequestCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CPlaceNavalTransportRequestCommand,retested,yes,no
 RaiseLeviesEffect_Validate,src/military/RaiseLeviesEffect_Validate.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CRaiseLeviesEffect,retested,yes,no
 RebelIsSupportedByCharacter_Evaluate,src/military/RebelIsSupportedByCharacter_Evaluate.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CRebelIsSupportedByCharacter,same traces as the tested version,no,no
+ReplaceStrategicMilitaryObjectiveCommand_CanExecute,src/military/ReplaceStrategicMilitaryObjectiveCommand_CanExecute.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CReplaceStrategicMilitaryObjectiveCommand,retested with its own test,no,no
 SetAutobalanceArmyCommand_Serialize,src/military/SetAutobalanceArmyCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CSetAutobalanceArmyCommand,retested,yes,yes
 SetCountryMilitaryStanceEffect_Execute,src/military/SetCountryMilitaryStanceEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CSetCountryMilitaryStanceEffect,retested,yes,no
 SetUnitActivityCommand_Serialize,src/military/SetUnitActivityCommand_Serialize.cpp,passing,reviewed,no,10401,yes,no,1.4.8,CSetUnitActivityCommand,retested,yes,no
@@ -131,6 +160,7 @@ SetGameSpeedCommand_Serialize,src/other/SetGameSpeedCommand_Serialize.cpp,passin
 SetGroupLogisticsCommand_Serialize,src/other/SetGroupLogisticsCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CSetGroupLogisticsCommand,retested,yes,no
 SetLowbornEffect_Execute,src/other/SetLowbornEffect_Execute.cpp,passing,reviewed,no,10401,yes,no,1.4.8,CSetLowbornEffect,retested,yes,no
 SetPlayerProficiencyCommand_Write,src/other/SetPlayerProficiencyCommand_Write.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CSetPlayerProficiencyCommand,retested,yes,no
+ShatteredRetreatCommand_Clone,src/other/ShatteredRetreatCommand_Clone.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CShatteredRetreatCommand,retested with its own test,no,no
 StartGameCommand_Execute,src/other/StartGameCommand_Execute.cpp,passing,reviewed,no,10401,yes,no,1.4.8,CStartGameCommand,retested,yes,no
 StartTutorialLessonCommand_Execute,src/other/StartTutorialLessonCommand_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CStartTutorialLessonCommand,retested,yes,no
 ToggleAutoExpandCommand_Serialize,src/other/ToggleAutoExpandCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CToggleAutoExpandCommand,retested,yes,yes
@@ -144,13 +174,19 @@ AddPopSatisfactionEffect_Execute,src/population/AddPopSatisfactionEffect_Execute
 ChangePopAllegianceEffect_VisitRelation,src/population/ChangePopAllegianceEffect_VisitRelation.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CChangePopAllegianceEffect,same traces as the tested version,no,no
 ChangePopOwnerEffect_VisitRelation,src/population/ChangePopOwnerEffect_VisitRelation.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CChangePopOwnerEffect,same traces as the tested version,no,no
 DestroyPopEffect_VisitTarget,src/population/DestroyPopEffect_VisitTarget.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CDestroyPopEffect,retested,yes,no
+NumPopTypeInCountryLink_Evaluate,src/population/NumPopTypeInCountryLink_Evaluate.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CNumPopTypeInCountryLink,retested with its own test,no,no
+NumPopTypeLink_Evaluate,src/population/NumPopTypeLink_Evaluate.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CNumPopTypeLink,retested with its own test,no,no
+PercentagePopTypeInCountryLink_Evaluate,src/population/PercentagePopTypeInCountryLink_Evaluate.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CPercentagePopTypeInCountryLink,retested with its own test,no,no
+PopTypeLink_Evaluate,src/population/PopTypeLink_Evaluate.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CPopTypeLink,retested with its own test,no,no
 RemoveAdditionalMigrationEffect_Execute,src/population/RemoveAdditionalMigrationEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CRemoveAdditionalMigrationEffect,retested,yes,no
 RemovePopAllegianceEffect_Execute,src/population/RemovePopAllegianceEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CRemovePopAllegianceEffect,retested,yes,no
 AddReligiousFocusProgressEffect_Execute,src/religion/AddReligiousFocusProgressEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CAddReligiousFocusProgressEffect,retested,yes,no
+AttachToReligiousOrderEffect_Execute,src/religion/AttachToReligiousOrderEffect_Execute.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CAttachToReligiousOrderEffect,retested with its own test,no,no
 ChangeReligionEffect_Execute,src/religion/ChangeReligionEffect_Execute.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CChangeReligionEffect,same traces as the tested version,no,no
 CreateNewReligionCommand_Serialize,src/religion/CreateNewReligionCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CCreateNewReligionCommand,retested,yes,no
 DismissReligiousFigureCommand_Serialize,src/religion/DismissReligiousFigureCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CDismissReligiousFigureCommand,retested,yes,yes
 EnableReligionEffect_Execute,src/religion/EnableReligionEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CEnableReligionEffect,retested,yes,no
 FoundReligiousOrderEffect_Validate,src/religion/FoundReligiousOrderEffect_Validate.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CFoundReligiousOrderEffect,retested,yes,no
 JoinReligiousOrderEffect_Execute,src/religion/JoinReligiousOrderEffect_Execute.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CJoinReligiousOrderEffect,same traces as the tested version,no,no
+RemoveFromReligiousFocusQueueCommand_Execute,src/religion/RemoveFromReligiousFocusQueueCommand_Execute.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CRemoveFromReligiousFocusQueueCommand,retested with its own test,no,no
 SetReligiousOrderZealEffect_Execute,src/religion/SetReligiousOrderZealEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CSetReligiousOrderZealEffect,retested,yes,no

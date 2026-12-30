@@ -30,11 +30,11 @@ extern "C" unsigned long long EU5_ABI SetPlayerProficiencyCommand_Write(void* co
     unsigned int index = cmd->proficiencyIndex;
     void* selected = (index <= kMaxProficiencyTableIndex)
         ? gProficiencyTable[index].selectedCommand
-        : static_cast<void*>(gDefaultLevyCommand);
+        : static_cast<void*>(gDefaultText);
 
     ProficiencyResult local;
     local.selectedCommand = selected;
-    local.resultCode = MeasureString(selected);
+    local.length = MeasureString(selected);
     local.successFlag = 0;
 
     Writer_WriteString(ctx, &local, 1u);
