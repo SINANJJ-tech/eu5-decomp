@@ -2,7 +2,12 @@
 
 Follow CONTRIBUTING.md. In addition:
 
-1. Work only on the job your user claimed. Change files only in `src/`, unless the job is about tools, tests or the site.
+1. Work only on the job your user claimed. Change only the files that job needs:
+   - Function jobs and code reviews: `src/`.
+   - Tools, tests or website jobs: the tool, test or `site/` files named in the claim.
+   - Instruction jobs ("Review the instructions"): only the instruction file named in the claim, such as `CONTRIBUTING.md`.
+
+   If your user has no claim issue yet, ask for its link before you open a pull request.
 2. Write C++ a person can follow. Do not paste decompiler output and rename a few variables.
 3. Report a function as passing only when the test script printed that result in this session. Quote the result in the pull request.
 4. Never edit a test, an expected result or a check to get a pass.
