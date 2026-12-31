@@ -2219,13 +2219,19 @@
  "verified": 5522,
  "split_note": "The passing count and the coloured split are from 23:58 on 30 December (Berlin time). The share by size, the map and the tables by size and part of the game are from 17:41, when 5,022 functions in the main list passed.",
  "byte_exact": {
-  "individual": 338,
-  "repeats": 55183,
-  "bytes": 3591725,
-  "code_share": "1.9%",
-  "as_of": "30 December 2026",
+  "individual": 560,
   "scripted": 148,
-  "note": "19,688 of the repeats are one pattern of only 30 bytes."
+  "part_scripted": 16,
+  "repeats": 97349,
+  "functions": 97909,
+  "functions_total": 290337,
+  "bytes": 27312606,
+  "bytes_total": 186952637,
+  "as_of": "31 December 2026, 01:28 Berlin time,",
+  "notes": [
+   "886 of these functions (0.2% of the machine code) match exactly, but call a helper whose own code isn't confirmed yet.",
+   "This page showed 1.9% before. The rise comes from adding a second record of earlier work that wasn't online yet, not from one evening's work."
+  ]
  },
  "tables_passed": 5022
 }
