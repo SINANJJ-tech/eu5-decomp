@@ -405,9 +405,8 @@
    "area": "AI",
    "cases": 10400,
    "helper_test": true,
-   "confirmed": false,
-   "byte_exact": true,
-   "note": "The latest recheck ran out of time before it finished. It found no difference, and two earlier rechecks passed."
+   "confirmed": true,
+   "byte_exact": true
   },
   {
    "name": "ChangeCharacterCultureEffect_Execute",
@@ -703,7 +702,7 @@
    "area": "Characters",
    "cases": 10400,
    "helper_test": true,
-   "confirmed": false,
+   "confirmed": true,
    "byte_exact": false
   },
   {
@@ -743,15 +742,6 @@
    "byte_exact": false
   },
   {
-   "name": "ChangeCharacterAllegianceEffect_Execute",
-   "file": "src/diplomacy/ChangeCharacterAllegianceEffect_Execute.cpp",
-   "area": "Diplomacy",
-   "cases": 10400,
-   "helper_test": true,
-   "confirmed": true,
-   "byte_exact": false
-  },
-  {
    "name": "DestroyDiplomaticObjectiveCommand_Serialize",
    "file": "src/diplomacy/DestroyDiplomaticObjectiveCommand_Serialize.cpp",
    "area": "Diplomacy",
@@ -784,7 +774,7 @@
    "area": "Diplomacy",
    "cases": 10400,
    "helper_test": true,
-   "confirmed": false,
+   "confirmed": true,
    "byte_exact": false
   },
   {
@@ -880,6 +870,15 @@
   {
    "name": "ChangeBuildingLevel_ValidateAndApply",
    "file": "src/economy/ChangeBuildingLevel_ValidateAndApply.cpp",
+   "area": "Economy",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
+   "name": "ChangeBuildingOwner_Execute",
+   "file": "src/economy/ChangeBuildingOwner_Execute.cpp",
    "area": "Economy",
    "cases": 10400,
    "helper_test": true,
@@ -1069,6 +1068,15 @@
   {
    "name": "KnownInCountryLink_Resolve",
    "file": "src/government/KnownInCountryLink_Resolve.cpp",
+   "area": "Government",
+   "cases": 10400,
+   "helper_test": true,
+   "confirmed": true,
+   "byte_exact": false
+  },
+  {
+   "name": "SetNeedsReformEffect_Execute",
+   "file": "src/government/SetNeedsReformEffect_Execute.cpp",
    "area": "Government",
    "cases": 10400,
    "helper_test": true,
@@ -1707,15 +1715,6 @@
    "byte_exact": false
   },
   {
-   "name": "SetLowbornEffect_Execute",
-   "file": "src/other/SetLowbornEffect_Execute.cpp",
-   "area": "Other",
-   "cases": 10401,
-   "helper_test": true,
-   "confirmed": true,
-   "byte_exact": false
-  },
-  {
    "name": "SetPlayerProficiencyCommand_Write",
    "file": "src/other/SetPlayerProficiencyCommand_Write.cpp",
    "area": "Other",
@@ -2259,19 +2258,20 @@
  "verified": 5636,
  "split_note": "The passing count is from 08:07 on 31 December (Berlin time). The coloured split is from 23:58 on 30 December, when 5,522 passed. The share by size, the map and the tables by size and part of the game are from 17:41 that day, when 5,022 functions in the main list passed.",
  "byte_exact": {
-  "individual": 1962,
-  "scripted": 190,
-  "repeats": 116853,
-  "functions": 118815,
+  "individual": 2750,
+  "repeats": 120020,
+  "functions": 122784,
   "functions_total": 290337,
-  "bytes": 40040494,
+  "bytes": 43089383,
   "bytes_total": 186952637,
-  "as_of": "31 December 2026, 08:07 Berlin time,",
+  "as_of": "31 December 2026, about 18:07 Berlin time,",
   "notes": [
-   "The last full recheck finished at 05:07 on 31 December and covered 111,505 functions. All of them passed. The 7,310 added since then passed the check once, when they were added.",
+   "The last full recheck finished at 10:38 on 31 December and covered 122,737 functions. All of them passed. The 47 added since then passed the check once, when they were added.",
+   "The split into own source and repeats is from 18:02, when the total was 122,770.",
    "At 05:07, 1,612 functions matched exactly but used a helper whose own code wasn't confirmed yet.",
    "On 30 December this page still showed 1.9%. Most of the rise comes from adding a second record of earlier work that wasn't online yet."
   ]
  },
- "tables_passed": 5022
+ "tables_passed": 5022,
+ "online_note": "On 31 December we took two functions down because they failed new rechecks."
 }

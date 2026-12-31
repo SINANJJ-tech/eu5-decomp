@@ -13,7 +13,7 @@ ProvinceBasedTacticalMilitaryObjective_Serialize,src/ai/ProvinceBasedTacticalMil
 TransportTroopsObjective_SubmitAction,src/ai/TransportTroopsObjective_SubmitAction.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CTransportTroopsObjective,retested,yes,no
 WinWarObjective_Refresh,src/ai/WinWarObjective_Refresh.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CWinWarObjective,retested,yes,yes
 WinWarObjective_Serialize,src/ai/WinWarObjective_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CWinWarObjective,retested,yes,yes
-WinWarVersusObjective_SetTarget,src/ai/WinWarVersusObjective_SetTarget.cpp,passing,reviewed,no,10400,no,no,1.4.8,CWinWarVersusObjective,retested,yes,yes
+WinWarVersusObjective_SetTarget,src/ai/WinWarVersusObjective_SetTarget.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CWinWarVersusObjective,retested,yes,yes
 ChangeCharacterCultureEffect_Execute,src/characters/ChangeCharacterCultureEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CChangeCharacterCultureEffect,retested,yes,no
 ChangeCharacterReligionEffect_Execute,src/characters/ChangeCharacterReligionEffect_Execute.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CChangeCharacterReligionEffect,retested with its own test,no,no
 ChangeChildEducationCommand_Execute,src/characters/ChangeChildEducationCommand_Execute.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CChangeChildEducationCommand,retested with its own test,no,no
@@ -46,16 +46,15 @@ SetCharacterAsDesignedHeirEffect_AssignTarget,src/characters/SetCharacterAsDesig
 SetCharacterAsDesignedHeirEffect_Validate,src/characters/SetCharacterAsDesignedHeirEffect_Validate.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CSetCharacterAsDesignedHeirEffect,retested,yes,no
 SetCharacterLocationEffect_Execute,src/characters/SetCharacterLocationEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CSetCharacterLocationEffect,retested,yes,no
 SetDynastyNameTypeEffect_Parse,src/characters/SetDynastyNameTypeEffect_Parse.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CSetDynastyNameTypeEffect,retested,yes,no
-SwapCabinetActionsCommand_Validate,src/characters/SwapCabinetActionsCommand_Validate.cpp,passing,reviewed,no,10400,no,no,1.4.8,CSwapCabinetActionsCommand,retested,yes,no
+SwapCabinetActionsCommand_Validate,src/characters/SwapCabinetActionsCommand_Validate.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CSwapCabinetActionsCommand,retested,yes,no
 AddAcceptedCultureEffect_Execute,src/culture/AddAcceptedCultureEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CAddAcceptedCultureEffect,retested,yes,no
 ChangeArtWorthEffect_Execute,src/culture/ChangeArtWorthEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CChangeArtWorthEffect,retested,yes,no
 IsMergedCultureGroup_Evaluate,src/culture/IsMergedCultureGroup_Evaluate.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CIsMergedCultureGroup,retested,yes,no
 AddRivalEffect_Execute,src/diplomacy/AddRivalEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CAddRivalEffect,retested,yes,no
-ChangeCharacterAllegianceEffect_Execute,src/diplomacy/ChangeCharacterAllegianceEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CChangeCharacterAllegianceEffect,retested,yes,no
 DestroyDiplomaticObjectiveCommand_Serialize,src/diplomacy/DestroyDiplomaticObjectiveCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CDestroyDiplomaticObjectiveCommand,retested,yes,yes
 DiplomaticActionCommandUIClickAction_BuildResult,src/diplomacy/DiplomaticActionCommandUIClickAction_BuildResult.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CDiplomaticActionCommandUIClickAction,retested,yes,yes
 DiplomaticActionCommandUIClickAction_Execute,src/diplomacy/DiplomaticActionCommandUIClickAction_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CDiplomaticActionCommandUIClickAction,retested,yes,no
-InternationalOrganizationLeadershipResolutionLink_Resolve,src/diplomacy/InternationalOrganizationLeadershipResolutionLink_Resolve.cpp,passing,reviewed,no,10400,no,no,1.4.8,CInternationalOrganizationLeadershipResolutionLink,retested,yes,no
+InternationalOrganizationLeadershipResolutionLink_Resolve,src/diplomacy/InternationalOrganizationLeadershipResolutionLink_Resolve.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CInternationalOrganizationLeadershipResolutionLink,retested,yes,no
 InternationalOrganizationSetNewLeaderEffect_Execute,src/diplomacy/InternationalOrganizationSetNewLeaderEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CInternationalOrganizationSetNewLeaderEffect,retested,yes,no
 PeaceTreatyInstallRuler_Serialize,src/diplomacy/PeaceTreatyInstallRuler_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CPeaceTreatyInstallRuler,retested,yes,yes
 PeaceTreatyWithProvince_Serialize,src/diplomacy/PeaceTreatyWithProvince_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CPeaceTreatyWithProvince,retested,yes,no
@@ -67,6 +66,7 @@ ToggleAutoReturnHomeAtWarCommand_Serialize,src/diplomacy/ToggleAutoReturnHomeAtW
 CancelConstructionCommand_Execute,src/economy/CancelConstructionCommand_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CCancelConstructionCommand,retested,yes,yes
 CancelTradeCommand_Serialize,src/economy/CancelTradeCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CCancelTradeCommand,retested,yes,yes
 ChangeBuildingLevel_ValidateAndApply,src/economy/ChangeBuildingLevel_ValidateAndApply.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CChangeBuildingLevel,retested,yes,no
+ChangeBuildingOwner_Execute,src/economy/ChangeBuildingOwner_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CChangeBuildingOwner,retested,yes,no
 ConstructBuildingCommand_Execute,src/economy/ConstructBuildingCommand_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CConstructBuildingCommand,retested,yes,no
 CreateTradeEffect_BindParameters,src/economy/CreateTradeEffect_BindParameters.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CCreateTradeEffect,retested,yes,no
 DestroyBuildingCommand_Execute,src/economy/DestroyBuildingCommand_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CDestroyBuildingCommand,retested,yes,yes
@@ -88,6 +88,7 @@ DynamicHistoricalEventFireYearTrigger_ParseKey,src/events/DynamicHistoricalEvent
 ChangeGovernmentReformCommand_Execute,src/government/ChangeGovernmentReformCommand_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CChangeGovernmentReformCommand,retested,yes,no
 DiscoverCountryCapitalCommand_Serialize,src/government/DiscoverCountryCapitalCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CDiscoverCountryCapitalCommand,retested,yes,yes
 KnownInCountryLink_Resolve,src/government/KnownInCountryLink_Resolve.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CKnownInCountryLink,retested,yes,no
+SetNeedsReformEffect_Execute,src/government/SetNeedsReformEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CSetNeedsReformEffect,retested,yes,no
 CancelAreaExplorationEffect_Execute,src/map/CancelAreaExplorationEffect_Execute.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CCancelAreaExplorationEffect,retested,yes,no
 RenameLocationCommand_Serialize,src/map/RenameLocationCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CRenameLocationCommand,retested,yes,no
 RenameLocationCommand_Validate,src/map/RenameLocationCommand_Validate.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CRenameLocationCommand,retested,yes,no
@@ -158,7 +159,6 @@ ServerInformationCommand_Serialize,src/other/ServerInformationCommand_Serialize.
 SetAutoAcceptTransportRequestsCommand_Serialize,src/other/SetAutoAcceptTransportRequestsCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CSetAutoAcceptTransportRequestsCommand,retested,yes,yes
 SetGameSpeedCommand_Serialize,src/other/SetGameSpeedCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CSetGameSpeedCommand,retested,yes,yes
 SetGroupLogisticsCommand_Serialize,src/other/SetGroupLogisticsCommand_Serialize.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CSetGroupLogisticsCommand,retested,yes,no
-SetLowbornEffect_Execute,src/other/SetLowbornEffect_Execute.cpp,passing,reviewed,no,10401,yes,no,1.4.8,CSetLowbornEffect,retested,yes,no
 SetPlayerProficiencyCommand_Write,src/other/SetPlayerProficiencyCommand_Write.cpp,passing,reviewed,no,10400,yes,no,1.4.8,CSetPlayerProficiencyCommand,retested,yes,no
 ShatteredRetreatCommand_Clone,src/other/ShatteredRetreatCommand_Clone.cpp,passing,reviewed,no,10032,yes,no,1.4.8,CShatteredRetreatCommand,retested with its own test,no,no
 StartGameCommand_Execute,src/other/StartGameCommand_Execute.cpp,passing,reviewed,no,10401,yes,no,1.4.8,CStartGameCommand,retested,yes,no
