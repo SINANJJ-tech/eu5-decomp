@@ -2,7 +2,7 @@
  "repo": "SINANJJ-tech/eu5-decomp",
  "chat": "",
  "build": "1.4.8",
- "as_of": "2026-12-30T23:58+01:00",
+ "as_of": "2026-12-31T03:53+01:00",
  "functions": 13280,
  "code_ranges": 671888,
  "history": [
@@ -2216,24 +2216,22 @@
   "The four are part of the tax calculation, the first whole system we are trying to replace. It has 9 core functions, so 5 are still to do."
  ],
  "sized": 4888,
- "verified": 5522,
- "split_note": "The passing count and the coloured split are from 23:58 on 30 December (Berlin time). The share by size, the map and the tables by size and part of the game are from 17:41, when 5,022 functions in the main list passed.",
+ "verified": 5571,
+ "split_note": "The passing count is from 03:53 on 31 December (Berlin time). The coloured split is from 23:58 on 30 December, when 5,522 passed. The share by size, the map and the tables by size and part of the game are from 17:41 that day, when 5,022 functions in the main list passed.",
  "byte_exact": {
-  "individual": 684,
+  "individual": 890,
   "scripted": 164,
-  "repeats": 105200,
-  "functions": 105884,
+  "repeats": 110615,
+  "functions": 111505,
   "functions_total": 290337,
-  "bytes": 33022979,
+  "bytes": 35370215,
   "bytes_total": 186952637,
-  "as_of": "31 December 2026, 03:30 Berlin time,",
+  "as_of": "31 December 2026, 05:01 Berlin time,",
   "notes": [
-   "The last full recheck covered 105,634 of these functions, with no failures. The other 250 were each checked when they were added, but haven't been through a full recheck yet.",
-   "1,466 functions (0.6% of the machine code) match exactly, but use a helper whose own code isn't confirmed yet.",
+   "A full recheck finished at 05:07, and all 111,505 functions passed.",
+   "1,612 of them (27 with their own source and 1,585 repeats) match exactly, but use a helper whose own code isn't confirmed yet.",
    "On 30 December this page still showed 1.9%. Most of the rise comes from adding a second record of earlier work that wasn't online yet."
-  ],
-  "repeats_address_only": 103038,
-  "repeats_constants": 2162
+  ]
  },
  "tables_passed": 5022
 }
