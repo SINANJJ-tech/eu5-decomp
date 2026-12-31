@@ -2226,7 +2226,7 @@
   "functions_total": 290337,
   "bytes": 33022979,
   "bytes_total": 186952637,
-  "as_of": "31 December 2026, 03:40 Berlin time,",
+  "as_of": "31 December 2026, 03:30 Berlin time,",
   "notes": [
    "The last full recheck covered 105,634 of these functions, with no failures. The other 250 were each checked when they were added, but haven't been through a full recheck yet.",
    "1,466 functions (0.6% of the machine code) match exactly, but use a helper whose own code isn't confirmed yet.",
