@@ -2,7 +2,7 @@
  "repo": "SINANJJ-tech/eu5-decomp",
  "chat": "",
  "build": "1.4.8",
- "as_of": "2026-12-31T08:07+01:00",
+ "as_of": "2026-12-31T18:19+01:00",
  "functions": 13280,
  "code_ranges": 671888,
  "history": [
@@ -2255,8 +2255,8 @@
   "The four are part of the tax calculation, the first whole system we are trying to replace. It has 9 core functions, so 5 are still to do."
  ],
  "sized": 4888,
- "verified": 5636,
- "split_note": "The passing count is from 08:07 on 31 December (Berlin time). The coloured split is from 23:58 on 30 December, when 5,522 passed. The share by size, the map and the tables by size and part of the game are from 17:41 that day, when 5,022 functions in the main list passed.",
+ "verified": 5643,
+ "split_note": "The passing count is from 18:19 on 31 December (Berlin time). The coloured split is from 23:58 on 30 December, when 5,522 passed. The share by size, the map and the tables by size and part of the game are from 17:41 that day, when 5,022 functions in the main list passed.",
  "byte_exact": {
   "individual": 2750,
   "repeats": 120020,
