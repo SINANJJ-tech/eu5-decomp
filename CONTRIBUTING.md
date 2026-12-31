@@ -1,5 +1,7 @@
 # Helping out
 
+The goal is to rebuild every function byte-exact. The tools for that are not online yet, so the jobs here use the behaviour test for now.
+
 Open now: rebuilding a new function from [open_functions.csv](open_functions.csv), trying the behaviour test, improving or reviewing the C++ in `src/`, sharing types between functions, and work on the tools, the website and the instructions.
 
 ## Claim a job

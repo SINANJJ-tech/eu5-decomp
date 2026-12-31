@@ -2,7 +2,7 @@
  "repo": "SINANJJ-tech/eu5-decomp",
  "chat": "",
  "build": "1.4.8",
- "as_of": "2026-12-31T03:53+01:00",
+ "as_of": "2026-12-31T08:07+01:00",
  "functions": 13280,
  "code_ranges": 671888,
  "history": [
@@ -140,44 +140,84 @@
   }
  ],
  "milestones": {
-  "done": 5,
-  "of": 9,
+  "done": 6,
+  "of": 14,
   "list": [
    {
+    "name": "1,000 functions with their own source are byte-exact, not counting repeats",
+    "done": true,
+    "group": "exact",
+    "counts": "own"
+   },
+   {
+    "name": "5,000 functions with their own source are byte-exact, not counting repeats",
+    "done": false,
+    "group": "exact",
+    "counts": "own"
+   },
+   {
+    "name": "25% of the machine code is byte-exact",
+    "done": false,
+    "group": "exact",
+    "counts": "share"
+   },
+   {
+    "name": "50% of the machine code is byte-exact",
+    "done": false,
+    "group": "exact",
+    "counts": "share"
+   },
+   {
+    "name": "75% of the machine code is byte-exact",
+    "done": false,
+    "group": "exact",
+    "counts": "share"
+   },
+   {
+    "name": "100% of the machine code is byte-exact",
+    "done": false,
+    "group": "exact",
+    "counts": "share"
+   },
+   {
     "name": "Our DLL loads in EU5",
-    "done": true
+    "done": true,
+    "group": "game"
    },
    {
     "name": "One rebuilt function agrees with the original inside the game",
-    "done": true
+    "done": true,
+    "group": "game"
    },
    {
     "name": "One replacement runs for five years, with save and reload",
-    "done": true
+    "done": true,
+    "group": "game"
    },
    {
     "name": "Three replacements run together",
-    "done": true
+    "done": true,
+    "group": "game"
    },
    {
     "name": "One gameplay system replaced",
-    "done": false
+    "done": false,
+    "group": "game"
    },
    {
     "name": "A planned, visible gameplay change (Norway's estate taxes roughly doubled in a test copy)",
-    "done": true
+    "done": true,
+    "group": "game"
    },
    {
     "name": "A 100-year campaign without a crash",
-    "done": false
+    "done": false,
+    "group": "game"
    },
    {
     "name": "Five systems replaced together",
-    "done": false
-   },
-   {
-    "name": "1,000 functions with their own source are byte-exact, not counting repeats",
-    "done": false
+    "done": false,
+    "group": "game"
    }
   ]
  },
@@ -2216,20 +2256,20 @@
   "The four are part of the tax calculation, the first whole system we are trying to replace. It has 9 core functions, so 5 are still to do."
  ],
  "sized": 4888,
- "verified": 5571,
- "split_note": "The passing count is from 03:53 on 31 December (Berlin time). The coloured split is from 23:58 on 30 December, when 5,522 passed. The share by size, the map and the tables by size and part of the game are from 17:41 that day, when 5,022 functions in the main list passed.",
+ "verified": 5636,
+ "split_note": "The passing count is from 08:07 on 31 December (Berlin time). The coloured split is from 23:58 on 30 December, when 5,522 passed. The share by size, the map and the tables by size and part of the game are from 17:41 that day, when 5,022 functions in the main list passed.",
  "byte_exact": {
-  "individual": 890,
-  "scripted": 164,
-  "repeats": 110615,
-  "functions": 111505,
+  "individual": 1962,
+  "scripted": 190,
+  "repeats": 116853,
+  "functions": 118815,
   "functions_total": 290337,
-  "bytes": 35370215,
+  "bytes": 40040494,
   "bytes_total": 186952637,
-  "as_of": "31 December 2026, 05:01 Berlin time,",
+  "as_of": "31 December 2026, 08:07 Berlin time,",
   "notes": [
-   "A full recheck finished at 05:07, and all 111,505 functions passed.",
-   "1,612 of them (27 with their own source and 1,585 repeats) match exactly, but use a helper whose own code isn't confirmed yet.",
+   "The last full recheck finished at 05:07 on 31 December and covered 111,505 functions. All of them passed. The 7,310 added since then passed the check once, when they were added.",
+   "At 05:07, 1,612 functions matched exactly but used a helper whose own code wasn't confirmed yet.",
    "On 30 December this page still showed 1.9%. Most of the rise comes from adding a second record of earlier work that wasn't online yet."
   ]
  },
