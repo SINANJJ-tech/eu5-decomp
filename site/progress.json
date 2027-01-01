@@ -2264,25 +2264,26 @@
  "verified": 5645,
  "split_note": "The passing count is from about 20:33 on 31 December (Berlin time). The coloured split is from 23:58 on 30 December, when 5,522 passed. The share by size, the map and the tables by size and part of the game are from 17:41 that day, when 5,022 functions in the main list passed.",
  "byte_exact": {
-  "individual": 5984,
+  "individual": 5979,
   "repeats": 131761,
-  "functions": 137745,
+  "functions": 137740,
   "functions_total": 290337,
-  "bytes": 55679175,
+  "bytes": 53328705,
   "bytes_total": 186952637,
   "as_of": "1 January 2027, 07:11 Berlin time,",
   "notes": [
-   "The main numbers come from a full recheck that finished at 07:20. All 137,745 functions were rebuilt from source again and passed.",
-   "3,032 of them (353 with their own source and 2,679 repeats) match exactly, but use a helper whose own code isn't confirmed yet.",
+   "The main numbers come from a full recheck that finished at 07:20, minus the five routines in the correction above. All 137,740 functions were rebuilt from source again and passed.",
+   "3,027 of them (348 with their own source and 2,679 repeats) match exactly, but use a helper whose own code isn't confirmed yet.",
    "Large start-up routines that match without a stand-in are included.",
    "On 30 December this page still showed 1.9%. Nearly half of the rise comes from adding a second record of earlier work that wasn't online yet."
   ],
   "scripted": 291,
   "standin": {
-   "functions": 4,
-   "bytes": 1367339,
-   "as_of": "1 January 2027, about 07:00 Berlin time"
-  }
+   "functions": 5,
+   "bytes": 1427958,
+   "as_of": "1 January 2027, about 10:25 Berlin time"
+  },
+  "correction": "Correction on 1 January 2027: this page showed 29.8% for a few hours, which was too high. Five start-up routines were counted as plain matches, but their source contains an empty object that we made up, so they belong with the stand-ins. We took them out. They are in neither number until they have been checked again."
  },
  "tables_passed": 5022,
  "online_note": "On 31 December we took two functions down because they failed new rechecks."
