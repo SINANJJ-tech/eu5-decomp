@@ -2,7 +2,7 @@
  "repo": "SINANJJ-tech/eu5-decomp",
  "chat": "",
  "build": "1.4.8",
- "as_of": "2026-12-31T18:19+01:00",
+ "as_of": "2026-12-31T20:33+01:00",
  "functions": 13280,
  "code_ranges": 671888,
  "history": [
@@ -140,7 +140,7 @@
   }
  ],
  "milestones": {
-  "done": 6,
+  "done": 7,
   "of": 14,
   "list": [
    {
@@ -157,7 +157,7 @@
    },
    {
     "name": "25% of the machine code is byte-exact",
-    "done": false,
+    "done": true,
     "group": "exact",
     "counts": "share"
    },
@@ -2255,22 +2255,23 @@
   "The four are part of the tax calculation, the first whole system we are trying to replace. It has 9 core functions, so 5 are still to do."
  ],
  "sized": 4888,
- "verified": 5643,
- "split_note": "The passing count is from 18:19 on 31 December (Berlin time). The coloured split is from 23:58 on 30 December, when 5,522 passed. The share by size, the map and the tables by size and part of the game are from 17:41 that day, when 5,022 functions in the main list passed.",
+ "verified": 5645,
+ "split_note": "The passing count is from about 20:33 on 31 December (Berlin time). The coloured split is from 23:58 on 30 December, when 5,522 passed. The share by size, the map and the tables by size and part of the game are from 17:41 that day, when 5,022 functions in the main list passed.",
  "byte_exact": {
-  "individual": 2750,
-  "repeats": 120020,
-  "functions": 122784,
+  "individual": 3904,
+  "repeats": 124929,
+  "functions": 128833,
   "functions_total": 290337,
-  "bytes": 43089383,
+  "bytes": 46996741,
   "bytes_total": 186952637,
-  "as_of": "31 December 2026, about 18:07 Berlin time,",
+  "as_of": "1 January 2027, 01:42 Berlin time,",
   "notes": [
-   "The last full recheck finished at 10:38 on 31 December and covered 122,737 functions. All of them passed. The 47 added since then passed the check once, when they were added.",
-   "The split into own source and repeats is from 18:02, when the total was 122,770.",
-   "At 05:07, 1,612 functions matched exactly but used a helper whose own code wasn't confirmed yet.",
+   "These numbers come from a full recheck. All 128,833 functions were rebuilt from source again and passed.",
+   "2,552 of them (217 with their own source and 2,335 repeats) match exactly, but use a helper whose own code isn't confirmed yet.",
+   "The game's large start-up routines are included. The largest one so far is 672,574 bytes.",
    "On 30 December this page still showed 1.9%. Most of the rise comes from adding a second record of earlier work that wasn't online yet."
-  ]
+  ],
+  "scripted": 159
  },
  "tables_passed": 5022,
  "online_note": "On 31 December we took two functions down because they failed new rechecks."
