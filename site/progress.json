@@ -2266,12 +2266,17 @@
   "bytes_total": 186952637,
   "as_of": "1 January 2027, 01:42 Berlin time,",
   "notes": [
-   "These numbers come from a full recheck. All 128,833 functions were rebuilt from source again and passed.",
+   "The main numbers come from a full recheck. All 128,833 functions were rebuilt from source again and passed.",
    "2,552 of them (217 with their own source and 2,335 repeats) match exactly, but use a helper whose own code isn't confirmed yet.",
-   "The game's large start-up routines are included. The largest one so far is 672,574 bytes.",
+   "Large start-up routines that match without a stand-in are included. The largest one so far is 672,574 bytes.",
    "On 30 December this page still showed 1.9%. Most of the rise comes from adding a second record of earlier work that wasn't online yet."
   ],
-  "scripted": 159
+  "scripted": 159,
+  "standin": {
+   "functions": 4,
+   "bytes": 1367339,
+   "as_of": "1 January 2027, about 07:00 Berlin time"
+  }
  },
  "tables_passed": 5022,
  "online_note": "On 31 December we took two functions down because they failed new rechecks."
