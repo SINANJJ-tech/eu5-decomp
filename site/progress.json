@@ -2283,7 +2283,7 @@
    "bytes": 1427958,
    "as_of": "1 January 2027, about 10:25 Berlin time"
   },
-  "correction": "Correction on 1 January 2027: this page showed 29.8% for a few hours, which was too high. Five start-up routines were counted as plain matches, but their source contains an empty object that we made up, so they belong with the stand-ins. We took them out. They are in neither number until they have been checked again."
+  "correction": "Correction on 1 January 2027: this page showed 29.8% for a few hours, which was too high. Five start-up routines were counted as plain matches, but their source contains an empty object that we made up, so they belong with the stand-ins. We took them out. They are in neither number until they have been checked again. Two of them were already in the 25.1% shown before that, which should have been 24.6%."
  },
  "tables_passed": 5022,
  "online_note": "On 31 December we took two functions down because they failed new rechecks."
