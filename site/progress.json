@@ -140,8 +140,8 @@
   }
  ],
  "milestones": {
-  "done": 7,
-  "of": 14,
+  "done": 8,
+  "of": 15,
   "list": [
    {
     "name": "1,000 functions with their own source are byte-exact, not counting repeats",
@@ -151,6 +151,12 @@
    },
    {
     "name": "5,000 functions with their own source are byte-exact, not counting repeats",
+    "done": true,
+    "group": "exact",
+    "counts": "own"
+   },
+   {
+    "name": "10,000 functions with their own source are byte-exact, not counting repeats",
     "done": false,
     "group": "exact",
     "counts": "own"
@@ -2258,20 +2264,20 @@
  "verified": 5645,
  "split_note": "The passing count is from about 20:33 on 31 December (Berlin time). The coloured split is from 23:58 on 30 December, when 5,522 passed. The share by size, the map and the tables by size and part of the game are from 17:41 that day, when 5,022 functions in the main list passed.",
  "byte_exact": {
-  "individual": 3904,
-  "repeats": 124929,
-  "functions": 128833,
+  "individual": 5984,
+  "repeats": 131761,
+  "functions": 137745,
   "functions_total": 290337,
-  "bytes": 46996741,
+  "bytes": 55679175,
   "bytes_total": 186952637,
-  "as_of": "1 January 2027, 01:42 Berlin time,",
+  "as_of": "1 January 2027, 07:11 Berlin time,",
   "notes": [
-   "The main numbers come from a full recheck. All 128,833 functions were rebuilt from source again and passed.",
-   "2,552 of them (217 with their own source and 2,335 repeats) match exactly, but use a helper whose own code isn't confirmed yet.",
-   "Large start-up routines that match without a stand-in are included. The largest one so far is 672,574 bytes.",
-   "On 30 December this page still showed 1.9%. Most of the rise comes from adding a second record of earlier work that wasn't online yet."
+   "The main numbers come from a full recheck that finished at 07:20. All 137,745 functions were rebuilt from source again and passed.",
+   "3,032 of them (353 with their own source and 2,679 repeats) match exactly, but use a helper whose own code isn't confirmed yet.",
+   "Large start-up routines that match without a stand-in are included.",
+   "On 30 December this page still showed 1.9%. Nearly half of the rise comes from adding a second record of earlier work that wasn't online yet."
   ],
-  "scripted": 159,
+  "scripted": 291,
   "standin": {
    "functions": 4,
    "bytes": 1367339,

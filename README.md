@@ -2,7 +2,7 @@
 
 The goal is to rebuild every function of Europa Universalis V (PC, version 1.4.8) as C++ that compiles to exactly the same machine code as the original.
 
-On 1 January 2027, 25.1% of the machine code was **byte-exact**: 128,833 of 290,337 functions. Of those, 3,904 have their own source and the rest are repeats and variants. Another 0.7% matches only with a stand-in, a small piece of code we made up because we can't work out the original there yet. That part is not included in the 25.1%. The [website](https://sinanjj-tech.github.io/eu5-decomp/) has the current numbers.
+On 1 January 2027, 29.8% of the machine code was **byte-exact**: 137,745 of 290,337 functions. Of those, 5,984 have their own source and the rest are repeats and variants. Another 0.7% matches only with a stand-in, a small piece of code we made up because we can't work out the original there yet. That part is not included in the 29.8%. The [website](https://sinanjj-tech.github.io/eu5-decomp/) has the current numbers.
 
 **Behaviour tests** are a side job. A function passes when it gives the same results as the original on every input tried. That is strong evidence, not proof. The tests matter less now, because code with the same bytes also behaves the same. They are still used where exact matching doesn't work, mainly for the part built with Microsoft's tools (about 6.7% of the program) and some very large functions. The two counts overlap, so don't add them.
 
