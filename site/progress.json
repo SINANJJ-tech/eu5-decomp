@@ -140,8 +140,8 @@
   }
  ],
  "milestones": {
-  "done": 8,
-  "of": 15,
+  "done": 9,
+  "of": 16,
   "list": [
    {
     "name": "1,000 functions with their own source are byte-exact, not counting repeats",
@@ -157,6 +157,12 @@
    },
    {
     "name": "10,000 functions with their own source are byte-exact, not counting repeats",
+    "done": true,
+    "group": "exact",
+    "counts": "own"
+   },
+   {
+    "name": "25,000 functions with their own source are byte-exact, not counting repeats",
     "done": false,
     "group": "exact",
     "counts": "own"
@@ -2264,26 +2270,27 @@
  "verified": 5645,
  "split_note": "The passing count is from about 20:33 on 31 December (Berlin time). The coloured split is from 23:58 on 30 December, when 5,522 passed. The share by size, the map and the tables by size and part of the game are from 17:41 that day, when 5,022 functions in the main list passed.",
  "byte_exact": {
-  "individual": 8346,
-  "repeats": 136484,
-  "functions": 144830,
+  "individual": 11456,
+  "repeats": 140385,
+  "functions": 151841,
   "functions_total": 290337,
-  "bytes": 60597543,
+  "bytes": 69334495,
   "bytes_total": 186952637,
-  "as_of": "1 January 2027, 12:10 Berlin time,",
+  "as_of": "1 January 2027, 19:30 Berlin time,",
   "notes": [
-   "The main numbers come from a full recheck that finished at 12:19. All 144,830 functions were rebuilt from source again and passed.",
-   "3,495 of them (446 with their own source and 3,049 repeats) match exactly, but use a helper whose own code isn't confirmed yet.",
+   "The main numbers come from a full recheck that finished at 19:40. All 151,841 functions were rebuilt from source again and passed.",
+   "For some families of similar functions, an AI wrote a small generator that produces the source of each one. Those count as own source, and they are not part of the 316.",
+   "4,114 functions (727 with their own source and 3,387 repeats) match exactly, but use a helper whose own code isn't confirmed yet.",
    "Large start-up routines that match without a stand-in are included.",
-   "On 30 December this page still showed 1.9%. About 40% of the rise comes from adding a second record of earlier work that wasn't online yet."
+   "On 30 December this page still showed 1.9%. About a third of the rise comes from adding a second record of earlier work that wasn't online yet."
   ],
   "scripted": 316,
   "standin": {
-   "functions": 7,
-   "bytes": 2372114,
-   "as_of": "1 January 2027, 12:10 Berlin time"
+   "functions": 4,
+   "bytes": 1949531,
+   "as_of": "1 January 2027, 19:30 Berlin time"
   },
-  "correction": "Correction on 1 January 2027: this page showed 29.8% for a few hours that morning, which was too high. It should have been 28.5%. Five start-up routines were counted as plain matches, but their source contained an empty object that we made up. Three of them now match with ordinary code and are back in the main number. The other two count as stand-ins. Those two were already in the 25.1% shown before that, which should have been 24.6%."
+  "correction": "Correction on 1 January 2027: this page showed 29.8% for a few hours that morning, which was too high. It should have been 28.5%. Five start-up routines were counted as plain matches, but their source contained an empty object that we made up. Three of them now match with ordinary code and are back in the main number. The other two were moved to the stand-ins. Those two were already in the 25.1% shown before that, which should have been 24.6%."
  },
  "tables_passed": 5022,
  "online_note": "On 31 December we took two functions down because they failed new rechecks."
