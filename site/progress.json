@@ -2270,17 +2270,17 @@
  "verified": 5645,
  "split_note": "The passing count is from about 20:33 on 31 December (Berlin time). The coloured split is from 23:58 on 30 December, when 5,522 passed. The share by size, the map and the tables by size and part of the game are from 17:41 that day, when 5,022 functions in the main list passed.",
  "byte_exact": {
-  "individual": 12797,
-  "repeats": 140854,
-  "functions": 153651,
+  "individual": 13906,
+  "repeats": 141332,
+  "functions": 155237,
   "functions_total": 290337,
-  "bytes": 72437049,
+  "bytes": 74224020,
   "bytes_total": 186952637,
-  "as_of": "2 January 2027, 00:36 Berlin time,",
+  "as_of": "2 January 2027, 05:30 Berlin time,",
   "notes": [
-   "The main numbers come from a full recheck that finished at 01:14 on 2 January. All 153,651 functions were rebuilt from source again and passed.",
+   "The main numbers come from a full recheck that finished at 05:55 on 2 January, with no failures. One function was taken out of the count afterwards. The split into own source and repeats still includes it.",
    "For some families of similar functions, an AI wrote a small generator that produces the source of each one. Those count as own source, and they are not part of the 316.",
-   "4,302 functions (888 with their own source and 3,414 repeats) match exactly, but use a helper whose own code isn't confirmed yet.",
+   "4,417 functions (982 with their own source and 3,435 repeats) match exactly, but use a helper whose own code isn't confirmed yet.",
    "Large start-up routines that match without a stand-in are included.",
    "On 30 December this page still showed 1.9%. About a third of the rise comes from adding a second record of earlier work that wasn't online yet."
   ],
@@ -2288,7 +2288,7 @@
   "standin": {
    "functions": 4,
    "bytes": 1949531,
-   "as_of": "2 January 2027, 00:36 Berlin time"
+   "as_of": "2 January 2027, 05:30 Berlin time"
   },
   "correction": "Correction on 1 January 2027: this page showed 29.8% for a few hours that morning, which was too high. It should have been 28.5%. Five start-up routines were counted as plain matches, but their source contained an empty object that we made up. Three of them now match with ordinary code and are back in the main number. The other two were moved to the stand-ins. Those two were already in the 25.1% shown before that, which should have been 24.6%."
  },
